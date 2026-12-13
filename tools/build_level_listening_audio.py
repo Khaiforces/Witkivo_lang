@@ -20,6 +20,7 @@ import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_audio import (  # noqa: E402
+    NARRATOR_INTRO_RATE,
     NARRATOR_PITCH,
     NARRATOR_RATE,
     ROOT,
@@ -88,8 +89,13 @@ async def build_group_clip(sem, tmpdir, silences, out_path, seed_key, segs):
         if not t:
             continue
         clip = os.path.join(tmpdir, f"{os.path.basename(out_path)}-{idx}.mp3")
-        rate = NARRATOR_RATE if v_key == "narrator" else "+0%"
-        pitch = NARRATOR_PITCH if v_key == "narrator" else "+0Hz"
+        if v_key == "narrator":
+            is_slow_intro = t.startswith("Look at the picture") or (t.startswith("Number ") and len(t) < 15)
+            rate = NARRATOR_INTRO_RATE if is_slow_intro else NARRATOR_RATE
+            pitch = NARRATOR_PITCH
+        else:
+            rate = "+0%"
+            pitch = "+0Hz"
         ok = await synth_with_retry(sem, t, voices.get(v_key, voices["man"]), clip, rate=rate, pitch=pitch)
         if ok and os.path.exists(clip):
             clip_paths.append(clip)
@@ -111,7 +117,7 @@ async def build_all(level, test_no):
     os.makedirs(out_dir, exist_ok=True)
     tmpdir = tempfile.mkdtemp(prefix=f"lv{level}_t{test_no}_")
     silences = {}
-    for sec in (0.3, 0.45, 0.5, 0.7, 0.85):
+    for sec in (0.45, 0.60, 0.75, 0.78, 0.85, 0.90, 1.40):
         sp = os.path.join(tmpdir, f"sil_{sec}.mp3")
         make_silence(sp, sec)
         silences[sec] = sp
@@ -128,28 +134,28 @@ async def build_all(level, test_no):
         voices = pick_voices(seed_base)
         if p == 1:
             segs = [
-                ("narrator", f"Number {qnum}.", 0.5),
-                ("narrator", f"Look at the picture marked number {qnum} in your test book.", 0.85),
+                ("narrator", f"Number {qnum}.", 0.60),
+                ("narrator", f"Look at the picture marked number {qnum} in your test book.", 1.40),
             ]
             for opt in ex["practiceOptions"]:
                 k = opt["key"].lower()
                 txt = clean_text(opt["text"])
-                segs.append(("narrator", f"{opt['key']}.", 0.3))
-                segs.append(("woman", txt, 0.7))
+                segs.append(("narrator", f"{opt['key']}.", 0.60))
+                segs.append(("woman", txt, 0.78))
                 single_jobs.append((os.path.join(out_dir, f"p1-q{qnum:03d}-{k}.mp3"), voices["woman"], txt))
             multi_jobs.append((os.path.join(out_dir, f"p1-q{qnum:03d}.mp3"), seed_base, segs))
         elif p == 2:
             q_txt = clean_text(ex.get("questionScript") or "")
             single_jobs.append((os.path.join(out_dir, f"p2-q{qnum:03d}-q.mp3"), voices["man"], q_txt))
             segs = [
-                ("narrator", f"Number {qnum}.", 0.5),
-                ("man", q_txt, 0.7),
+                ("narrator", f"Number {qnum}.", 0.60),
+                ("man", q_txt, 0.90),
             ]
             for opt in ex["practiceOptions"]:
                 k = opt["key"].lower()
                 txt = clean_text(opt["text"])
-                segs.append(("narrator", f"{opt['key']}.", 0.3))
-                segs.append(("woman", txt, 0.7))
+                segs.append(("narrator", f"{opt['key']}.", 0.60))
+                segs.append(("woman", txt, 0.75))
                 single_jobs.append((os.path.join(out_dir, f"p2-q{qnum:03d}-{k}.mp3"), voices["woman"], txt))
             multi_jobs.append((os.path.join(out_dir, f"p2-q{qnum:03d}.mp3"), seed_base, segs))
 
@@ -167,18 +173,19 @@ async def build_all(level, test_no):
             q_start = get_qnum(grp[0])
             q_end = get_qnum(grp[-1])
             intro = q_number_range(first.get("passageTitle") or f"Questions {q_start} through {q_end} refer to the following {'conversation' if p == 3 else 'talk'}:")
-            segs = [("narrator", intro, 0.7)]
+            segs = [("narrator", intro, 0.75)]
             if p == 3:
                 parsed = parse_dialogue(first.get("rawAudioScript") or first.get("fullTranscript") or first.get("audioText"))
                 if parsed:
-                    for spk, line in parsed:
+                    for di, (spk, line) in enumerate(parsed):
                         v_key = spk if spk in ("man", "man2", "woman", "woman2") else "man"
-                        segs.append((v_key, clean_text(line)))
+                        pause = 0.75 if di == len(parsed) - 1 else 0.45
+                        segs.append((v_key, clean_text(line), pause))
                 else:
-                    segs.append(("man", clean_text(first.get("fullTranscript") or first.get("audioText"))))
+                    segs.append(("man", clean_text(first.get("fullTranscript") or first.get("audioText")), 0.75))
             else:
                 talk_key = "talk_a" if (g_idx - 1) % 2 == 0 else "talk_b"
-                segs.append((talk_key, clean_text(first.get("fullTranscript") or first.get("audioText"))))
+                segs.append((talk_key, clean_text(first.get("fullTranscript") or first.get("audioText")), 0.75))
             for gq in grp:
                 qn = get_qnum(gq)
                 segs.append(("narrator", f"Number {qn}. {clean_text(gq.get('questionPrompt'))}", 0.85))

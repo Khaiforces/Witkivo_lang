@@ -317,7 +317,7 @@ Object.assign(app, {
             remainingSeconds: durationMinutes * 60,
             questions: questions,
             currentIndex: 0,
-            introPart: questions[0]?.part || null,
+            introPart: questions[0]?.part === 1 ? "listening" : (questions[0]?.part || null),
             seenIntros: {},
             autoAdvanceListening: true,
             autoAdvanceTimer: null,
@@ -570,8 +570,12 @@ Object.assign(app, {
 
         // Trang giới thiệu chuẩn IIG trước mỗi Part (Directions Screen)
         if (exam.introPart) {
-            const pNum = exam.introPart;
-            const partQs = exam.questions.filter(item => item.part === pNum);
+            const pKey = exam.introPart;
+            const isListeningOverview = pKey === "listening";
+            const pNum = isListeningOverview ? 0 : Number(pKey);
+            const partQs = isListeningOverview
+                ? exam.questions.filter(item => item.part <= 4)
+                : exam.questions.filter(item => item.part === pNum);
             const firstId = partQs[0]?.id;
             const lastId = partQs[partQs.length - 1]?.id;
             const partRange = firstId && lastId ? (firstId === lastId ? `Question ${firstId}` : `Questions ${firstId}–${lastId}`) : "";
@@ -584,11 +588,28 @@ Object.assign(app, {
                 6: "Text Completion",
                 7: "Reading Comprehension"
             };
-            const isIntroListening = pNum <= 4;
-            const introTopTitle = `${isIntroListening ? "Listening" : "Reading"}: Part ${pNum} Directions`;
-            const viNote = isIntroListening
-                ? `Phần này gồm ${partQs.length} câu (${partRange}). Khi bấm <strong>Continue</strong>, hệ thống sẽ tự động phát audio cho từng câu/nhóm và tự chuyển câu sau khi nghe xong.`
-                : `Phần này gồm ${partQs.length} câu (${partRange}). Hãy đọc kỹ đề bài và chọn đáp án chính xác nhất.`;
+            const isIntroListening = isListeningOverview || pNum <= 4;
+            const introTopTitle = isListeningOverview
+                ? "Listening Test Directions"
+                : `${isIntroListening ? "Listening" : "Reading"}: Part ${pNum} Directions`;
+            const sectionTag = isIntroListening ? "Section 1: Listening" : "Section 2: Reading";
+            const headingText = isListeningOverview
+                ? "LISTENING TEST — Overview"
+                : `PART ${pNum} — ${partFullNames[pNum] || ""}`;
+            const directionsAudioSrc = isListeningOverview
+                ? "assets/audio/directions/listening-intro.mp3"
+                : (pNum >= 1 && pNum <= 4 ? `assets/audio/directions/part${pNum}.mp3` : "");
+            const introBodyText = isListeningOverview
+                ? "<strong>LISTENING TEST:</strong> In the listening section, you will hear spoken English across four parts (approximately 45 minutes). Directions will be played for each part before its questions begin."
+                : (etsDirectionsMap[pNum] || "");
+            const viNote = isListeningOverview
+                ? `Phần Nghe gồm ${partQs.length} câu (${partRange}). Sau khi nghe hết hướng dẫn chung, hệ thống sẽ tự động chuyển sang hướng dẫn Part 1.`
+                : (isIntroListening
+                    ? `Phần này gồm ${partQs.length} câu (${partRange}). Sau khi audio hướng dẫn đọc xong (hoặc khi bạn bấm bỏ qua), câu hỏi sẽ tự động phát.`
+                    : `Phần này gồm ${partQs.length} câu (${partRange}). Hãy đọc kỹ đề bài và chọn đáp án chính xác nhất.`);
+            const skipBtnLabel = isListeningOverview
+                ? "Bỏ qua phần này • Tiếp tục"
+                : `Bỏ qua phần này • Bắt đầu Part ${pNum}`;
 
             container.innerHTML = `
                 <div id="exam-room-focus-target" class="min-h-screen bg-[#f4f6f9] flex flex-col">
@@ -620,14 +641,24 @@ Object.assign(app, {
                         <div class="w-full bg-white border border-slate-200 rounded shadow-sm p-6 sm:p-10 space-y-6">
                             <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200">
                                 <div>
-                                    <span class="text-xs font-extrabold uppercase tracking-wider text-slate-400">${isIntroListening ? "Section 1: Listening" : "Section 2: Reading"}</span>
-                                    <h2 class="text-xl sm:text-2xl font-extrabold text-[#2a6496] mt-0.5">PART ${pNum} — ${partFullNames[pNum] || ""}</h2>
+                                    <span class="text-xs font-extrabold uppercase tracking-wider text-slate-400">${sectionTag}</span>
+                                    <h2 class="text-xl sm:text-2xl font-extrabold text-[#2a6496] mt-0.5">${headingText}</h2>
                                 </div>
                                 <span class="px-3 py-1 rounded bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">${partRange} (${partQs.length} câu)</span>
                             </div>
 
+                            ${directionsAudioSrc ? `
+                                <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5 space-y-2">
+                                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-[#2a6496]">
+                                        <span><i class="fa-solid fa-volume-high mr-1.5"></i>Giọng đọc hướng dẫn phòng thi</span>
+                                        <span id="exam-directions-status" class="text-slate-600">Đang chuẩn bị phát...</span>
+                                    </div>
+                                    <audio id="exam-directions-audio" controls preload="auto" src="${directionsAudioSrc}" class="w-full h-9"></audio>
+                                </div>
+                            ` : ""}
+
                             <div class="text-sm sm:text-base leading-relaxed text-slate-800 space-y-4">
-                                <p>${etsDirectionsMap[pNum] || ""}</p>
+                                <p>${introBodyText}</p>
                                 <div class="p-4 rounded bg-blue-50/70 border border-blue-200 text-xs sm:text-sm text-slate-700">
                                     <i class="fa-solid fa-circle-info text-[#2b7cd3] mr-1.5"></i>${viNote}
                                 </div>
@@ -635,7 +666,7 @@ Object.assign(app, {
 
                             <div class="pt-4 border-t border-slate-100 flex items-center justify-end">
                                 <button type="button" onclick="app.dismissPartIntro()" class="px-6 py-3 rounded bg-[#2b7cd3] hover:bg-[#2369b5] text-white font-extrabold text-sm shadow-sm transition flex items-center gap-2">
-                                    <span>Continue • Bắt đầu Part ${pNum}</span>
+                                    <span>${skipBtnLabel}</span>
                                     <i class="fa-solid fa-arrow-right"></i>
                                 </button>
                             </div>
@@ -643,6 +674,30 @@ Object.assign(app, {
                     </div>
                 </div>
             `;
+
+            if (directionsAudioSrc) {
+                const dirAudio = container.querySelector("#exam-directions-audio");
+                const dirStatus = container.querySelector("#exam-directions-status");
+                if (dirAudio) {
+                    dirAudio.addEventListener("play", () => {
+                        if (dirStatus) dirStatus.textContent = "Đang phát giọng đọc hướng dẫn...";
+                    });
+                    dirAudio.addEventListener("pause", () => {
+                        if (!dirAudio.ended && dirStatus) dirStatus.textContent = "Đã tạm dừng • Bấm Play hoặc Bỏ qua";
+                    });
+                    dirAudio.addEventListener("ended", () => {
+                        if (this.state.activeExam === exam && this.state.currentView === "exam-room" && exam.introPart === pKey) {
+                            this.dismissPartIntro();
+                        }
+                    });
+                    const playPromise = dirAudio.play();
+                    if (playPromise && typeof playPromise.catch === "function") {
+                        playPromise.catch(() => {
+                            if (dirStatus) dirStatus.textContent = "Bấm Play để nghe hướng dẫn hoặc bấm Bỏ qua để vào bài";
+                        });
+                    }
+                }
+            }
             return;
         }
 
@@ -983,14 +1038,14 @@ Object.assign(app, {
             listeningAudio.addEventListener("ended", () => {
                 setPlayIcon(false);
                 if (exam.autoAdvanceListening && !isLastScreen) {
-                    if (statusEl) statusEl.textContent = "Đã phát xong • Chuyển câu sau 3 giây...";
+                    if (statusEl) statusEl.textContent = "Đã phát xong • Chuyển câu sau 5 giây...";
                     this.clearExamAutoAdvance();
                     exam.autoAdvanceTimer = setTimeout(() => {
                         exam.autoAdvanceTimer = null;
                         if (this.state.activeExam === exam && this.state.currentView === "exam-room") {
                             this.nextQuestion();
                         }
-                    }, 3000);
+                    }, 5000);
                 } else if (statusEl) {
                     statusEl.textContent = `Đã phát xong • ${qRangeLabel}`;
                 }
@@ -1014,10 +1069,19 @@ Object.assign(app, {
         }
     },
 
+    stopDirectionsAudio() {
+        document.getElementById("exam-directions-audio")?.pause();
+    },
+
     dismissPartIntro() {
         const exam = this.state.activeExam;
         if (!exam) return;
-        if (exam.introPart) {
+        this.stopDirectionsAudio();
+        if (exam.introPart === "listening") {
+            exam.seenIntros = exam.seenIntros || {};
+            exam.seenIntros.listening = true;
+            exam.introPart = 1;
+        } else if (exam.introPart) {
             exam.seenIntros = exam.seenIntros || {};
             exam.seenIntros[exam.introPart] = true;
             exam.introPart = null;
@@ -1039,6 +1103,7 @@ Object.assign(app, {
 
     exitExamRoom() {
         this.clearExamAutoAdvance();
+        this.stopDirectionsAudio();
         const curHash = window.location.hash.replace("#", "").split("?")[0];
         if (curHash === "exam-room" && window.history.length > 1) {
             window.history.back();
@@ -1067,6 +1132,7 @@ Object.assign(app, {
         const idx = exam.questions.findIndex(q => q.part === partNum);
         if (idx < 0) return;
         this.clearExamAutoAdvance();
+        this.stopDirectionsAudio();
         this.stopSpeech();
         exam.currentIndex = idx;
         if (exam.seenIntros && !exam.seenIntros[partNum]) {
@@ -1152,6 +1218,7 @@ Object.assign(app, {
     jumpToQuestion(index) {
         if (!this.state.activeExam) return;
         this.clearExamAutoAdvance();
+        this.stopDirectionsAudio();
         this.stopSpeech();
         this.state.activeExam.introPart = null;
         this.state.activeExam.currentIndex = index;
@@ -1194,6 +1261,7 @@ Object.assign(app, {
         exam.isSubmitting = true;
 
         this.clearExamAutoAdvance();
+        this.stopDirectionsAudio();
         this.stopSpeech();
         if (exam.timerInterval) {
             clearInterval(exam.timerInterval);

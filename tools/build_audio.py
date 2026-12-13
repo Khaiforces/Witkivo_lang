@@ -41,7 +41,8 @@ FEMALE_VOICES = [
 ]
 NARRATOR_VOICE = "en-US-ChristopherNeural"
 NARRATOR_RATE = "-8%"
-NARRATOR_PITCH = "-3Hz"
+NARRATOR_INTRO_RATE = "-18%"
+NARRATOR_PITCH = "-4Hz"
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "en", "toeic")
 AUDIO_DIR = os.path.join(ROOT, "assets", "audio", "tests")
@@ -90,21 +91,21 @@ def parse_dialogue(script):
     return lines
 
 
-def option_segments(q):
-    return [("woman", clean_text(opt.get("text", ""))) for opt in q.get("options", [])]
+def option_segments(q, pause=0.75):
+    return [("woman", clean_text(opt.get("text", "")), pause) for opt in q.get("options", [])]
 
 
 def segments_for_part1(q):
     segs = [
-        ("narrator", f"Number {q['id']}."),
-        ("narrator", f"Look at the picture marked number {q['id']} in your test book."),
+        ("narrator", f"Number {q['id']}.", 0.60),
+        ("narrator", f"Look at the picture marked number {q['id']} in your test book.", 1.40),
     ]
     for opt in q.get("options", []):
         key = str(opt.get("key") or "").strip().upper()
         txt = clean_text(re.sub(r"^\s*(?:\([A-D]\)|[A-D][.)])\s*", "", str(opt.get("text") or "")))
         if key:
-            segs.append(("narrator", f"{key}."))
-        segs.append(("woman", txt))
+            segs.append(("narrator", f"{key}.", 0.60))
+        segs.append(("woman", txt, 0.78))
     return segs
 
 
@@ -112,19 +113,32 @@ def segments_for_part2(q):
     script = str(q.get("audioScript") or "")
     first = script.split("\n")[0]
     question = clean_text(re.sub(r"^Question\s*:\s*", "", first, flags=re.I))
-    return [("narrator", f"Number {q['id']}."), ("man", question)] + option_segments(q)
+    return [("narrator", f"Number {q['id']}.", 0.60), ("man", question, 0.90)] + option_segments(q, 0.75)
 
 
 def group_intro_segments(q, group_questions, talk_voice):
-    segs = [("narrator", q_number_range(q.get("passageTitle", "")))]
-    segs.append((talk_voice, clean_text(q.get("audioScript"))))
+    segs = [("narrator", q_number_range(q.get("passageTitle", "")), 0.75)]
+    segs.append((talk_voice, clean_text(q.get("audioScript")), 0.75))
     for gq in group_questions:
-        segs.append(("narrator", f"Number {gq['id']}. {clean_text(gq.get('questionText'))}"))
+        segs.append(("narrator", f"Number {gq['id']}. {clean_text(gq.get('questionText'))}", 0.85))
     return segs
 
 
 async def synth(text, voice, out_path, rate="+0%", pitch="+0Hz"):
-    await Communicate(clean_text(text), voice, rate=rate, pitch=pitch).save(out_path)
+    raw_path = out_path + ".raw.mp3"
+    await Communicate(clean_text(text), voice, rate=rate, pitch=pitch).save(raw_path)
+    try:
+        subprocess.run(
+            [
+                FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", raw_path,
+                "-af", "silenceremove=start_periods=1:start_silence=0.04:start_threshold=-40dB,areverse,silenceremove=start_periods=1:start_silence=0.04:start_threshold=-40dB,areverse",
+                "-ar", "24000", "-ac", "1", "-c:a", "libmp3lame", "-q:a", "5", out_path,
+            ],
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+    finally:
+        if os.path.exists(raw_path):
+            os.remove(raw_path)
 
 
 def make_silence(path, seconds):
@@ -160,8 +174,11 @@ async def build_test(test_no, listening_only=False):
     os.makedirs(out_dir, exist_ok=True)
     manifest = {}
     tmpdir = tempfile.mkdtemp(prefix=f"tts{test_no}-")
-    silence = os.path.join(tmpdir, "silence.mp3")
-    make_silence(silence, 0.45)
+    silences = {}
+    for sec in (0.45, 0.60, 0.75, 0.78, 0.85, 0.90, 1.40):
+        sp = os.path.join(tmpdir, f"sil_{sec}.mp3")
+        make_silence(sp, sec)
+        silences[sec] = sp
 
     groups = {}
     for part in (3, 4):
@@ -192,12 +209,14 @@ async def build_test(test_no, listening_only=False):
             seen.append(g)
             group_qs = groups.get(g, [q])
             if part == 3:
-                segs = [("narrator", q_number_range(q.get("passageTitle", "")))]
-                for speaker, text in parse_dialogue(q.get("audioScript")):
+                segs = [("narrator", q_number_range(q.get("passageTitle", "")), 0.75)]
+                dialogue_lines = parse_dialogue(q.get("audioScript"))
+                for di, (speaker, text) in enumerate(dialogue_lines):
                     voice_key = speaker if speaker in ("man", "man2", "woman", "woman2") else "man"
-                    segs.append((voice_key, clean_text(text)))
+                    pause = 0.75 if di == len(dialogue_lines) - 1 else 0.45
+                    segs.append((voice_key, clean_text(text), pause))
                 for gq in group_qs:
-                    segs.append(("narrator", f"Number {gq['id']}. {clean_text(gq.get('questionText'))}"))
+                    segs.append(("narrator", f"Number {gq['id']}. {clean_text(gq.get('questionText'))}", 0.85))
             else:
                 talk_key = "talk_a" if (len(seen) - 1) % 2 == 0 else "talk_b"
                 segs = group_intro_segments(q, group_qs, talk_key)
@@ -220,14 +239,23 @@ async def build_test(test_no, listening_only=False):
             continue
         voices = pick_voices(f"{test_no}-{name}")
         clip_paths = []
-        for i, (voice_key, text) in enumerate(segs):
+        for i, seg in enumerate(segs):
+            voice_key, text = seg[0], seg[1]
+            pause = seg[2] if len(seg) >= 3 else 0.75
             if not text:
                 continue
             clip = os.path.join(tmpdir, f"{name}-{i}.mp3")
+            if voice_key == "narrator":
+                is_slow_intro = text.startswith("Look at the picture") or (text.startswith("Number ") and len(text) < 15)
+                rate = NARRATOR_INTRO_RATE if is_slow_intro else NARRATOR_RATE
+                pitch = NARRATOR_PITCH
+            else:
+                rate = "+0%"
+                pitch = "+0Hz"
             ok = False
             for attempt in range(4):
                 try:
-                    await synth(text, voices.get(voice_key, voices["man"]), clip)
+                    await synth(text, voices.get(voice_key, voices["man"]), clip, rate=rate, pitch=pitch)
                     ok = True
                     break
                 except Exception as exc:  # noqa: BLE001
@@ -237,7 +265,7 @@ async def build_test(test_no, listening_only=False):
             if not ok:
                 for fb in ("en-US-GuyNeural", "en-GB-RyanNeural", "en-US-AriaNeural"):
                     try:
-                        await synth(text, fb, clip)
+                        await synth(text, fb, clip, rate=rate, pitch=pitch)
                         ok = True
                         print("TTS fallback", name, fb, flush=True)
                         break
@@ -245,7 +273,8 @@ async def build_test(test_no, listening_only=False):
                         await asyncio.sleep(1.5)
             if ok and os.path.exists(clip):
                 clip_paths.append(clip)
-                clip_paths.append(silence)
+                if pause > 0:
+                    clip_paths.append(silences[pause])
         if not clip_paths:
             continue
         try:
