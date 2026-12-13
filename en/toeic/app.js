@@ -156,6 +156,18 @@ const app = {
         this.initSelectionLookup();
         this.initBackendOAuthSession();
         this.initSupabaseIfConfigured();
+        if (typeof this.ensureManifestLoaded === "function") {
+            this.ensureManifestLoaded().then(() => {
+                if (["mock-tests", "listening", "reading"].includes(this.state.currentView)) {
+                    const main = document.getElementById("app-main");
+                    if (main) {
+                        if (this.state.currentView === "mock-tests") this.renderMockTestsList(main);
+                        else if (this.state.currentView === "listening") this.renderListeningPractice(main);
+                        else if (this.state.currentView === "reading") this.renderReadingPractice(main);
+                    }
+                }
+            }).catch(() => {});
+        }
         this.initFirebaseIfConfigured();
         this.renderHeaderAuth();
         this.updateHeaderCounters();

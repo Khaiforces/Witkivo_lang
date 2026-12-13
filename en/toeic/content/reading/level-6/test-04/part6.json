@@ -1,0 +1,254 @@
+[
+  {
+    "passageTitle": "Questions 131-134 refer to the following memorandum:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">OPERATIONS MEMORANDUM</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Intermodal Dispatch &amp; Aviation Cargo Teams<br>From: Henrik Lindqvist, VP of Network Operations<br>Re: Night-Slot Synchronization at Rotterdam Hub</p><p class=\"mt-2\">Effective 14 November, our cargo division will transition all high-priority European air-freight transfers to an integrated air-to-rail timetable at the Rotterdam intermodal terminal. Under the previous arrangement, incoming freighters frequently arrived after the final northbound rail departure, forcing shipments to wait overnight in bonded storage. <strong>[131]</strong> The new schedule aligns landing slots with dedicated electric rail shuttles, <strong>[132]</strong> dwell times by nearly seven hours on average. Furthermore, customs pre-clearance files will now be transmitted automatically while aircraft are still en route, <strong>[133]</strong> ground handlers to release cleared containers straight onto flatcars. Station supervisors must verify that manifest data are reconciled at least ninety minutes prior to touchdown; <strong>[134]</strong>, automated gate software will hold the unit for manual inspection.</p></div>",
+    "questions": [
+      {
+        "n": 131,
+        "q": "Select the sentence that best completes blank [131].",
+        "options": [
+          "Consequently, express parcels often missed morning regional distribution windows.",
+          "Nevertheless, air-cargo tariffs across Western Europe fell sharply during the winter.",
+          "Passengers traveling on daytime routes will therefore receive priority baggage handling.",
+          "In addition, bonded warehouses at the seaport are undergoing structural expansion."
+        ],
+        "answer": "A",
+        "translation": "Hệ quả là các bưu kiện chuyển phát nhanh thường xuyên bị lỡ khung giờ phân phối buổi sáng tại khu vực.",
+        "explanation": "Câu trước nêu hệ quả tiêu cực của lịch cũ khiến lô hàng phải chờ qua đêm trong kho ngoại quan ('wait overnight in bonded storage'), và câu sau đưa ra giải pháp đồng bộ lịch trình mới. Lựa chọn nêu hệ quả lỡ khung giờ phân phối sáng nối trực tiếp mạch nguyên nhân–hệ quả trước khi chuyển sang lịch mới; các lựa chọn về giá cước giảm, hành lý hành khách hay mở rộng cảng biển đều lạc mạch văn.",
+        "vocab": [
+          ["bonded storage", "n.", "kho lưu giữ ngoại quan"],
+          ["distribution window", "n.", "khung giờ phân phối"],
+          ["synchronization", "n.", "sự đồng bộ hóa"]
+        ]
+      },
+      {
+        "n": 132,
+        "q": "Select the best answer to complete blank [132].",
+        "options": ["curtail", "curtailing", "curtailed", "to have curtailed"],
+        "answer": "B",
+        "translation": "Lịch trình mới khớp các khung giờ hạ cánh với các chuyến tàu điện chuyên dụng, qua đó rút ngắn thời gian lưu bãi trung bình gần bảy giờ.",
+        "explanation": "Sau dấu phẩy đứng cuối mệnh đề chính 'The new schedule aligns...', cần cụm phân từ hiện tại chủ động 'curtailing' để diễn tả kết quả trực tiếp của hành động đồng bộ lịch. 'curtail' thiếu liên từ, 'curtailed' sai thể bị động khi có tân ngữ 'dwell times', và 'to have curtailed' sai thời gian.",
+        "vocab": [
+          ["dwell time", "n.", "thời gian hàng hóa lưu chờ tại bến/ga"],
+          ["curtail", "v.", "cắt giảm, rút ngắn"],
+          ["landing slot", "n.", "khung giờ hạ cánh được phân bổ"]
+        ]
+      },
+      {
+        "n": 133,
+        "q": "Select the best answer to complete blank [133].",
+        "options": ["enabling", "impeding", "precluding", "deferring"],
+        "answer": "A",
+        "translation": "Hơn nữa, hồ sơ thông quan trước giờ sẽ được truyền tự động khi máy bay vẫn đang trên hành trình, giúp nhân viên mặt đất giải phóng các container đã thông quan thẳng lên toa sàn.",
+        "explanation": "Động từ 'enabling' (cho phép, tạo điều kiện cho ai làm gì: 'enabling + O + to V') phù hợp cả ngữ nghĩa tích cực lẫn cấu trúc tân ngữ + động từ nguyên mẫu 'ground handlers to release'. 'impeding' (cản trở), 'precluding' (ngăn chặn) và 'deferring' (trì hoãn) đều ngược nghĩa.",
+        "vocab": [
+          ["pre-clearance", "n.", "thủ tục thông quan trước"],
+          ["en route", "adv.", "trên đường di chuyển"],
+          ["flatcar", "n.", "toa xe lửa mặt phẳng chở container"]
+        ]
+      },
+      {
+        "n": 134,
+        "q": "Select the best answer to complete blank [134].",
+        "options": ["otherwise", "nonetheless", "correspondingly", "thereby"],
+        "answer": "A",
+        "translation": "Giám sát viên trạm phải xác nhận rằng dữ liệu bản kê đã được đối chiếu ít nhất chín mươi phút trước khi hạ cánh; nếu không, phần mềm cổng tự động sẽ giữ kiện hàng lại để kiểm tra thủ công.",
+        "explanation": "Cần trạng từ liên kết chỉ điều kiện trái ngược 'otherwise' (nếu không thì), nối giữa yêu cầu bắt buộc ở vế trước và hệ quả bị giữ hàng ở vế sau. 'nonetheless' (tuy nhiên), 'correspondingly' (tương ứng) và 'thereby' (nhờ đó) không diễn đạt điều kiện phủ định.",
+        "vocab": [
+          ["reconcile", "v.", "đối chiếu cho khớp số liệu"],
+          ["touchdown", "n.", "thời điểm máy bay chạm đường băng"],
+          ["manual inspection", "n.", "kiểm tra thủ công"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 135-138 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">COMMERCIAL LEASE NOTICE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: All Tenants, Meridian Commerce Plaza<br>From: Asset Management Office<br>Date: 3 April</p><p class=\"mt-2\">Please be advised that annual reconciliation statements for Common Area Maintenance (CAM) charges covering the preceding fiscal year are now available on the tenant portal. <strong>[135]</strong> overall property operating expenses rose moderately due to higher municipal utility tariffs, our transition to LED stairwell lighting partially offset electrical outlays. Under Section 9.4 of the master lease, tenants have thirty calendar days from receipt of this notice to submit written inquiries <strong>[136]</strong> itemized ledger entries. <strong>[137]</strong> Should no objection be registered within that window, the reconciled balance will be deemed final and incorporated into May's rent invoice. Tenants wishing to audit supporting vendor receipts may schedule an appointment at our management suite, <strong>[138]</strong> such reviews be conducted by an accredited accounting representative.</p></div>",
+    "questions": [
+      {
+        "n": 135,
+        "q": "Select the best answer to complete blank [135].",
+        "options": ["Whereas", "Provided", "Because", "Unless"],
+        "answer": "A",
+        "translation": "Trong khi tổng chi phí vận hành tòa nhà tăng vừa phải do giá dịch vụ công ích thành phố cao hơn, việc chúng tôi chuyển sang hệ thống đèn LED cầu thang bộ đã bù đắp một phần chi tiêu điện năng.",
+        "explanation": "Hai vế câu thể hiện sự tương phản giữa việc chi phí tăng lên ('rose moderately') và việc chuyển đổi đèn LED giúp bù đắp bớt ('partially offset'), nên liên từ tương phản 'Whereas' là chính xác. 'Provided' (miễn là), 'Because' (bởi vì) và 'Unless' (trừ phi) sai quan hệ ý nghĩa.",
+        "vocab": [
+          ["Common Area Maintenance", "n.", "chi phí bảo trì khu vực chung"],
+          ["municipal", "adj.", "thuộc chính quyền thành phố/đô thị"],
+          ["offset", "v.", "bù đắp, cân bằng lại"]
+        ]
+      },
+      {
+        "n": 136,
+        "q": "Select the best answer to complete blank [136].",
+        "options": ["pertaining to", "attributing to", "refraining from", "complying with"],
+        "answer": "A",
+        "translation": "Theo Mục 9.4 của hợp đồng thuê khung, khách thuê có ba mươi ngày dương lịch kể từ ngày nhận thông báo này để gửi yêu cầu giải đáp bằng văn bản liên quan đến các bút toán sổ cái chi tiết.",
+        "explanation": "Cụm phân từ 'pertaining to' có nghĩa là 'liên quan đến, đề cập tới', phù hợp để bổ nghĩa cho 'written inquiries'. 'attributing to' (quy cho), 'refraining from' (kiềm chế khỏi) và 'complying with' (tuân thủ) đều không hợp với 'inquiries'.",
+        "vocab": [
+          ["itemized", "adj.", "được liệt kê chi tiết từng khoản"],
+          ["pertaining to", "prep.", "liên quan đến"],
+          ["ledger entry", "n.", "bút toán sổ cái"]
+        ]
+      },
+      {
+        "n": 137,
+        "q": "Select the sentence that best completes blank [137].",
+        "options": [
+          "Any supporting documentation requested during this period will be provided electronically without administrative surcharge.",
+          "Tenants who renewed their leases after December are exempt from all municipal property taxes indefinitely.",
+          "Consequently, lobby security checkpoints will remain closed during weekend maintenance hours.",
+          "Prospective retailers must therefore deposit three months of base rent prior to occupancy."
+        ],
+        "answer": "A",
+        "translation": "Mọi tài liệu chứng minh được yêu cầu trong khoảng thời gian này sẽ được cung cấp dưới dạng điện tử mà không thu thêm phụ phí hành chính.",
+        "explanation": "Câu trước đề cập thời hạn 30 ngày để gửi thắc mắc về sổ cái ('within thirty calendar days... submit written inquiries'), và câu sau nói 'within that window' nếu không có phản đối thì số dư sẽ được chốt. Câu nêu việc cung cấp tài liệu hỗ trợ trong khoảng thời gian đó ('during this period') nối khớp hoàn toàn chủ đề rà soát phí CAM; các phương án về miễn thuế vĩnh viễn, chốt an ninh cuối tuần hay đặt cọc thuê mới đều lạc chủ đề.",
+        "vocab": [
+          ["administrative surcharge", "n.", "phụ phí hành chính"],
+          ["deemed final", "adj. phr.", "được coi là quyết định cuối cùng"],
+          ["supporting documentation", "n.", "tài liệu chứng minh, chứng từ gốc"]
+        ]
+      },
+      {
+        "n": 138,
+        "q": "Select the best answer to complete blank [138].",
+        "options": ["on condition that", "in spite of", "as opposed to", "regardless of"],
+        "answer": "A",
+        "translation": "Các khách thuê muốn kiểm toán hóa đơn nhà cung cấp gốc có thể đặt lịch hẹn tại văn phòng quản lý, với điều kiện các đợt rà soát đó phải do đại diện kế toán có chứng chỉ thực hiện.",
+        "explanation": "Mệnh đề theo sau 'such reviews be conducted...' dùng thức giả định nguyên mẫu 'be', vốn là dấu hiệu đặc trưng của cụm liên từ điều kiện 'on condition that'. Ba lựa chọn còn lại là cụm giới từ không thể đi kèm một mệnh đề đầy đủ.",
+        "vocab": [
+          ["accredited", "adj.", "được công nhận, có chứng chỉ hành nghề"],
+          ["on condition that", "conj.", "với điều kiện là"],
+          ["audit", "v.", "kiểm toán, rà soát sổ sách"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 139-142 refer to the following engineering update:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">FAB AUTOMATION QUARTERLY BRIEF</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">During the third quarter, engineering teams at Fab 4 completed the installation of overhead hoist transport rails across bays B through F. Early telemetry indicates that automated wafer-lot routing has reduced inter-bay transit latency by twenty-two percent, <strong>[139]</strong> minimizing human contact inside ISO Class 3 cleanrooms. <strong>[140]</strong> However, two metrology stations experienced intermittent sensor calibration faults following firmware version 4.8 deployment. To prevent downstream yield degradation, plant leadership mandated that affected modules <strong>[141]</strong> offline whenever variance exceeds 0.4 nanometers. Hardware specialists from the Tokyo vendor are currently on-site conducting root-cause diagnostics and validating a firmware patch. Once regression testing concludes next Wednesday, full autonomous dispatch will resume at <strong>[142]</strong> capacity across every etching line, enabling Fab 4 to meet Q4 wafer delivery commitments without overtime shifts.</p></div>",
+    "questions": [
+      {
+        "n": 139,
+        "q": "Select the best answer to complete blank [139].",
+        "options": ["while", "lest", "unless", "until"],
+        "answer": "A",
+        "translation": "Dữ liệu đo từ xa ban đầu cho thấy việc định tuyến lô tấm bán dẫn tự động đã giảm hai mươi hai phần trăm độ trễ trung chuyển giữa các khu, đồng thời giảm thiểu tiếp xúc của con người bên trong phòng sạch chuẩn ISO Class 3.",
+        "explanation": "Liên từ 'while' đứng trước danh động từ 'minimizing' diễn tả hai lợi ích diễn ra đồng thời ('đã giảm độ trễ..., đồng thời giảm thiểu tiếp xúc...'). 'lest' (kẻo mà), 'unless' (trừ phi) và 'until' (cho đến khi) sai nghĩa và không đi với cấu trúc phân từ hiện tại song hành như vậy.",
+        "vocab": [
+          ["telemetry", "n.", "dữ liệu đo lường từ xa"],
+          ["latency", "n.", "độ trễ"],
+          ["inter-bay", "adj.", "giữa các khoang/khu chế tạo"]
+        ]
+      },
+      {
+        "n": 140,
+        "q": "Select the sentence that best completes blank [140].",
+        "options": [
+          "Lower particle counts resulting from reduced foot traffic have already improved first-pass die yields.",
+          "Consequently, all manual cleanroom certifications for Bay A technicians were permanently revoked.",
+          "Overhead rail suppliers have nevertheless agreed to absorb all future electricity surcharges.",
+          "Metrology equipment was therefore relocated to an unpressurized warehouse outside the campus."
+        ],
+        "answer": "A",
+        "translation": "Lượng hạt bụi giảm nhờ hạn chế việc đi lại đã giúp cải thiện tỷ lệ chip đạt chuẩn ngay từ lượt đầu.",
+        "explanation": "Câu trước nói về việc giảm tiếp xúc con người trong phòng sạch ISO Class 3 ('minimizing human contact inside ISO Class 3 cleanrooms'), và câu sau bắt đầu bằng 'However...' chuyển sang sự cố hiệu chuẩn cảm biến. Do đó câu nối tiếp trực tiếp phải tiếp tục hệ quả tích cực của việc giảm đi lại của con người trong phòng sạch; các phương án thu hồi chứng chỉ vĩnh viễn, nhà cung cấp chịu tiền điện hay chuyển máy đo ra kho không điều áp đều vô lý về kỹ thuật.",
+        "vocab": [
+          ["particle count", "n.", "mật độ hạt bụi vi mô"],
+          ["die yield", "n.", "tỷ lệ chip đạt chuẩn trên tấm bán dẫn"],
+          ["metrology", "n.", "công nghệ đo kiểm chính xác"]
+        ]
+      },
+      {
+        "n": 141,
+        "q": "Select the best answer to complete blank [141].",
+        "options": ["be taken", "are taking", "had taken", "were taken"],
+        "answer": "A",
+        "translation": "Để ngăn suy giảm hiệu suất ở công đoạn sau, ban lãnh đạo nhà máy đã bắt buộc các mô-đun bị ảnh hưởng phải được ngắt khỏi hệ thống bất cứ khi nào sai số vượt quá 0,4 nanômét.",
+        "explanation": "Sau động từ 'mandated that' sử dụng thức giả định bắt buộc kết hợp nghĩa bị động ('các mô-đun bị ngắt khỏi tuyến'), nên cần nguyên mẫu bị động 'be taken'. Các phương án chia thì chủ động/bị động thông thường không khớp cấu trúc giả định sau 'mandated that'.",
+        "vocab": [
+          ["downstream", "adj.", "ở công đoạn sau / hạ nguồn"],
+          ["degradation", "n.", "sự suy giảm chất lượng"],
+          ["variance", "n.", "độ lệch, sai số"]
+        ]
+      },
+      {
+        "n": 142,
+        "q": "Select the best answer to complete blank [142].",
+        "options": ["rated", "rating", "rate", "rates"],
+        "answer": "A",
+        "translation": "Sau khi kiểm thử hồi quy kết thúc vào thứ Tư tới, hệ thống điều phối tự hành hoàn toàn sẽ hoạt động trở lại ở công suất định mức trên mọi dây chuyền khắc mạch.",
+        "explanation": "Thuật ngữ kỹ thuật 'rated capacity' có nghĩa là 'công suất định mức / công suất thiết kế', dùng phân từ quá khứ 'rated' như một tính từ bổ nghĩa cho danh từ 'capacity'. Các dạng 'rating', 'rate' và 'rates' không tạo thành thuật ngữ kỹ thuật chuẩn ở đây.",
+        "vocab": [
+          ["regression testing", "n.", "kiểm thử hồi quy phần mềm"],
+          ["rated capacity", "n.", "công suất định mức"],
+          ["etching line", "n.", "dây chuyền khắc mạch bán dẫn"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 143-146 refer to the following shareholder letter:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">SHAREHOLDER UPDATE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Dear Fellow Shareholders,</p><p class=\"mt-2\">Last month's announcement of sweeping customs duties on imported precision actuators understandably prompted questions regarding our supply-chain resilience. Having anticipated trade friction over the past eighteen months, management <strong>[143]</strong> three qualified component suppliers across free-trade partner jurisdictions well before the tariff schedule took effect. <strong>[144]</strong> Consequently, less than nine percent of our consolidated cost of goods sold is currently exposed to the newly <strong>[145]</strong> surcharges. Our investor-relations portal now hosts a supplementary sensitivity table detailing margin outcomes under various exchange-rate and tariff scenarios for institutional analysts. Rather than curbing capital expenditure, we intend to allocate surplus cash flow toward debt retirement and selective share repurchases, <strong>[146]</strong> reinforcing long-term per-share value without compromising balance-sheet liquidity during this period of heightened trade uncertainty.</p></div>",
+    "questions": [
+      {
+        "n": 143,
+        "q": "Select the best answer to complete blank [143].",
+        "options": ["onboarded", "was onboarding", "had been onboarded", "onboards"],
+        "answer": "A",
+        "translation": "Vì đã dự liệu trước căng thẳng thương mại trong mười tám tháng qua, ban điều hành đã tiếp nhận đủ ba nhà cung cấp linh kiện đạt chuẩn tại các quốc gia đối tác thương mại tự do từ rất lâu trước khi biểu thuế có hiệu lực.",
+        "explanation": "Chủ ngữ 'management' trực tiếp thực hiện hành động tiếp nhận nhà cung cấp ('three qualified component suppliers') trong quá khứ trước mốc 'took effect', nên động từ quá khứ đơn chủ động 'onboarded' (hoặc hoàn thành chủ động) là đúng nhất. 'was onboarding' diễn tả hành động chưa xong, 'had been onboarded' sai thể bị động, và 'onboards' sai thì quá khứ.",
+        "vocab": [
+          ["resilience", "n.", "khả năng chống chịu, phục hồi"],
+          ["jurisdiction", "n.", "khu vực pháp lý, quốc gia"],
+          ["onboard", "v.", "tiếp nhận và tích hợp đối tác/nhân sự"]
+        ]
+      },
+      {
+        "n": 144,
+        "q": "Select the sentence that best completes blank [144].",
+        "options": [
+          "All three facilities completed qualification audits and began commercial shipments ahead of schedule.",
+          "As a result, the company suspended dividend distributions for the remainder of the fiscal year.",
+          "Nevertheless, customs authorities declined to recognize any existing free-trade agreements.",
+          "Shareholders must therefore surrender their voting proxies before the quarterly earnings release."
+        ],
+        "answer": "A",
+        "translation": "Cả ba cơ sở này đều đã hoàn tất kiểm định chất lượng và bắt đầu giao hàng thương mại trước tiến độ.",
+        "explanation": "Câu trước nói ban điều hành đã tiếp nhận ba nhà cung cấp đạt chuẩn ('three qualified component suppliers'), và câu sau bắt đầu bằng 'Consequently, less than nine percent... is currently exposed to the newly enacted surcharges'. Câu nêu cả ba nhà máy đã hoàn tất kiểm định và giao hàng sớm giải thích trực tiếp vì sao tỷ lệ phơi nhiễm thuế mới dưới 9%; các phương án đình chỉ cổ tức, hải quan bác bỏ hiệp định hay nộp lại quyền biểu quyết đều mâu thuẫn với mạch tích cực.",
+        "vocab": [
+          ["qualification audit", "n.", "đánh giá chứng nhận đạt chuẩn"],
+          ["exposed to", "adj. phr.", "chịu rủi ro/tác động bởi"],
+          ["cost of goods sold", "n.", "giá vốn hàng bán"]
+        ]
+      },
+      {
+        "n": 145,
+        "q": "Select the best answer to complete blank [145].",
+        "options": ["enacted", "enacting", "enactment", "enact"],
+        "answer": "A",
+        "translation": "Hệ quả là chưa đầy chín phần trăm giá vốn hàng bán hợp nhất hiện chịu tác động từ các khoản phụ thu vừa được ban hành.",
+        "explanation": "Trước danh từ 'surcharges', cụm phân từ quá khứ 'newly enacted' đóng vai trò tính từ bị động mang nghĩa 'các khoản phụ thu vừa được ban hành'. 'enacting' mang nghĩa chủ động sai, 'enactment' là danh từ và 'enact' là động từ nguyên mẫu.",
+        "vocab": [
+          ["enact", "v.", "ban hành luật/quy định"],
+          ["surcharge", "n.", "khoản phụ thu"],
+          ["consolidated", "adj.", "hợp nhất (tài chính)"]
+        ]
+      },
+      {
+        "n": 146,
+        "q": "Select the best answer to complete blank [146].",
+        "options": ["thereby", "whereas", "otherwise", "conversely"],
+        "answer": "A",
+        "translation": "Thay vì cắt giảm chi tiêu vốn, chúng tôi dự định phân bổ dòng tiền thặng dư cho việc tất toán nợ và mua lại cổ phiếu có chọn lọc, qua đó củng cố giá trị trên mỗi cổ phiếu dài hạn mà không làm suy giảm thanh khoản bảng cân đối kế toán.",
+        "explanation": "Trạng từ 'thereby' (nhờ đó, qua đó) đứng trước cụm phân từ 'reinforcing...' để chỉ kết quả trực tiếp của chiến lược phân bổ dòng tiền nêu ở mệnh đề chính. 'whereas' (trong khi), 'otherwise' (nếu không thì) và 'conversely' (ngược lại) sai quan hệ logic.",
+        "vocab": [
+          ["debt retirement", "n.", "việc tất toán, trả hết nợ"],
+          ["share repurchase", "n.", "việc mua lại cổ phiếu quỹ"],
+          ["balance-sheet liquidity", "n.", "thanh khoản trên bảng cân đối kế toán"]
+        ]
+      }
+    ]
+  }
+]

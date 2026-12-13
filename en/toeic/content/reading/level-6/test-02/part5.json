@@ -1,0 +1,392 @@
+[
+  {
+    "n": 101,
+    "q": "Had the internal audit committee _______ the irregular intercompany transfers earlier, the parent company could have averted the regulatory penalty.",
+    "options": ["uncovering", "uncovered", "uncover", "to uncover"],
+    "answer": "B",
+    "translation": "Nếu ủy ban kiểm toán nội bộ đã phát hiện ra các giao dịch chuyển tiền nội bộ bất thường sớm hơn, công ty mẹ đã có thể tránh được án phạt từ cơ quan quản lý.",
+    "explanation": "Đảo ngữ câu điều kiện loại 3 có cấu trúc \"Had + S + V3/ed\" (tương đương \"If S had + V3/ed\"). Do đó cần quá khứ phân từ \"uncovered\"; các dạng \"uncovering\", \"uncover\" và \"to uncover\" đều sai cấu trúc.",
+    "vocab": [
+      ["intercompany", "adj.", "nội bộ giữa các công ty cùng tập đoàn"],
+      ["avert", "v.", "ngăn chặn, tránh được"],
+      ["regulatory penalty", "n. phr.", "án phạt từ cơ quan quản lý"]
+    ]
+  },
+  {
+    "n": 102,
+    "q": "Not only _______ the proposed merger trigger an antitrust review in three jurisdictions, but it also delayed the planned bond issuance.",
+    "options": ["had", "was", "would", "did"],
+    "answer": "D",
+    "translation": "Thương vụ sáp nhập được đề xuất không những kích hoạt cuộc rà soát chống độc quyền ở ba khu vực pháp lý mà còn làm trì hoãn đợt phát hành trái phiếu dự kiến.",
+    "explanation": "Khi \"Not only\" đứng đầu câu, mệnh đề theo sau phải đảo trợ động từ lên trước chủ ngữ. Động từ chính \"trigger\" ở dạng nguyên mẫu và vế sau dùng thì quá khứ đơn \"delayed\", nên trợ động từ phù hợp là \"did\".",
+    "vocab": [
+      ["antitrust", "adj.", "chống độc quyền"],
+      ["jurisdiction", "n.", "khu vực pháp lý, thẩm quyền"],
+      ["bond issuance", "n. phr.", "đợt phát hành trái phiếu"]
+    ]
+  },
+  {
+    "n": 103,
+    "q": "The shareholder resolution mandated that all executive severance packages _______ to an independent remuneration committee prior to final board approval.",
+    "options": ["were submitted", "are submitted", "be submitted", "will be submitted"],
+    "answer": "C",
+    "translation": "Nghị quyết của cổ đông yêu cầu rằng các gói trợ cấp thôi việc cho ban điều hành phải được trình lên ủy ban thù lao độc lập trước khi phê duyệt cuối cùng.",
+    "explanation": "Sau động từ mang tính yêu cầu/bắt buộc \"mandated that\", tiếng Anh trang trọng dùng thức giả định (mandative subjunctive) ở dạng bị động \"be + V3/ed\", nên \"be submitted\" là chính xác. Các lựa chọn chia thì \"are submitted\", \"were submitted\" và \"will be submitted\" không đúng thức giả định.",
+    "vocab": [
+      ["severance package", "n. phr.", "gói trợ cấp thôi việc"],
+      ["remuneration", "n.", "thù lao, đãi ngộ"],
+      ["mandate", "v.", "ra lệnh, yêu cầu bắt buộc"]
+    ]
+  },
+  {
+    "n": 104,
+    "q": "_______ by prolonged berth congestion at the deepwater terminal, the freight forwarder rerouted thirty refrigerated containers via an inland rail corridor.",
+    "options": ["Constraining", "Having constrained", "Constrained", "To constrain"],
+    "answer": "C",
+    "translation": "Do bị cản trở bởi tình trạng ùn tắc cầu bến kéo dài tại cảng nước sâu, đơn vị giao nhận vận tải đã chuyển hướng ba mươi container lạnh qua hành lang đường sắt nội địa.",
+    "explanation": "Đây là mệnh đề trạng ngữ rút gọn mang nghĩa bị động (Because the freight forwarder was constrained by...). Khi rút gọn, bỏ liên từ và chủ ngữ, chỉ giữ quá khứ phân từ \"Constrained\". \"Constraining\" và \"Having constrained\" mang nghĩa chủ động nên sai logic.",
+    "vocab": [
+      ["berth congestion", "n. phr.", "tình trạng ùn tắc cầu bến"],
+      ["freight forwarder", "n. phr.", "đơn vị giao nhận vận tải"],
+      ["reroute", "v.", "chuyển hướng tuyến"]
+    ]
+  },
+  {
+    "n": 105,
+    "q": "_______ the steep upfront capital expenditure required for deepwater offshore wind turbines, several institutional investors pledged long-term project financing.",
+    "options": ["Whereas", "Notwithstanding", "Provided that", "Inasmuch as"],
+    "answer": "B",
+    "translation": "Bất chấp chi phí đầu tư ban đầu rất lớn cần thiết cho các tua-bin gió ngoài khơi, nhiều nhà đầu tư tổ chức vẫn cam kết tài trợ dự án dài hạn.",
+    "explanation": "Phía sau chỗ trống là một cụm danh từ (\"the steep upfront capital expenditure...\"), nên cần giới từ mang nghĩa nhượng bộ là \"Notwithstanding\" (bất chấp, mặc dù). \"Whereas\", \"Provided that\" và \"Inasmuch as\" đều là liên từ đòi hỏi mệnh đề đầy đủ.",
+    "vocab": [
+      ["capital expenditure", "n. phr.", "chi phí đầu tư tài sản cố định"],
+      ["offshore", "adj.", "ngoài khơi"],
+      ["institutional investor", "n. phr.", "nhà đầu tư tổ chức"]
+    ]
+  },
+  {
+    "n": 106,
+    "q": "The patent counsel drafted the non-compete covenant with extreme precision _______ a former engineer disclose proprietary battery chemistry to rivals.",
+    "options": ["lest", "unless", "whereas", "albeit"],
+    "answer": "A",
+    "translation": "Luật sư sáng chế đã soạn thảo điều khoản không cạnh tranh với độ chính xác cao nhất vì e rằng một cựu kỹ sư có thể tiết lộ công thức pin độc quyền cho đối thủ.",
+    "explanation": "Liên từ \"lest\" (vì sợ rằng, để khỏi) đi kèm với động từ ở thức giả định nguyên mẫu \"disclose\" (không chia số ít dù chủ ngữ là \"a former engineer\"). \"unless\" và \"whereas\" cần động từ chia theo ngôi thứ ba số ít, còn \"albeit\" không đi với mệnh đề đầy đủ theo nghĩa này.",
+    "vocab": [
+      ["non-compete covenant", "n. phr.", "điều khoản cam kết không cạnh tranh"],
+      ["proprietary", "adj.", "độc quyền, thuộc sở hữu riêng"],
+      ["disclose", "v.", "tiết lộ, công bố"]
+    ]
+  },
+  {
+    "n": 107,
+    "q": "Following the port authority's decarbonization mandate, all terminal operators are committed to _______ diesel gantry cranes with electrified automated units.",
+    "options": ["replace", "replacing", "replaced", "replacement"],
+    "answer": "B",
+    "translation": "Sau chỉ thị khử cacbon của cảng vụ, toàn bộ các đơn vị vận hành cảng đều cam kết thay thế cần trục giàn chạy dầu diesel bằng các thiết bị tự động hóa chạy điện.",
+    "explanation": "Trong cấu trúc \"be committed to + V-ing/N\", \"to\" là giới từ chứ không phải dấu hiệu động từ nguyên mẫu. Vì phía sau có tân ngữ trực tiếp \"diesel gantry cranes\", cần danh động từ \"replacing\" chứ không dùng danh từ \"replacement\" hay nguyên mẫu \"replace\".",
+    "vocab": [
+      ["decarbonization", "n.", "quá trình khử cacbon"],
+      ["terminal operator", "n. phr.", "đơn vị khai thác cảng"],
+      ["gantry crane", "n. phr.", "cần trục giàn"]
+    ]
+  },
+  {
+    "n": 108,
+    "q": "According to the forensic audit report, the unverified customs invoices _______ approved without dual sign-off from the regional compliance officer.",
+    "options": ["ought not to have been", "must not be", "should not have", "ought not to be"],
+    "answer": "A",
+    "translation": "Theo báo cáo kiểm toán điều tra, các hóa đơn hải quan chưa được xác minh đáng lẽ ra đã không được phép phê duyệt khi thiếu chữ ký kép của cán bộ tuân thủ khu vực.",
+    "explanation": "Ngữ cảnh kiểm toán đánh giá một hành động đã xảy ra trong quá khứ (các hóa đơn đã bị phê duyệt sai quy trình) nên cần bị động quá khứ với động từ khuyết thiếu: \"ought not to have been + V3/ed\" (\"approved\"). \"ought not to be\" và \"must not be\" chỉ hiện tại/tương lai, còn \"should not have\" thiếu \"been\".",
+    "vocab": [
+      ["forensic audit", "n. phr.", "kiểm toán điều tra"],
+      ["unverified", "adj.", "chưa được xác minh"],
+      ["dual sign-off", "n. phr.", "phê duyệt/ký xác nhận kép"]
+    ]
+  },
+  {
+    "n": 109,
+    "q": "By the time the offshore solar array reaches full commercial operation next October, the consortium _______ nearly two billion dollars in grid upgrades.",
+    "options": ["will have invested", "has invested", "would invest", "is investing"],
+    "answer": "A",
+    "translation": "Vào thời điểm cụm điện mặt trời ngoài khơi đi vào vận hành thương mại toàn phần vào tháng Mười tới, liên danh sẽ đã đầu tư gần hai tỷ đô la vào việc nâng cấp lưới điện.",
+    "explanation": "Cụm thời gian \"By the time + mệnh đề hiện tại đơn (reaches ... next October)\" đòi hỏi mệnh đề chính chia thì tương lai hoàn thành để diễn tả hành động hoàn tất trước một mốc trong tương lai: \"will have invested\".",
+    "vocab": [
+      ["solar array", "n. phr.", "hệ thống/cụm pin mặt trời"],
+      ["consortium", "n.", "liên danh, tập đoàn hợp tác"],
+      ["grid upgrade", "n. phr.", "nâng cấp lưới điện"]
+    ]
+  },
+  {
+    "n": 110,
+    "q": "If the shipping line had hedged its bunker fuel exposure last autumn, its quarterly operating margins _______ under such severe pressure today.",
+    "options": ["will not be", "would not have been", "would not be", "are not"],
+    "answer": "C",
+    "translation": "Nếu hãng tàu biển đã phòng ngừa rủi ro biến động giá nhiên liệu hàng hải vào mùa thu năm ngoái, biên lợi nhuận hoạt động theo quý của hãng hôm nay đã không chịu áp lực nặng nề như vậy.",
+    "explanation": "Đây là câu điều kiện hỗn hợp: mệnh đề \"If\" diễn tả giả thiết trái với quá khứ (\"had hedged ... last autumn\") và mệnh đề chính diễn tả kết quả trái với hiện tại (dấu hiệu \"today\"), nên dùng \"would not be\".",
+    "vocab": [
+      ["hedge", "v.", "phòng ngừa rủi ro tài chính"],
+      ["bunker fuel", "n. phr.", "nhiên liệu dùng cho tàu biển"],
+      ["operating margin", "n. phr.", "biên lợi nhuận hoạt động"]
+    ]
+  },
+  {
+    "n": 111,
+    "q": "Rarely _______ external assurance providers encountered such meticulous audit documentation across an enterprise's global Scope 3 greenhouse-gas emissions inventory.",
+    "options": ["have", "are", "did", "were"],
+    "answer": "A",
+    "translation": "Hiếm khi các đơn vị đảm bảo độc lập bên ngoài bắt gặp bộ hồ sơ tỉ mỉ đến vậy trên toàn bộ danh mục phát thải khí nhà kính Phạm vi 3 toàn cầu của một doanh nghiệp.",
+    "explanation": "Trạng từ phủ định \"Rarely\" đứng đầu câu kích hoạt đảo ngữ. Động từ chính \"encountered\" là quá khứ phân từ mang nghĩa chủ động (từng bắt gặp), nên trợ động từ hoàn thành phù hợp là \"have\" (\"Rarely have ... encountered\").",
+    "vocab": [
+      ["assurance provider", "n. phr.", "đơn vị cung cấp dịch vụ đảm bảo/kiểm chứng"],
+      ["meticulous", "adj.", "tỉ mỉ, kỹ lưỡng"],
+      ["emissions inventory", "n. phr.", "danh mục kiểm kê phát thải"]
+    ]
+  },
+  {
+    "n": 112,
+    "q": "Only after the licensor waived its exclusivity clause _______ the biotechnology start-up able to commercialize the diagnostic patent overseas.",
+    "options": ["did", "had", "would", "was"],
+    "answer": "D",
+    "translation": "Chỉ sau khi bên cấp phép từ bỏ điều khoản độc quyền thì công ty khởi nghiệp công nghệ sinh học mới có thể thương mại hóa bằng sáng chế chẩn đoán ở nước ngoài.",
+    "explanation": "Cụm \"Only after + mệnh đề\" đứng đầu câu đòi hỏi đảo ngữ ở mệnh đề chính. Trong mệnh đề chính có tính từ \"able\" (\"able to commercialize\"), nên động từ liên kết phù hợp để đảo ra trước chủ ngữ \"the biotechnology start-up\" là \"was\".",
+    "vocab": [
+      ["licensor", "n.", "bên cấp phép"],
+      ["waive", "v.", "từ bỏ, miễn áp dụng (quyền/điều khoản)"],
+      ["exclusivity clause", "n. phr.", "điều khoản độc quyền"]
+    ]
+  },
+  {
+    "n": 113,
+    "q": "The post-acquisition integration plan aims to consolidate procurement systems, standardize regional financial reporting protocols, and _______ redundant regional warehouses.",
+    "options": ["divestment", "divesting", "divested", "divest"],
+    "answer": "D",
+    "translation": "Kế hoạch tích hợp sau mua bán sáp nhập nhằm mục đích hợp nhất hệ thống thu mua, chuẩn hóa quy trình báo cáo tài chính và thoái vốn các kho bãi khu vực dư thừa.",
+    "explanation": "Cấu trúc song song sau \"aims to\": các động từ nguyên mẫu không \"to\" nối tiếp nhau gồm \"consolidate ..., standardize ..., and divest ...\". Các dạng \"divesting\", \"divested\" và \"divestment\" phá vỡ tính song song này.",
+    "vocab": [
+      ["post-acquisition", "adj.", "sau mua bán sáp nhập"],
+      ["consolidate", "v.", "hợp nhất, củng cố"],
+      ["divest", "v.", "thoái vốn, bán bớt tài sản"]
+    ]
+  },
+  {
+    "n": 114,
+    "q": "Under the cross-border technology licensing agreement, mandatory environmental statutes in the host jurisdiction shall _______ any conflicting bilateral commercial covenants.",
+    "options": ["take precedence over", "fall short of", "give rise to", "keep pace with"],
+    "answer": "A",
+    "translation": "Theo thỏa thuận cấp phép xuyên biên giới, các quy định môi trường bắt buộc tại khu vực pháp lý nước sở tại được ưu tiên áp dụng trước mọi điều khoản thương mại mâu thuẫn.",
+    "explanation": "Cụm động từ \"take precedence over\" mang nghĩa được ưu tiên hơn, có hiệu lực cao hơn so với điều gì khác. \"fall short of\" (không đạt mức), \"give rise to\" (gây ra) và \"keep pace with\" (theo kịp) đều không đúng nghĩa pháp lý.",
+    "vocab": [
+      ["statute", "n.", "đạo luật, quy định thành văn"],
+      ["take precedence over", "v. phr.", "được ưu tiên hơn"],
+      ["covenant", "n.", "điều khoản cam kết trong hợp đồng"]
+    ]
+  },
+  {
+    "n": 115,
+    "q": "Transparent boardroom succession planning and rigorous independent audit committee oversight are widely regarded as _______ long-term institutional investor confidence.",
+    "options": ["detrimental to", "impervious to", "conducive to", "contingent upon"],
+    "answer": "C",
+    "translation": "Việc lập kế hoạch kế nhiệm minh bạch trong hội đồng quản trị và sự giám sát kiểm toán độc lập chặt chẽ được nhìn nhận rộng rãi là có lợi cho niềm tin dài hạn của nhà đầu tư tổ chức.",
+    "explanation": "Cụm tính từ \"conducive to\" mang nghĩa tạo điều kiện thuận lợi cho, có lợi cho. \"detrimental to\" (gây hại cho) trái nghĩa, \"impervious to\" (miễn nhiễm với) và \"contingent upon\" (phụ thuộc vào) sai sắc thái ngữ cảnh.",
+    "vocab": [
+      ["succession planning", "n. phr.", "hoạch định kế nhiệm"],
+      ["oversight", "n.", "sự giám sát"],
+      ["conducive to", "adj. phr.", "có lợi cho, thúc đẩy"]
+    ]
+  },
+  {
+    "n": 116,
+    "q": "The updated master charter party executed in Singapore shall _______ all prior memoranda of understanding between the vessel owner and charterer.",
+    "options": ["corroborate", "supersede", "exacerbate", "relegate"],
+    "answer": "B",
+    "translation": "Hợp đồng thuê tàu khung cập nhật được ký kết tại Singapore sẽ thay thế hiệu lực của mọi biên bản ghi nhớ trước đây giữa chủ tàu và bên thuê tàu.",
+    "explanation": "Động từ pháp lý \"supersede\" có nghĩa là thay thế và làm mất hiệu lực văn bản/thỏa thuận cũ hơn. \"corroborate\" (củng cố bằng chứng), \"relegate\" (đẩy xuống hạng thấp hơn) và \"exacerbate\" (làm trầm trọng thêm) không hợp ngữ cảnh.",
+    "vocab": [
+      ["charter party", "n. phr.", "hợp đồng thuê tàu chuyến/định hạn"],
+      ["execute", "v.", "ký kết, thực thi hợp đồng"],
+      ["supersede", "v.", "thay thế, thế chỗ hiệu lực"]
+    ]
+  },
+  {
+    "n": 117,
+    "q": "Clause 14 obligates the software licensor to _______ the client against any third-party copyright infringement claims arising from authorized deployment.",
+    "options": ["adjudicate", "amortize", "indemnify", "stipulate"],
+    "answer": "C",
+    "translation": "Điều khoản 14 buộc bên cấp phép phần mềm phải bồi thường và bảo vệ khách hàng trước mọi khiếu nại vi phạm bản quyền từ bên thứ ba phát sinh từ việc triển khai hợp lệ.",
+    "explanation": "Cấu trúc pháp chế \"indemnify [someone] against [claims/losses]\" nghĩa là cam kết bồi thường, bảo vệ khỏi tổn thất hoặc khiếu kiện. \"amortize\" (khấu hao), \"adjudicate\" (phân xử) và \"stipulate\" (quy định) không đi với giới từ \"against\" theo nghĩa này.",
+    "vocab": [
+      ["indemnify", "v.", "bồi thường, bảo vệ khỏi thiệt hại"],
+      ["infringement", "n.", "sự vi phạm (bản quyền/sáng chế)"],
+      ["deployment", "n.", "việc triển khai, đưa vào sử dụng"]
+    ]
+  },
+  {
+    "n": 118,
+    "q": "Once the escrow conditions are satisfied, ownership of the offshore wind concession transfers _______ to the acquiring energy consortium.",
+    "options": ["irrevocably", "irrevocable", "irrevocability", "revoking"],
+    "answer": "A",
+    "translation": "Khi các điều kiện ký quỹ được đáp ứng, quyền sở hữu đối với nhượng quyền điện gió ngoài khơi sẽ được chuyển giao vĩnh viễn không thể hủy ngang sang liên danh năng lượng bên mua.",
+    "explanation": "Chỗ trống cần một trạng từ để bổ nghĩa cho động từ \"transfers\", nên \"irrevocably\" (một cách không thể thu hồi/hủy ngang) là đáp án đúng. \"irrevocable\" là tính từ, \"irrevocability\" là danh từ và \"revoking\" là phân từ sai nghĩa.",
+    "vocab": [
+      ["escrow", "n.", "tài khoản/cơ chế ký quỹ trung gian"],
+      ["concession", "n.", "quyền khai thác nhượng quyền"],
+      ["irrevocably", "adv.", "không thể hủy ngang"]
+    ]
+  },
+  {
+    "n": 119,
+    "q": "The corporate governance committee emphasized that variable executive bonuses must be _______ with verified reductions in operational carbon intensity.",
+    "options": ["commensurate", "commensuration", "commensurately", "commensurable"],
+    "answer": "A",
+    "translation": "Ủy ban quản trị nhấn mạnh rằng các khoản thưởng biến đổi của ban điều hành phải tương xứng với mức giảm cường độ cacbon vận hành đã được kiểm chứng.",
+    "explanation": "Cấu trúc cố định \"be commensurate with + N\" mang nghĩa tương xứng, tỷ lệ thuận với. \"commensurately\" là trạng từ, \"commensuration\" là danh từ, còn \"commensurable\" mang nghĩa có thể đo lường bằng cùng đơn vị (không dùng với nghĩa thưởng tương xứng thành tích).",
+    "vocab": [
+      ["variable bonus", "n. phr.", "khoản thưởng biến đổi theo hiệu suất"],
+      ["commensurate", "adj.", "tương xứng với"],
+      ["carbon intensity", "n. phr.", "cường độ phát thải cacbon"]
+    ]
+  },
+  {
+    "n": 120,
+    "q": "Port authorities will waive the late-berthing surcharge, _______ the vessel master submits verifiable weather-routing logs within forty-eight hours of arrival.",
+    "options": ["even though", "provided that", "now that", "whereas"],
+    "answer": "B",
+    "translation": "Nhà chức trách cảng sẽ miễn phụ phí cập bến muộn, với điều kiện thuyền trưởng nộp nhật ký định tuyến thời tiết có thể kiểm chứng trong vòng bốn mươi tám giờ sau khi tàu đến.",
+    "explanation": "Vế sau nêu điều kiện để phụ phí được miễn, nên liên từ điều kiện \"provided that\" (với điều kiện là) phù hợp nhất. \"even though\" (mặc dù), \"whereas\" (trong khi ngược lại) và \"now that\" (bởi vì giờ đây) đều sai quan hệ logic.",
+    "vocab": [
+      ["surcharge", "n.", "phụ phí"],
+      ["vessel master", "n. phr.", "thuyền trưởng tàu thương mại"],
+      ["verifiable", "adj.", "có thể kiểm chứng được"]
+    ]
+  },
+  {
+    "n": 121,
+    "q": "_______ thorough due diligence on the target firm's intellectual property portfolio, the acquirer proceeded to draft the definitive purchase agreement.",
+    "options": ["To complete", "Completed", "Having been completed", "Having completed"],
+    "answer": "D",
+    "translation": "Sau khi đã hoàn tất thẩm định chuyên sâu đối với danh mục sở hữu trí tuệ của công ty mục tiêu, bên mua đã tiến hành soạn thảo thỏa thuận mua bán chính thức.",
+    "explanation": "Phân từ hoàn thành chủ động \"Having completed\" diễn tả hành động xảy ra và hoàn tất trước hành động chính \"proceeded to draft\" bởi cùng chủ ngữ \"the acquirer\". \"Completed\" và \"Having been completed\" mang nghĩa bị động (không hợp với tân ngữ \"thorough due diligence\"), còn \"To complete\" chỉ mục đích chưa làm.",
+    "vocab": [
+      ["due diligence", "n. phr.", "hoạt động thẩm định chuyên sâu"],
+      ["intellectual property", "n. phr.", "sở hữu trí tuệ"],
+      ["definitive agreement", "n. phr.", "thỏa thuận chính thức/cuối cùng"]
+    ]
+  },
+  {
+    "n": 122,
+    "q": "Internal auditors spent three weeks attempting to _______ the subsidiary's physical warehouse counts with its automated enterprise resource ledger.",
+    "options": ["extrapolate", "consolidate", "reconcile", "circumvent"],
+    "answer": "C",
+    "translation": "Các kiểm toán viên nội bộ đã mất ba tuần cố gắng đối chiếu số liệu kiểm kê kho thực tế của công ty con với sổ cái hoạch định nguồn lực doanh nghiệp tự động.",
+    "explanation": "Động từ chuyên ngành kiểm toán \"reconcile X with Y\" nghĩa là đối chiếu, làm khớp số liệu giữa hai nguồn sổ sách hoặc thực tế. \"extrapolate\" (ngoại suy), \"consolidate\" (hợp nhất) và \"circumvent\" (lách, né tránh) không diễn đạt đúng thao tác đối chiếu kiểm kê.",
+    "vocab": [
+      ["reconcile", "v.", "đối chiếu, làm khớp số liệu"],
+      ["subsidiary", "n.", "công ty con"],
+      ["ledger", "n.", "sổ cái kế toán"]
+    ]
+  },
+  {
+    "n": 123,
+    "q": "Under no circumstances _______ confidential acquisition valuation models be stored on unencrypted personal devices outside the corporate virtual data room.",
+    "options": ["are", "should", "have", "were"],
+    "answer": "B",
+    "translation": "Trong bất kỳ hoàn cảnh nào, các mô hình định giá thương vụ mua lại tuyệt mật cũng không được lưu trữ trên thiết bị cá nhân chưa mã hóa bên ngoài phòng dữ liệu ảo của doanh nghiệp.",
+    "explanation": "Cụm phủ định \"Under no circumstances\" đứng đầu câu đòi hỏi đảo trợ động từ/động từ khuyết thiếu lên trước chủ ngữ. Động từ phía sau là nguyên mẫu \"be stored\", nên chỉ \"should\" phù hợp (cấu trúc \"should ... be stored\"). \"are\", \"have\" và \"were\" không đi với nguyên mẫu \"be\".",
+    "vocab": [
+      ["valuation model", "n. phr.", "mô hình định giá"],
+      ["unencrypted", "adj.", "chưa được mã hóa"],
+      ["virtual data room", "n. phr.", "phòng dữ liệu ảo (trong giao dịch M&A)"]
+    ]
+  },
+  {
+    "n": 124,
+    "q": "The maritime logistics consortium expanded its Rotterdam cold-storage depot with a view to _______ perishable agricultural exports across Northern Europe.",
+    "options": ["capture", "captured", "have captured", "capturing"],
+    "answer": "D",
+    "translation": "Liên danh logistics hàng hải đã mở rộng kho lạnh tại Rotterdam với mục đích chiếm lĩnh thị phần xuất khẩu nông sản dễ hư hỏng trên khắp Bắc Âu.",
+    "explanation": "Cụm giới từ \"with a view to + V-ing\" mang nghĩa với mục đích, nhằm mục tiêu làm gì. Vì \"to\" ở đây là giới từ, động từ theo sau phải ở dạng danh động từ \"capturing\".",
+    "vocab": [
+      ["cold-storage depot", "n. phr.", "kho lưu trữ lạnh"],
+      ["with a view to", "prep. phr.", "với mục đích nhằm"],
+      ["perishable", "adj.", "dễ hư hỏng, mau thối rữa"]
+    ]
+  },
+  {
+    "n": 125,
+    "q": "External legal counsel cautioned that the vague arbitration wording could undermine the _______ of the joint venture's non-solicitation clause.",
+    "options": ["enforceable", "enforceability", "enforce", "enforcing"],
+    "answer": "B",
+    "translation": "Cố vấn pháp lý cảnh báo rằng câu chữ trọng tài mơ hồ có thể làm suy yếu khả năng cưỡng chế thi hành của điều khoản không lôi kéo nhân sự/khách hàng trong liên doanh.",
+    "explanation": "Sau mạo từ \"the\" và trước giới từ \"of\" cần một danh từ trừu tượng chỉ tính chất pháp lý: \"enforceability\" (tính khả thi về mặt pháp lý, khả năng cưỡng chế thi hành). \"enforceable\" là tính từ, \"enforce\" là động từ và \"enforcing\" không phù hợp bằng danh từ thuật ngữ này.",
+    "vocab": [
+      ["arbitration", "n.", "phân xử trọng tài"],
+      ["enforceability", "n.", "khả năng cưỡng chế thi hành"],
+      ["non-solicitation clause", "n. phr.", "điều khoản cấm lôi kéo"]
+    ]
+  },
+  {
+    "n": 126,
+    "q": "_______ the port authority fails to dredge the approach channel on schedule, deep-draft container vessels will incur substantial tidal delays.",
+    "options": ["Whereas", "In the event that", "Notwithstanding", "Inasmuch as"],
+    "answer": "B",
+    "translation": "Trong trường hợp cảng vụ không nạo vét luồng dẫn vào cảng đúng tiến độ, các tàu container mớn nước sâu sẽ phải gánh chịu sự chậm trễ đáng kể do thủy triều.",
+    "explanation": "Mệnh đề đầu dùng hiện tại đơn \"fails\" và mệnh đề chính dùng tương lai \"will incur\", biểu thị một tình huống giả định có thể xảy ra. Cụm liên từ \"In the event that\" (trong trường hợp mà) diễn tả chính xác điều kiện này.",
+    "vocab": [
+      ["dredge", "v.", "nạo vét luồng lạch"],
+      ["deep-draft vessel", "n. phr.", "tàu có mớn nước sâu"],
+      ["incur", "v.", "gánh chịu (chi phí/chậm trễ)"]
+    ]
+  },
+  {
+    "n": 127,
+    "q": "Before the internal whistleblower raised concerns regarding revenue recognition, three inflated regional contracts _______ by the external audit team.",
+    "options": ["have already flagged", "were already flagging", "had already flagged", "had already been flagged"],
+    "answer": "D",
+    "translation": "Trước khi người tố giác nêu quan ngại về việc ghi nhận doanh thu, ba hợp đồng khu vực bị thổi phồng giá trị đã được nhóm kiểm toán bên ngoài đánh dấu cảnh báo trước đó.",
+    "explanation": "Hành động \"flagged\" xảy ra trước mốc quá khứ \"raised concerns\" (dấu hiệu \"Before ... raised\"), đồng thời chủ ngữ \"three inflated regional contracts\" chịu tác động bởi \"by the external audit team\", nên cần thì quá khứ hoàn thành bị động: \"had already been flagged\".",
+    "vocab": [
+      ["whistleblower", "n.", "người tố giác sai phạm nội bộ"],
+      ["revenue recognition", "n. phr.", "việc ghi nhận doanh thu"],
+      ["flag", "v.", "đánh dấu cảnh báo"]
+    ]
+  },
+  {
+    "n": 128,
+    "q": "Solar panel manufacturing capacity expanded by forty percent last year, _______ grid-scale battery storage deployment lagged well behind projected benchmarks.",
+    "options": ["whereas", "provided that", "consequently", "thereby"],
+    "answer": "A",
+    "translation": "Công suất sản xuất tấm pin mặt trời đã tăng bốn mươi phần trăm trong năm ngoái, trong khi việc triển khai lưu trữ pin quy mô lưới điện lại tụt lại khá xa so với các mốc dự kiến.",
+    "explanation": "Hai mệnh đề mang ý nghĩa đối lập trực tiếp giữa sự tăng trưởng mạnh của sản xuất pin mặt trời và sự chậm trễ của hạ tầng lưu trữ pin, nên cần liên từ chỉ sự tương phản \"whereas\" (trong khi đó). \"thereby\" và \"consequently\" chỉ hệ quả, còn \"provided that\" chỉ điều kiện.",
+    "vocab": [
+      ["grid-scale", "adj.", "quy mô lưới điện"],
+      ["lag behind", "phr. v.", "tụt lại phía sau"],
+      ["benchmark", "n.", "mốc chuẩn, chỉ tiêu tham chiếu"]
+    ]
+  },
+  {
+    "n": 129,
+    "q": "To maintain eligibility for green-bond certification, the issuer must _______ document how net proceeds are allocated to verified decarbonization initiatives.",
+    "options": ["scrupulousness", "scrupulous", "scruple", "scrupulously"],
+    "answer": "D",
+    "translation": "Để duy trì đủ điều kiện chứng nhận trái phiếu xanh, tổ chức phát hành phải ghi chép một cách hết sức cẩn trọng cách thức phân bổ nguồn tiền thu ròng cho các sáng kiến khử cacbon đã được kiểm chứng.",
+    "explanation": "Chỗ trống đứng giữa trợ động từ khuyết thiếu \"must\" và động từ thường \"document\", nên cần một trạng từ bổ nghĩa cho động từ: \"scrupulously\" (một cách hết sức cẩn trọng, kỹ lưỡng). Các phương án còn lại là tính từ, động từ/danh từ và danh từ.",
+    "vocab": [
+      ["green-bond", "n./adj.", "trái phiếu xanh"],
+      ["scrupulously", "adv.", "một cách tỉ mỉ, nghiêm ngặt"],
+      ["net proceeds", "n. phr.", "nguồn tiền thu ròng"]
+    ]
+  },
+  {
+    "n": 130,
+    "q": "Disbursement of the final tranche of the acquisition loan remains _______ the seller's receipt of all pending municipal environmental permits.",
+    "options": ["impervious to", "indicative of", "contingent upon", "tantamount to"],
+    "answer": "C",
+    "translation": "Việc giải ngân đợt cuối cùng của khoản vay mua lại vẫn phụ thuộc vào việc bên bán nhận được toàn bộ các giấy phép môi trường cấp thành phố đang chờ xử lý.",
+    "explanation": "Cụm tính từ \"contingent upon + N\" mang nghĩa phụ thuộc vào, tùy thuộc vào điều kiện nào đó xảy ra. \"impervious to\" (không bị ảnh hưởng bởi), \"indicative of\" (biểu thị cho) và \"tantamount to\" (tương đương với) không hợp nghĩa giải ngân có điều kiện.",
+    "vocab": [
+      ["disbursement", "n.", "sự giải ngân"],
+      ["tranche", "n.", "đợt phát hành/giải ngân"],
+      ["contingent upon", "adj. phr.", "phụ thuộc vào"]
+    ]
+  }
+]

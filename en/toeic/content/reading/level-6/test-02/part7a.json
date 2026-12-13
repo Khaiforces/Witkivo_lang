@@ -1,0 +1,584 @@
+[
+  {
+    "passageTitle": "Questions 147-148 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">INTERNAL E-MAIL</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Corporate Development &amp; Legal Working Group<br>From: Martin Halvorsen, VP of Mergers &amp; Acquisitions<br>Re: Redacted customer contracts in the Veridian virtual data room</p><p class=\"mt-2\">During yesterday's diligence review, our integration team noted that Veridian's legal counsel uploaded heavily redacted copies of its top twelve industrial supply contracts. While shielding individual unit prices ahead of regulatory clearance is customary, the current redactions also obscure change-of-control termination provisions. Without visibility into whether major clients can exit upon a change in majority ownership, our valuation model rests on an unverified revenue floor.</p><p class=\"mt-2\">Please do not request unredacted pricing schedules at this stage, as antitrust counsel prohibits premature commercial data sharing. Instead, ask Veridian's advisors to release an unredacted clean-team summary restricted exclusively to change-of-control clauses by Thursday noon.</p></div>",
+    "questions": [
+      {
+        "n": 147,
+        "q": "Why does Mr. Halvorsen object to the current redactions in Veridian's contract files?",
+        "options": [
+          "They prevent the integration team from adjusting Veridian's retail pricing immediately.",
+          "They fail to hide sensitive unit pricing ahead of antitrust regulatory clearance.",
+          "They omit twelve industrial supply contracts that were promised during preliminary talks.",
+          "They conceal whether key customers may cancel agreements after an ownership transfer."
+        ],
+        "answer": "D",
+        "translation": "Vì sao ông Halvorsen phản đối cách che thông tin hiện tại trong hồ sơ hợp đồng của Veridian? — Chúng che khuất việc các khách hàng lớn có quyền hủy thỏa thuận sau khi chuyển giao quyền sở hữu hay không.",
+        "explanation": "Thư nêu rõ việc che đơn giá là thông lệ, nhưng phần che hiện tại lại che mất điều khoản chấm dứt khi thay đổi quyền kiểm soát (\"obscure change-of-control termination provisions\"), khiến nhóm không biết khách hàng lớn có thể rút lui khi đổi chủ sở hữu hay không. Các phương án còn lại đảo ngược hoặc bịa thông tin.",
+        "vocab": [
+          ["redacted", "adj.", "đã được che/bôi đen thông tin nhạy cảm"],
+          ["change-of-control", "n./adj.", "thay đổi quyền kiểm soát sở hữu"],
+          ["revenue floor", "n. phr.", "mức doanh thu tối thiểu bảo đảm"]
+        ]
+      },
+      {
+        "n": 148,
+        "q": "What is implied about the clean-team summary requested by Mr. Halvorsen?",
+        "options": [
+          "It will contain unit pricing schedules once Thursday's deadline passes.",
+          "It will be circulated openly to Veridian's top twelve industrial clients.",
+          "It is structured to assess retention risk without violating competition rules.",
+          "It replaces the need for antitrust clearance prior to closing the acquisition."
+        ],
+        "answer": "C",
+        "translation": "Điều gì được ngụ ý về bản tóm tắt của nhóm chuyên trách độc lập mà ông Halvorsen yêu cầu? — Bản tóm tắt được thiết kế để đánh giá rủi ro giữ chân khách hàng mà không vi phạm quy định cạnh tranh.",
+        "explanation": "Ông Halvorsen nhắc rằng luật sư chống độc quyền cấm chia sẻ sớm dữ liệu thương mại/giá cả, nên yêu cầu bản tóm tắt chỉ tập trung vào điều khoản thay đổi quyền kiểm soát. Điều này ngụ ý mục đích là đánh giá rủi ro mất khách hàng mà vẫn tuân thủ luật cạnh tranh.",
+        "vocab": [
+          ["antitrust", "adj.", "chống độc quyền, cạnh tranh lành mạnh"],
+          ["premature", "adj.", "sớm hơn thời điểm cho phép"],
+          ["clean-team", "n. phr.", "nhóm thẩm định độc lập được phép tiếp cận dữ liệu nhạy cảm"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 149-151 refer to the following policy notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">PORT OF GOTHENBURG — SHORE-POWER MANDATE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Effective 1 October, container and ro-ro vessels exceeding 5,000 gross tonnage will be required to connect to high-voltage shore electricity within two hours of berthing at Terminals 2 and 4. Ships unable to plug into onshore grids because of verified equipment incompatibility may burn ultra-low-sulfur marine gas oil temporarily, provided they lodge a technical exemption dossier at least ten days before arrival.</p><p class=\"mt-2\">Port management acknowledges that retrofit schedules at Asian and European shipyards remain congested; consequently, first-time non-compliance during the initial six-month grace period will trigger a formal warning rather than a berth surcharge. Thereafter, vessels running auxiliary diesel engines at berth without an approved exemption will face escalating daily tariffs.</p></div>",
+    "questions": [
+      {
+        "n": 149,
+        "q": "What is the primary purpose of the policy notice?",
+        "options": [
+          "To prohibit all vessels over 5,000 gross tonnage from docking at Terminals 2 and 4",
+          "To announce mandatory shore-power connection rules and transitional enforcement terms",
+          "To offer shipyard subsidies to carriers installing high-voltage shore-power equipment",
+          "To eliminate ultra-low-sulfur fuel usage across all Baltic shipping lanes immediately"
+        ],
+        "answer": "B",
+        "translation": "Mục đích chính của thông báo chính sách là gì? — Nhằm công bố quy định bắt buộc kết nối điện bờ và các điều khoản thực thi trong giai đoạn chuyển tiếp.",
+        "explanation": "Thông báo quy định từ ngày 1/10 tàu trên 5.000 tổng dung tích phải kết nối điện bờ, đồng thời nêu ngoại lệ tạm thời, giai đoạn ân hạn 6 tháng chỉ cảnh cáo lần đầu và biểu phí phạt lũy tiến sau đó.",
+        "vocab": [
+          ["gross tonnage", "n. phr.", "tổng dung tích (tàu biển)"],
+          ["incompatibility", "n.", "sự không tương thích"],
+          ["grace period", "n. phr.", "thời gian ân hạn"]
+        ]
+      },
+      {
+        "n": 150,
+        "q": "What does the notice suggest about shipyard capacity?",
+        "options": [
+          "European shipyards have excess capacity for emergency vessel retrofits.",
+          "Carriers must complete all electrical retrofits within the first two hours of berthing.",
+          "Shipyards are exempt from filing technical dossiers on behalf of vessel owners.",
+          "Backlogs in vessel modification facilities influenced the port's enforcement timeline."
+        ],
+        "answer": "D",
+        "translation": "Thông báo gợi ý điều gì về năng lực của các xưởng đóng tàu? — Tình trạng tồn đọng tại các cơ sở cải hoán tàu đã tác động đến lộ trình xử phạt của cảng.",
+        "explanation": "Câu \"Port management acknowledges that retrofit schedules at Asian and European shipyards remain congested; consequently, first-time non-compliance during the initial six-month grace period will trigger a formal warning...\" cho thấy chính tình trạng tắc nghẽn lịch cải hoán tại xưởng đóng tàu là nguyên nhân dẫn tới giai đoạn ân hạn 6 tháng.",
+        "vocab": [
+          ["retrofit", "n./v.", "cải hoán, nâng cấp thiết bị trên tàu"],
+          ["congested", "adj.", "quá tải, ùn tắc"],
+          ["escalating", "adj.", "tăng dần, leo thang"]
+        ]
+      },
+      {
+        "n": 151,
+        "q": "In the first paragraph, the word \"lodge\" is closest in meaning to",
+        "options": [
+          "submit",
+          "accommodate",
+          "retain",
+          "dispute"
+        ],
+        "answer": "A",
+        "translation": "Trong đoạn đầu tiên, từ \"lodge\" gần nghĩa nhất với từ nào? — \"submit\" (nộp, đệ trình).",
+        "explanation": "Trong ngữ cảnh pháp lý và hàng hải, cụm \"lodge a technical exemption dossier\" có nghĩa là nộp/đệ trình hồ sơ xin miễn trừ kỹ thuật lên cơ quan cảng vụ, tương đương với \"submit\".",
+        "vocab": [
+          ["lodge", "v.", "đệ trình, nộp (hồ sơ/khiếu nại)"],
+          ["exemption", "n.", "sự miễn trừ"],
+          ["dossier", "n.", "bộ hồ sơ tài liệu"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 152-154 refer to the following contract excerpt:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">JOINT DEVELOPMENT ADDENDUM — INTELLECTUAL PROPERTY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\"><strong>Section 6.2 Background IP:</strong> Each party shall retain sole and exclusive title to all patents, trade secrets, and software architectures conceived prior to the Effective Date. Nothing herein grants an implied license to Background IP except strictly as required to execute Work Package 4.</p><p class=\"mt-2\"><strong>Section 6.3 Foreground IP:</strong> Inventions jointly conceived by personnel of both Helios Grid Corp. and Altera Materials Ltd. during Work Package 4 shall be co-owned in undivided equal shares. Either co-owner may exploit Foreground IP commercially without accounting to the other for profits; however, neither party may grant sublicenses to third-party battery manufacturers without the co-owner's prior written consent, which shall not be unreasonably withheld.</p></div>",
+    "questions": [
+      {
+        "n": 152,
+        "q": "Under Section 6.3, what can Helios Grid Corp. do with Foreground IP on its own?",
+        "options": [
+          "Sublicense the joint patent to competing battery producers without notice",
+          "Commercialize the joint invention without sharing revenue with Altera Materials",
+          "Claim sole ownership over inventions created before the Effective Date",
+          "Transfer Altera Materials' background software architecture to a third party"
+        ],
+        "answer": "B",
+        "translation": "Theo Mục 6.3, Helios Grid Corp. có thể tự mình làm gì với tài sản trí tuệ mới phát sinh (Foreground IP)? — Thương mại hóa sáng chế chung mà không phải chia sẻ doanh thu cho Altera Materials.",
+        "explanation": "Mục 6.3 nêu rõ: \"Either co-owner may exploit Foreground IP commercially without accounting to the other for profits\", nghĩa là mỗi đồng sở hữu được tự khai thác thương mại mà không phải chia lợi nhuận cho bên kia. Tuy nhiên việc cấp phép lại cho bên thứ ba sản xuất pin phải có chấp thuận bằng văn bản.",
+        "vocab": [
+          ["undivided equal shares", "n. phr.", "quyền đồng sở hữu theo tỷ lệ ngang nhau không phân chia"],
+          ["exploit", "v.", "khai thác (thương mại/sáng chế)"],
+          ["account for", "phr. v.", "giải trình/chia sẻ (lợi nhuận)"]
+        ]
+      },
+      {
+        "n": 153,
+        "q": "What restriction applies to granting sublicenses for Foreground IP to outside battery makers?",
+        "options": [
+          "It requires advance written authorization from the other co-owner.",
+          "It is permanently prohibited for the duration of Work Package 4.",
+          "It automatically converts Foreground IP into Background IP.",
+          "It obligates both parties to share Background trade secrets equally."
+        ],
+        "answer": "A",
+        "translation": "Hạn chế nào áp dụng đối với việc cấp phép lại tài sản trí tuệ mới phát sinh cho các nhà sản xuất pin bên ngoài? — Việc đó đòi hỏi sự chấp thuận trước bằng văn bản từ bên đồng sở hữu còn lại.",
+        "explanation": "Đoạn cuối Mục 6.3 quy định không bên nào được cấp phép lại cho nhà sản xuất pin bên thứ ba nếu thiếu văn bản đồng ý trước của bên đồng sở hữu (\"without the co-owner's prior written consent\").",
+        "vocab": [
+          ["sublicense", "v./n.", "cấp phép lại quyền sử dụng sáng chế"],
+          ["written consent", "n. phr.", "sự đồng ý bằng văn bản"],
+          ["withhold", "v.", "từ chối cấp, giữ lại"]
+        ]
+      },
+      {
+        "n": 154,
+        "q": "What is the purpose of the phrase \"which shall not be unreasonably withheld\" at the end of Section 6.3?",
+        "options": [
+          "To force both companies to disclose pre-existing trade secrets to regulators",
+          "To allow either party to bypass written consent whenever profits are shared",
+          "To prevent a co-owner from arbitrarily blocking a legitimate sublicensing request",
+          "To ensure Background IP expires once Work Package 4 is finished"
+        ],
+        "answer": "C",
+        "translation": "Mục đích của cụm \"which shall not be unreasonably withheld\" ở cuối Mục 6.3 là gì? — Nhằm ngăn một bên đồng sở hữu tùy tiện chặn yêu cầu cấp phép lại hợp lý.",
+        "explanation": "Trong hợp đồng tiếng Anh pháp lý, cụm \"consent shall not be unreasonably withheld\" bảo đảm bên có quyền phê duyệt không được từ chối vô lý hay tùy tiện gây cản trở đề xuất thương mại chính đáng của bên kia.",
+        "vocab": [
+          ["arbitrarily", "adv.", "một cách tùy tiện, vô căn cứ"],
+          ["Background IP", "n. phr.", "tài sản trí tuệ nền có trước hợp tác"],
+          ["implied license", "n. phr.", "giấy phép ngầm định"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 155-157 refer to the following article:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">GRID BOTTLENECKS DAMPEN OFFSHORE WIND VALUATIONS</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">When European energy developers bid aggressively for North Sea seabed leases three years ago, financial models assumed that onshore transmission substations would expand in lockstep with turbine installation. Instead, permitting delays for high-voltage inland corridors have left several nearly completed wind farms facing multi-year connection queues.</p><p class=\"mt-2\">As a result, institutional infrastructure funds are recalibrating how they price offshore concessions. Rather than rewarding sheer nameplate megawatt capacity, buyers are applying steep valuation discounts to projects lacking binding grid-access guarantees. Industry analysts note that curtailment risk—where turbines must be idled during peak wind hours because transmission lines are saturated—now weighs more heavily on project debt terms than steel or vessel charter inflation.</p></div>",
+    "questions": [
+      {
+        "n": 155,
+        "q": "According to the article, what flawed assumption appeared in earlier offshore wind financial models?",
+        "options": [
+          "That onshore power-grid infrastructure would grow at the same pace as offshore construction",
+          "That seabed lease auctions would become less competitive after three years",
+          "That vessel charter rates would fall faster than the cost of turbine steel",
+          "That institutional funds preferred projects without binding power-purchase contracts"
+        ],
+        "answer": "A",
+        "translation": "Theo bài báo, giả định sai lầm nào đã xuất hiện trong các mô hình tài chính điện gió ngoài khơi trước đây? — Rằng hạ tầng lưới điện trên bờ sẽ mở rộng đồng nhịp với tiến độ lắp đặt tua-bin ngoài khơi.",
+        "explanation": "Đoạn đầu nêu các mô hình trước đây giả định trạm biến áp truyền tải trên bờ sẽ mở rộng đồng bộ với việc lắp tua-bin (\"expand in lockstep with turbine installation\"), nhưng thực tế khâu cấp phép hành lang truyền tải trên bờ lại bị chậm trễ.",
+        "vocab": [
+          ["in lockstep with", "prep. phr.", "đồng nhịp, song hành chặt chẽ với"],
+          ["seabed lease", "n. phr.", "hợp đồng thuê đáy biển"],
+          ["connection queue", "n. phr.", "hàng chờ đấu nối lưới điện"]
+        ]
+      },
+      {
+        "n": 156,
+        "q": "How has investor behavior shifted when valuing offshore wind concessions?",
+        "options": [
+          "Lenders ignore curtailment risk if turbine steel prices remain stable.",
+          "Infrastructure funds have abandoned European concessions in favor of solar arrays.",
+          "Investors now prioritize confirmed grid-access rights over headline generation capacity.",
+          "Buyers pay premiums for projects awaiting multi-year inland permitting."
+        ],
+        "answer": "C",
+        "translation": "Hành vi của nhà đầu tư đã thay đổi như thế nào khi định giá các dự án nhượng quyền điện gió ngoài khơi? — Nhà đầu tư hiện ưu tiên quyền tiếp cận lưới điện được bảo đảm hơn là công suất danh định bề nổi.",
+        "explanation": "Đoạn hai chỉ rõ thay vì trả giá cao cho công suất danh định thuần túy (\"sheer nameplate megawatt capacity\"), người mua chiết khấu mạnh các dự án thiếu cam kết đấu nối lưới điện ràng buộc (\"binding grid-access guarantees\").",
+        "vocab": [
+          ["nameplate capacity", "n. phr.", "công suất danh định thiết kế"],
+          ["curtailment", "n.", "sự cắt giảm phát điện (dù có gió/nắng)"],
+          ["recalibrate", "v.", "hiệu chỉnh lại (cách định giá/mô hình)"]
+        ]
+      },
+      {
+        "n": 157,
+        "q": "In the second paragraph, the word \"saturated\" is closest in meaning to",
+        "options": [
+          "poorly insulated",
+          "at full capacity",
+          "financially insolvent",
+          "temporarily disconnected"
+        ],
+        "answer": "B",
+        "translation": "Trong đoạn thứ hai, từ \"saturated\" gần nghĩa nhất với cụm từ nào? — \"at full capacity\" (đã quá tải/đầy công suất).",
+        "explanation": "Câu mô tả tình huống tua-bin phải ngừng chạy vào giờ gió mạnh vì đường dây truyền tải đã \"saturated\" — tức đầy tải, không thể tiếp nhận thêm dòng điện (\"at full capacity\").",
+        "vocab": [
+          ["saturated", "adj.", "bão hòa, đầy tải hoàn toàn"],
+          ["idle", "v.", "cho ngừng chạy tạm thời"],
+          ["valuation discount", "n. phr.", "mức chiết khấu định giá"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 158-160 refer to the following meeting minutes:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">AUDIT COMMITTEE — SUMMARY MINUTES (EXCERPT)</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Date: 8 April | Chair: Elena Vance (Independent Director)<br>Attendees: Chief Audit Executive (CAE), Chief Financial Officer (CFO), External Audit Partner</p><p class=\"mt-2\"><strong>Item 3: Segregation of Duties in Treasury Operations</strong><br>The CAE reported that a surprise audit of the Singapore regional treasury center uncovered one senior analyst holding simultaneous system permissions to create new vendor profiles and release wire payments up to $100,000. Although sample testing confirmed that no unauthorized disbursements occurred, the committee classified the lapse as a material control deficiency.</p><p class=\"mt-2\">The CFO proposed remediating the vulnerability through quarterly supervisory log reviews. However, the Chair rejected monitoring alone as insufficient and directed management to revoke dual system access within five business days and implement automated two-person approval across all regional payment portals.</p></div>",
+    "questions": [
+      {
+        "n": 158,
+        "q": "What did the surprise audit of the Singapore treasury center reveal?",
+        "options": [
+          "A single employee could both establish vendor records and authorize substantial payments.",
+          "Unauthorized wire transfers exceeding $100,000 had been concealed from regional managers.",
+          "Quarterly supervisory logs had been deleted before the external partner arrived.",
+          "Automated two-person approval had failed to block fraudulent supplier profiles."
+        ],
+        "answer": "A",
+        "translation": "Cuộc kiểm toán đột xuất tại trung tâm ngân quỹ Singapore đã phát hiện điều gì? — Một nhân viên đơn lẻ vừa có thể tạo hồ sơ nhà cung cấp vừa có thể phê duyệt giải ngân các khoản tiền lớn.",
+        "explanation": "Biên bản ghi nhận một chuyên viên cấp cao nắm đồng thời quyền tạo hồ sơ nhà cung cấp mới và giải ngân chuyển khoản tới 100.000 đô la (\"holding simultaneous system permissions to create new vendor profiles and release wire payments\"), dù chưa xảy ra chi trả trái phép nào.",
+        "vocab": [
+          ["segregation of duties", "n. phr.", "nguyên tắc phân tách nhiệm vụ"],
+          ["control deficiency", "n. phr.", "khiếm khuyết trong hệ thống kiểm soát"],
+          ["wire payment", "n. phr.", "thanh toán chuyển khoản ngân hàng"]
+        ]
+      },
+      {
+        "n": 159,
+        "q": "How did Ms. Vance respond to the CFO's proposed remediation plan?",
+        "options": [
+          "She endorsed quarterly log reviews as an interim safeguard.",
+          "She agreed to delay access revocation until the next quarterly meeting.",
+          "She instructed the external auditor to take over Singapore payment approvals.",
+          "She overruled periodic review as inadequate and mandated preventive system controls."
+        ],
+        "answer": "D",
+        "translation": "Bà Vance đã phản ứng thế nào trước phương án khắc phục mà CFO đề xuất? — Bà bác bỏ việc chỉ rà soát định kỳ vì không đủ và yêu cầu áp dụng kiểm soát hệ thống mang tính phòng ngừa.",
+        "explanation": "Chủ tọa Elena Vance bác bỏ đề xuất chỉ rà soát nhật ký hằng quý (\"rejected monitoring alone as insufficient\") và chỉ đạo thu hồi quyền kép trong 5 ngày làm việc đồng thời thiết lập phê duyệt tự động hai người.",
+        "vocab": [
+          ["remediate", "v.", "khắc phục, sửa chữa lỗ hổng"],
+          ["revoke", "v.", "thu hồi (quyền truy cập/giấy phép)"],
+          ["supervisory", "adj.", "thuộc về giám sát"]
+        ]
+      },
+      {
+        "n": 160,
+        "q": "Which of the following is NOT true according to the minutes?",
+        "options": [
+          "Sample testing found no evidence of improper cash outflows.",
+          "The Singapore treasury anomaly was first reported by the external audit partner.",
+          "Management was given one business week to remove the overlapping permissions.",
+          "The committee regarded the permission overlap as a serious control flaw."
+        ],
+        "answer": "B",
+        "translation": "Điều nào sau đây KHÔNG đúng theo biên bản họp? — Việc bất thường tại ngân quỹ Singapore được báo cáo đầu tiên bởi đối tác kiểm toán bên ngoài.",
+        "explanation": "Biên bản nêu rõ Giám đốc điều hành kiểm toán nội bộ (\"The CAE reported that a surprise audit...\") là người báo cáo phát hiện này, không phải đối tác kiểm toán bên ngoài. Ba chi tiết còn lại đều khớp hoàn toàn với văn bản.",
+        "vocab": [
+          ["outflow", "n.", "dòng tiền chi ra"],
+          ["overlap", "n./v.", "sự chồng chéo"],
+          ["anomaly", "n.", "điểm bất thường"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 161-163 refer to the following maritime bulletin:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">NORTH ATLANTIC CARRIER ALLIANCE — CARBON SURCHARGE SCHEDULE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Beginning Q3, voyages calling at European Economic Area ports will carry a separate Emissions Compliance Adjustment (ECA) reflecting regional carbon-allowance prices. Because biodiesel blends reduce lifecycle emissions, shippers booking certified biofuel allocations receive discounted ECA rates per forty-foot equivalent unit (FEU).</p><table class=\"mt-2 w-full text-left\"><tr><th>Corridor</th><th>Standard ECA / FEU</th><th>Biofuel-Linked ECA / FEU</th></tr><tr><td>East Asia – Rotterdam</td><td>$148</td><td>$64</td></tr><tr><td>US East Coast – Antwerp</td><td>$92</td><td>$41</td></tr><tr><td>Mediterranean – Hamburg</td><td>$76</td><td>$33</td></tr></table><p class=\"mt-2\">Note: Biofuel-linked rates apply only to bookings confirmed at least fourteen days prior to vessel cut-off and cannot be combined with annual volume rebates.</p></div>",
+    "questions": [
+      {
+        "n": 161,
+        "q": "Why is the Emissions Compliance Adjustment being introduced?",
+        "options": [
+          "To pass through carbon-pricing costs on voyages serving European Economic Area ports",
+          "To subsidize port expansion projects in East Asia and the US East Coast",
+          "To replace all conventional marine fuel with biodiesel by the third quarter",
+          "To penalize shippers that book containers more than fourteen days before departure"
+        ],
+        "answer": "A",
+        "translation": "Vì sao khoản Điều chỉnh Tuân thủ Phát thải (ECA) được áp dụng? — Nhằm chuyển phần chi phí định giá cacbon đối với các hải trình ghé cảng thuộc Khu vực Kinh tế Châu Âu.",
+        "explanation": "Thông báo giải thích khoản phụ phí riêng ECA phản ánh giá hạn ngạch cacbon khu vực đối với các chuyến tàu cập cảng thuộc Khu vực Kinh tế Châu Âu (\"reflecting regional carbon-allowance prices\").",
+        "vocab": [
+          ["carbon allowance", "n. phr.", "hạn ngạch phát thải cacbon"],
+          ["lifecycle emissions", "n. phr.", "phát thải theo vòng đời"],
+          ["vessel cut-off", "n. phr.", "hạn chót giao hàng trước khi tàu đóng cửa nhận hàng"]
+        ]
+      },
+      {
+        "n": 162,
+        "q": "What condition must a shipper meet to qualify for the $64 ECA rate on the East Asia – Rotterdam route?",
+        "options": [
+          "Confirm the booking within fourteen days after the vessel departs",
+          "Ship exclusively refrigerated containers on Mediterranean routes",
+          "Relinquish eligibility for annual volume rebates on that booking",
+          "Purchase carbon allowances directly from European port authorities"
+        ],
+        "answer": "C",
+        "translation": "Chủ hàng phải đáp ứng điều kiện nào để được hưởng mức ECA 64 đô la trên tuyến Đông Á – Rotterdam? — Từ bỏ quyền áp dụng chiết khấu sản lượng hằng năm đối với đơn đặt chỗ đó.",
+        "explanation": "Ghi chú cuối bảng nêu mức cước gắn với nhiên liệu sinh học không thể kết hợp cùng chiết khấu sản lượng hằng năm (\"cannot be combined with annual volume rebates\"), đồng thời phải xác nhận trước thời điểm đóng hàng ít nhất 14 ngày.",
+        "vocab": [
+          ["relinquish", "v.", "từ bỏ (quyền lợi)"],
+          ["volume rebate", "n. phr.", "chiết khấu theo sản lượng"],
+          ["biofuel blend", "n. phr.", "hỗn hợp nhiên liệu sinh học"]
+        ]
+      },
+      {
+        "n": 163,
+        "q": "What does the table indicate about the biofuel-linked ECA rates?",
+        "options": [
+          "They are higher than standard rates on shorter European coastal voyages.",
+          "They cut the compliance surcharge by more than half across every listed corridor.",
+          "They remain identical regardless of voyage distance.",
+          "They apply automatically to all spot bookings confirmed at the terminal gate."
+        ],
+        "answer": "B",
+        "translation": "Bảng số liệu cho thấy điều gì về mức ECA gắn với nhiên liệu sinh học? — Chúng cắt giảm phụ phí tuân thủ hơn một nửa trên mọi hành lang vận tải được liệt kê.",
+        "explanation": "Đối chiếu 3 tuyến: $64 < $74 (nửa của $148); $41 < $46 (nửa của $92); $33 < $38 (nửa của $76). Do đó mức cước nhiên liệu sinh học giảm hơn 50% trên cả ba tuyến.",
+        "vocab": [
+          ["corridor", "n.", "hành lang/tuyến vận tải"],
+          ["spot booking", "n. phr.", "đặt chỗ theo chuyến lẻ giao ngay"],
+          ["surcharge", "n.", "phụ phí"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 164-166 refer to the following memorandum:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">BOARD GOVERNANCE BRIEFING</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Nominating &amp; Governance Committee<br>From: Clara Cho, Corporate Secretary<br>Re: Institutional shareholder feedback ahead of the May AGM</p><p class=\"mt-2\">Following our spring outreach calls with holders representing 42 percent of voting shares, two recurring governance concerns require committee action before proxy materials are finalized. First, while shareholders endorsed our acquisition of Caldera Renewables, two major pension funds criticized the retention of a classified board structure, arguing that staggered three-year director terms insulate underperforming directors from annual accountability.</p><p class=\"mt-2\">Second, three proxy advisory firms flagged the overlap between our lead independent director's role on the Audit Committee and her outside directorship at a major legal supplier. To preempt an adverse voting recommendation on director re-elections, I recommend proposing a phased declassification amendment and reassigning the Audit Committee seat prior to publishing the proxy statement.</p></div>",
+    "questions": [
+      {
+        "n": 164,
+        "q": "What concern did the pension funds raise during spring shareholder outreach?",
+        "options": [
+          "The acquisition of Caldera Renewables diluted voting rights by 42 percent.",
+          "Staggered multi-year board elections shield directors from annual shareholder scrutiny.",
+          "Proxy materials were distributed after the May annual general meeting.",
+          "Independent directors received excessive compensation on the Audit Committee."
+        ],
+        "answer": "B",
+        "translation": "Các quỹ hưu trí đã nêu quan ngại gì trong đợt tiếp xúc cổ đông mùa xuân? — Cơ chế bầu hội đồng quản trị xen kẽ nhiều năm giúp che chắn thành viên hội đồng khỏi sự giám sát thường niên của cổ đông.",
+        "explanation": "Hai quỹ hưu trí phê phán cấu trúc hội đồng phân kỳ (classified board) với nhiệm kỳ 3 năm xen kẽ vì nó giúp các thành viên kém hiệu quả tránh khỏi trách nhiệm giải trình hằng năm (\"insulate underperforming directors from annual accountability\").",
+        "vocab": [
+          ["classified board", "n. phr.", "hội đồng quản trị phân kỳ (bầu xen kẽ từng phần)"],
+          ["staggered", "adj.", "xếp xen kẽ, lệch pha thời gian"],
+          ["proxy statement", "n. phr.", "tài liệu ủy quyền biểu quyết đại hội cổ đông"]
+        ]
+      },
+      {
+        "n": 165,
+        "q": "Why did proxy advisory firms question the lead independent director's Audit Committee seat?",
+        "options": [
+          "She holds more than 42 percent of the company's outstanding voting shares.",
+          "She voted against the acquisition of Caldera Renewables at the previous AGM.",
+          "She lacked prior financial audit experience required by corporate bylaws.",
+          "She serves on the board of an external firm providing legal services to the company."
+        ],
+        "answer": "D",
+        "translation": "Vì sao các công ty tư vấn ủy quyền đặt dấu hỏi về ghế của thành viên độc lập trưởng tại Ủy ban Kiểm toán? — Bà đang ngồi trong hội đồng quản trị của một đơn vị bên ngoài cung cấp dịch vụ pháp lý cho công ty.",
+        "explanation": "Đoạn hai chỉ ra bà đồng thời là thành viên hội đồng quản trị bên ngoài tại một nhà cung cấp dịch vụ pháp lý lớn (\"her outside directorship at a major legal supplier\"), gây xung đột lợi ích tiềm ẩn đối với vai trò giám sát kiểm toán.",
+        "vocab": [
+          ["proxy advisory firm", "n. phr.", "tổ chức tư vấn biểu quyết cổ đông"],
+          ["outside directorship", "n. phr.", "chức danh thành viên HĐQT tại tổ chức bên ngoài"],
+          ["preempt", "v.", "chủ động ngăn chặn trước"]
+        ]
+      },
+      {
+        "n": 166,
+        "q": "What is Ms. Cho's tone regarding the recommended governance reforms?",
+        "options": [
+          "Defensive and confrontational",
+          "Dismissive and skeptical",
+          "Pragmatic and proactive",
+          "Detached and indifferent"
+        ],
+        "answer": "C",
+        "translation": "Giọng điệu của bà Cho đối với các cải cách quản trị được đề xuất là gì? — Thực tế và chủ động phòng ngừa.",
+        "explanation": "Bà Cho tổng hợp khách quan phản hồi của 42% cổ đông và đề xuất sửa đổi lộ trình bỏ phân kỳ HĐQT cùng điều chuyển ghế Ủy ban Kiểm toán trước khi phát hành tài liệu đại hội nhằm chủ động tránh khuyến nghị bỏ phiếu bất lợi (\"To preempt an adverse voting recommendation\").",
+        "vocab": [
+          ["declassification", "n.", "việc bãi bỏ cơ chế bầu cử phân kỳ"],
+          ["adverse", "adj.", "bất lợi, ngược chiều"],
+          ["outreach", "n.", "hoạt động tiếp xúc, đối thoại"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 167-169 refer to the following legal update:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">CLIENT BRIEFING: ARBITRAL AWARD IN PATENT LICENSING DISPUTE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Yesterday, a three-member tribunal at the London Court of International Arbitration issued its final award in the royalty dispute between Vektor Optics and Lumina Instruments. Lumina had withheld $18 million in milestone royalties, contending that Vektor's core optical-coating patent was invalidated by prior academic publications.</p><p class=\"mt-2\">The tribunal rejected Lumina's invalidity defense, finding that the cited university papers omitted critical temperature-calibration parameters disclosed in Vektor's patent. Consequently, Lumina was ordered to pay $14.5 million in back royalties plus statutory interest. Notably, however, the panel denied Vektor's claim for punitive damages, ruling that Lumina's suspension of payments stemmed from a good-faith legal interpretation rather than willful contractual breach.</p></div>",
+    "questions": [
+      {
+        "n": 167,
+        "q": "On what grounds did the tribunal uphold Vektor Optics' patent?",
+        "options": [
+          "Academic publications are inadmissible under London arbitration rules.",
+          "Lumina Instruments waited too long to file its arbitration counterclaim.",
+          "Earlier scholarly articles did not reveal essential process calibration details.",
+          "Vektor agreed to lower its milestone royalties from $18 million to $14.5 million."
+        ],
+        "answer": "C",
+        "translation": "Hội đồng trọng tài đã giữ nguyên hiệu lực bằng sáng chế của Vektor Optics trên cơ sở nào? — Các bài báo học thuật trước đó không tiết lộ những thông số hiệu chuẩn quy trình thiết yếu.",
+        "explanation": "Hội đồng bác bỏ lập luận vô hiệu hóa sáng chế của Lumina vì các bài báo đại học được viện dẫn đã bỏ sót những thông số hiệu chuẩn nhiệt độ then chốt được công bố trong bằng sáng chế của Vektor (\"omitted critical temperature-calibration parameters\").",
+        "vocab": [
+          ["arbitral award", "n. phr.", "phán quyết trọng tài"],
+          ["invalidity defense", "n. phr.", "lập luận bào chữa cho rằng sáng chế vô hiệu"],
+          ["calibration", "n.", "sự hiệu chuẩn thông số"]
+        ]
+      },
+      {
+        "n": 168,
+        "q": "Why did the tribunal refuse to award punitive damages to Vektor Optics?",
+        "options": [
+          "Statutory interest fully compensated Vektor for its legal expenses.",
+          "Lumina's refusal to pay was not deemed a deliberate bad-faith violation.",
+          "Vektor failed to submit calibrated temperature data during the hearing.",
+          "International arbitration panels lack authority to order back royalties."
+        ],
+        "answer": "B",
+        "translation": "Vì sao hội đồng trọng tài từ chối tuyên bồi thường mang tính trừng phạt cho Vektor Optics? — Việc Lumina từ chối thanh toán không bị coi là hành vi vi phạm cố ý thiếu thiện chí.",
+        "explanation": "Đoạn cuối giải thích hội đồng bác yêu cầu bồi thường trừng phạt vì việc Lumina tạm ngừng trả tiền xuất phát từ cách diễn giải pháp lý thiện chí chứ không phải cố tình vi phạm hợp đồng (\"stemmed from a good-faith legal interpretation rather than willful contractual breach\").",
+        "vocab": [
+          ["punitive damages", "n. phr.", "tiền bồi thường mang tính trừng phạt"],
+          ["good-faith", "adj.", "thiện chí, trung thực"],
+          ["willful breach", "n. phr.", "hành vi vi phạm cố ý"]
+        ]
+      },
+      {
+        "n": 169,
+        "q": "What can be inferred about the financial outcome for Vektor Optics?",
+        "options": [
+          "It lost exclusive ownership of its optical-coating patent in academic markets.",
+          "It recovered a substantial portion of the disputed sum but less than the amount originally withheld.",
+          "It must reimburse Lumina Instruments for half of the tribunal's administrative fees.",
+          "It will receive $18 million immediately without statutory interest."
+        ],
+        "answer": "B",
+        "translation": "Có thể suy ra điều gì về kết quả tài chính đối với Vektor Optics? — Công ty thu hồi được phần lớn khoản tiền tranh chấp nhưng ít hơn số tiền bị giữ lại ban đầu.",
+        "explanation": "Lumina giữ lại 18 triệu đô la, nhưng phán quyết buộc Lumina trả 14,5 triệu đô la tiền bản quyền truy thu (cộng lãi luật định) và bác bỏ tiền phạt trừng phạt; điều này cho thấy Vektor thu hồi được phần lớn chứ không phải toàn bộ khoản gốc 18 triệu đô la.",
+        "vocab": [
+          ["back royalties", "n. phr.", "tiền bản quyền truy thu quá hạn"],
+          ["tribunal", "n.", "hội đồng trọng tài/tòa án"],
+          ["withhold", "v.", "giữ lại, tạm ngừng chi trả"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 170-172 refer to the following sustainability assurance note:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">INDEPENDENT ESG ASSURANCE STATEMENT (EXCERPT)</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Our firm performed a limited assurance engagement on selected environmental metrics in Borealis Semiconductor's 2026 Sustainability Report. Specifically, our verification covered Scope 1 and 2 greenhouse-gas emissions, closed-loop ultrapure water recycling rates, and renewable electricity certificates across all five fabrication facilities.</p><p class=\"mt-2\">Based on our inspection of utility invoices and continuous flow-meter logs, nothing came to our attention indicating material misstatement in the reported figures. However, readers should note that Scope 3 supply-chain emissions and post-consumer product disposal metrics fall outside the scope of this assurance engagement and rely entirely on unverified supplier self-declarations.</p></div>",
+    "questions": [
+      {
+        "n": 170,
+        "q": "What is the main limitation highlighted by the assurance provider?",
+        "options": [
+          "Scope 1 and 2 figures contained material misstatements requiring restatement.",
+          "Utility invoices from two fabrication facilities could not be located.",
+          "Supply-chain and end-of-life product figures were not independently verified.",
+          "Continuous flow-meter logs overstated closed-loop water recycling rates."
+        ],
+        "answer": "C",
+        "translation": "Giới hạn chính được đơn vị đảm bảo độc lập nhấn mạnh là gì? — Số liệu chuỗi cung ứng và xử lý sản phẩm cuối vòng đời chưa được kiểm chứng độc lập.",
+        "explanation": "Đoạn hai lưu ý người đọc rằng phát thải chuỗi cung ứng Phạm vi 3 và chỉ số thải bỏ sản phẩm sau tiêu dùng nằm ngoài phạm vi kiểm chứng và dựa hoàn toàn vào tự khai báo chưa xác minh của nhà cung cấp (\"fall outside the scope ... and rely entirely on unverified supplier self-declarations\").",
+        "vocab": [
+          ["limited assurance", "n. phr.", "đảm bảo có giới hạn (mức kiểm toán ESG)"],
+          ["material misstatement", "n. phr.", "sai sót trọng yếu"],
+          ["self-declaration", "n.", "bản tự kê khai"]
+        ]
+      },
+      {
+        "n": 171,
+        "q": "Which data sources did the auditors examine to verify Borealis's reported metrics?",
+        "options": [
+          "Municipal wastewater penalty assessments",
+          "Third-party supplier sustainability questionnaires",
+          "Customer product-disposal tracking logs",
+          "Electricity bills and automated water-flow records"
+        ],
+        "answer": "D",
+        "translation": "Các kiểm toán viên đã kiểm tra nguồn dữ liệu nào để xác minh số liệu công bố của Borealis? — Hóa đơn điện/tiện ích và nhật ký đo lưu lượng nước tự động.",
+        "explanation": "Câu đầu đoạn hai nêu rõ: \"Based on our inspection of utility invoices and continuous flow-meter logs...\", tương ứng với hóa đơn tiện ích và nhật ký đồng hồ đo lưu lượng liên tục.",
+        "vocab": [
+          ["utility invoice", "n. phr.", "hóa đơn dịch vụ tiện ích (điện/nước)"],
+          ["flow-meter", "n.", "đồng hồ đo lưu lượng"],
+          ["closed-loop", "adj.", "tuần hoàn khép kín"]
+        ]
+      },
+      {
+        "n": 172,
+        "q": "What does the phrase \"nothing came to our attention\" signify in this context?",
+        "options": [
+          "The auditors found no evidence of significant error within the verified scope.",
+          "The auditors declined to examine the renewable electricity certificates.",
+          "Borealis Semiconductor refused to disclose its Scope 1 emissions data.",
+          "No corrective environmental actions were taken by the company in 2026."
+        ],
+        "answer": "A",
+        "translation": "Cụm từ \"nothing came to our attention\" biểu thị điều gì trong ngữ cảnh này? — Các kiểm toán viên không phát hiện bằng chứng sai sót nghiêm trọng nào trong phạm vi được kiểm chứng.",
+        "explanation": "Đây là thuật ngữ chuẩn mực của báo cáo đảm bảo giới hạn (limited assurance): không có dấu hiệu nào lọt vào sự chú ý cho thấy có sai sót trọng yếu (\"indicating material misstatement\") trong các số liệu đã rà soát.",
+        "vocab": [
+          ["fabrication facility", "n. phr.", "nhà máy chế tạo (bán dẫn)"],
+          ["certificate", "n.", "chứng chỉ"],
+          ["engagement", "n.", "hợp đồng/đợt kiểm toán đảm bảo"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 173-175 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">MARITIME OPERATIONS CORRESPONDENCE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Henrik Lindholm, Chartering Manager, Baltic Bulk Carriers<br>To: Claims Department, TerraGrain Exports<br>Subject: MV Northern Star — Notice of Readiness &amp; laytime dispute</p><p class=\"mt-2\">We have reviewed your demurrage calculation for the MV Northern Star's recent wheat loading in Constanta and must respectfully reject the deduction of thirty-six hours from laytime. Your team contends that the Notice of Readiness (NOR) tendered at 06:00 on 4 March was invalid because the vessel had not yet passed phytosanitary hold inspection.</p><p class=\"mt-2\">Under Rider Clause 22 of our voyage charter, however, a valid NOR may be tendered \"whether in berth or not\" upon arrival at the customary anchorage, and inspection delays count toward laytime unless the holds fail inspection. Since surveyors passed all five holds on the first check at 18:00 the following day, laytime commenced six hours after the initial NOR.</p></div>",
+    "questions": [
+      {
+        "n": 173,
+        "q": "Why is Mr. Lindholm writing to TerraGrain Exports?",
+        "options": [
+          "To request a repeat phytosanitary inspection of the vessel's five cargo holds",
+          "To contest the charterer's exclusion of thirty-six hours from allowed loading time",
+          "To apologize for the vessel arriving late at the Constanta anchorage",
+          "To propose adding Rider Clause 22 to future Baltic Bulk Carriers contracts"
+        ],
+        "answer": "B",
+        "translation": "Vì sao ông Lindholm viết thư cho TerraGrain Exports? — Để phản đối việc bên thuê tàu trừ ba mươi sáu giờ khỏi thời gian làm hàng cho phép (laytime).",
+        "explanation": "Ông Lindholm viết thư bác bỏ việc bên thuê tàu trừ 36 giờ khỏi thời gian laytime (\"must respectfully reject the deduction of thirty-six hours from laytime\") và giải thích thời điểm bắt đầu tính laytime theo điều khoản hợp đồng thuê tàu.",
+        "vocab": [
+          ["laytime", "n.", "thời gian làm hàng cho phép theo hợp đồng tàu"],
+          ["Notice of Readiness", "n. phr.", "Thông báo sẵn sàng bốc/dỡ hàng (NOR)"],
+          ["phytosanitary", "adj.", "kiểm dịch thực vật"]
+        ]
+      },
+      {
+        "n": 174,
+        "q": "What happened when surveyors inspected the MV Northern Star's cargo holds?",
+        "options": [
+          "Inspection took place six hours after the Notice of Readiness was sent.",
+          "Two holds failed inspection and required fumigation before loading.",
+          "Surveyors refused to board the vessel until it moved into berth.",
+          "All five holds passed inspection on the initial examination."
+        ],
+        "answer": "D",
+        "translation": "Chuyện gì đã xảy ra khi giám định viên kiểm tra các hầm hàng của tàu MV Northern Star? — Toàn bộ năm hầm hàng đều đạt kiểm tra ngay trong lần kiểm tra đầu tiên.",
+        "explanation": "Câu cuối nêu rõ: \"Since surveyors passed all five holds on the first check at 18:00 the following day...\". Việc tàu vượt qua kiểm tra ngay lần đầu đồng nghĩa ngoại lệ \"trừ phi hầm hàng không đạt kiểm tra\" không được kích hoạt.",
+        "vocab": [
+          ["cargo hold", "n. phr.", "hầm chứa hàng trên tàu"],
+          ["surveyor", "n.", "giám định viên hàng hải"],
+          ["voyage charter", "n. phr.", "hợp đồng thuê tàu chuyến"]
+        ]
+      },
+      {
+        "n": 175,
+        "q": "Under Rider Clause 22, when did laytime officially begin?",
+        "options": [
+          "At 18:00 on 5 March",
+          "At 06:00 on 4 March",
+          "At 12:00 on 4 March",
+          "Upon completion of wheat loading"
+        ],
+        "answer": "C",
+        "translation": "Theo Điều khoản bổ sung 22, thời gian làm hàng chính thức bắt đầu khi nào? — Lúc 12:00 trưa ngày 4 tháng 3.",
+        "explanation": "NOR được gửi lúc 06:00 ngày 4 tháng 3 (\"tendered at 06:00 on 4 March\") và câu cuối kết luận \"laytime commenced six hours after the initial NOR\" — tức 06:00 + 6 giờ = 12:00 ngày 4 tháng 3.",
+        "vocab": [
+          ["tender", "v.", "gửi/trao chính thức (thông báo/hồ sơ)"],
+          ["anchorage", "n.", "khu neo đậu tàu"],
+          ["commence", "v.", "bắt đầu, khởi tính"]
+        ]
+      }
+    ]
+  }
+]

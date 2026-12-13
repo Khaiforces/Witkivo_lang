@@ -54,7 +54,7 @@ const LEVELS = {
   6: {
     label: '900–990',
     minVocab: 3,
-    seed: () => 918273645,
+    seed: num => (num === 1 ? 918273645 : 600000 + num * 7919),
     protect: 'to[àa]|Building|Appendix|Schedule|Clause|Track|Tier|Model|Group|Part|Section|Document'
   }
 };
@@ -101,16 +101,22 @@ function makeSchedule(seedInit) {
   return s;
 }
 
-// Đổi chữ cái A/B/C/D trong phần giải thích cho khớp vị trí đáp án mới (bỏ qua "Part A", "Room B"…).
+// Đổi chữ cái A/B/C/D trong phần giải thích cho khớp vị trí đáp án mới.
+// Không đụng nhãn không phải đáp án: "8:00 A.M.", "Tower B", "Side Door B", "Bus A", "Session B",
+// "Sector D", "Band E2", "Option B", "Neither A nor B", "Building C", "cấp B", "thang máy A"…
+const LABEL_BEFORE = /(?:A\.M\.|P\.M\.|Tower|Building|Room|Floor|Gate|Platform|Track|Tier|Model|Group|Part|Section|Clause|Appendix|Annex|Exhibit|Schedule|Session|Sector|Band|Option|Bus|Door|Terminal|Berth|Pier|Lot|Route|Type|Class|Grade|Zone|Hall|Stand|Booth|Desk|Unit|Table|Figure|Neither|cấp|máy)\s*$/i;
+
 function swapExplanationLetters(explanation, curChar, targetChar, protect) {
   if (!explanation || curChar === targetChar) return explanation;
-  const protectedBefore = new RegExp(`(?:${protect})\\s+$`, 'i');
+  const protectedBefore = new RegExp(`(?:${protect})\\s*$`, 'i');
   return String(explanation).replace(
     /(^|[\s.,;:(\/])([ABCD])(?=$|[\s.,;:)\/])/g,
     (match, prefix, letter, offset, fullStr) => {
       if (letter !== curChar && letter !== targetChar) return match;
-      const before = fullStr.slice(Math.max(0, offset - 20), offset + prefix.length);
-      if (protectedBefore.test(before)) return match;
+      const letterAt = offset + prefix.length;
+      if (/^\.\s?M\b/i.test(fullStr.slice(letterAt + 1, letterAt + 4))) return match; // giờ A.M./P.M.
+      const before = fullStr.slice(Math.max(0, letterAt - 30), letterAt);
+      if (LABEL_BEFORE.test(before) || protectedBefore.test(before)) return match;
       return prefix + (letter === curChar ? targetChar : curChar);
     }
   );
@@ -260,7 +266,7 @@ function build(level, testNum) {
   return { outPath, all, meta };
 }
 
-module.exports = { build };
+module.exports = { build, makeSchedule, LEVELS, swapExplanationLetters };
 
 if (require.main === module) {
   const [level, ...tests] = process.argv.slice(2);

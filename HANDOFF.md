@@ -1,6 +1,9 @@
 # Bộ 3 đề TOEIC tự soạn (600 câu) + audio neural TTS + ảnh Part 1
 
-Cập nhật: 12/12/2026 — **Đã chuyển toàn bộ phần TOEIC vào `en/toeic/`** (trang chủ `index.html` là trang chọn 7 ngôn ngữ; giữ `assets/images/brand/`, `favicon.ico`, `privacy.html`, `server.js`, `tools/` ở root). **Đã hoàn thành thêm Luyện nghe Level 4 (Test 03–05), Luyện nghe Level 1 (Test 04–05) và Luyện đọc Level 2 (Test 03–05)**.
+Cập nhật: 13/12/2026 — **Đã hoàn tất kiến trúc Cloudflare R2 + Supabase RPC bảo mật đề thi & đáp án**:
+- Tách toàn bộ 47 đề TOEIC (`mock=3`, `listening=27`, `reading=17`) thành **câu hỏi trắng không đáp án** trên R2 (`https://cdn.witkivo.com/en/toeic/questions/...`) kèm cache IndexedDB theo `version`, và **đáp án + dịch + giải thích** trong bảng `public.toeic_answers` (RLS chặn đọc trực tiếp, chấm qua `check_toeic_question` và `grade_toeic_mock_test`).
+- Gỡ bỏ `mock_tests_data.js`, `listening/level-*`, `reading/level-*` khỏi `en/toeic/index.html` và chặn publish lên Cloudflare Assets qua `.assetsignore`.
+- Trước đó đã hoàn thành: chuyển toàn bộ TOEIC vào `en/toeic/`, trang chủ chọn 7 ngôn ngữ (`index.html`), phòng thi `js/exam.js` chuẩn IIG (Full Test / từng Part, Directions, auto-play), Luyện nghe Lv4 (03–05), Lv1 (04–05), Luyện đọc Lv2 (03–05), Lv6 (02–04).
 
 ## Thành phẩm
 
@@ -306,3 +309,10 @@ node --check app.js
 - Biên dịch bằng `node tools/build_listening_test.js 3 2 3 4 5` → `listening/level-3/test-02.js` .. `test-05.js` (`node --check` OK).
 - Sinh trọn bộ **712 file MP3** neural TTS (`178` file/đề: `124` single + `54` full/group, giọng Narrator chuẩn `en-US-ChristopherNeural`) qua `python tools/build_level_listening_audio.py 3 2..5` tại `listening/audio/lv3-test-02..05/`.
 - Gắn vào `index.html` sau `listening/level-3/test-01.js`. Smoke test xác nhận 4 đề mới đạt `exercises=100`, `mp3=178`, `img=6`, `missImg=0`, `missAud=0`.
+
+## Cân bằng đáp án trong file nguồn Luyện đọc (13/12/2026)
+- `content/reading/level-6/test-02/*.json`: hoán vị phương án của 78 câu → phân bố đáp án **25/25/25/25** (trước: A=62, B=20, C=10, D=8; Part 7 đa Q176–200 từng 100% A), không còn 3 câu liền trùng. Không đổi câu hỏi/dịch/giải thích/đáp án đúng; `reading/level-6/test-02.js` build lại giống hệt từng byte (SHA256 không đổi) nên app không đổi gì.
+- `content/reading/level-6/test-03/*.json`: hoán vị 81 câu → **25/25/25/25** (trước: B=39, D=10) và phá **chuỗi A→B→C→D lặp 27 câu (Q104–130)** → chuỗi dài nhất còn 4 câu; sửa tay 1 chữ cái trong `explanation` Q169 cho khớp vị trí mới. Đáp án đúng/câu hỏi/bản dịch không đổi; `reading/level-6/test-03.js` build lại giống hệt từng byte.
+- Công cụ: `node tools/balance_reading_answers.js <level> [test...] [--dry]` — mượn lịch đáp án của builder nên key trên app giữ nguyên; in cảnh báo các câu có chữ cái A–D trong `explanation` để kiểm tra tay (không tự sửa).
+- 12 đề đọc còn lại vẫn lệch phân bố (nặng nhất: Level 6 Test 04 không có đáp án D; Level 1 Test 03, Level 2 Test 03/04 có D ≤ 5).
+- ✅ **Đã sửa lỗi builder `swapExplanationLetters`** (13/12/2026): trước đây nó đổi bừa mọi chữ cái A–D, phá 13 câu giải thích (`8:00 A.M.` → "D.M.", "Bus A" → "B", "Tower B" → "A", "Side Door B" → "C", "Session B" → "C", "Neither A nor B" → "Neither B nor B", "Sector D" → "A"…). Giờ chỉ đổi khi chữ cái thật sự nói về đáp án; giữ nguyên giờ A.M./P.M. và nhãn (Tower/Building/Room/Bus/Door/Session/Sector/Band/Option/cấp…). Đã build lại 15 đề, đáp án/câu hỏi/phương án/bản dịch **không đổi**, chỉ 5 file build thay đổi (`lv1 t02`, `lv1 t03`, `lv2 t01`, `lv2 t04`, `lv3 t02`) + `lv6 t04` (file mới chưa commit). Test: `node tools/test_reading_swap.js` (19 ca). Đã bump `?v=20261213d` cho 6 file trong `index.html` để trình duyệt không dùng bản cache cũ.

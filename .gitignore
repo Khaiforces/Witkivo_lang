@@ -8,3 +8,5 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+tools/.export_r2/
+tools/.export_supabase/

@@ -1,0 +1,574 @@
+[
+  {
+    "passageTitle": "Questions 147-148 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">INTERNAL E-MAIL</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Leveraged Finance Underwriting Team<br>From: Henrik Lindqvist, Managing Director, Credit Risk<br>Re: Aldergate Logistics Term Loan B — Covenant Revision</p><p class=\"mt-2\">Before we circulate the preliminary offering memorandum to institutional investors tomorrow morning, our credit committee has instructed the deal team to revisit two structural assumptions in the Aldergate Logistics model. Recent customs data indicate that container throughput at the borrower's primary coastal hub contracted by eleven percent over the past two quarters—a steeper deceleration than management's base case had anticipated.</p><p class=\"mt-2\">Accordingly, we cannot underwrite the facility at 5.5 times leverage without adding a quarterly interest-coverage maintenance covenant and tightening the permitted-debt basket. Please update the downside sensitivity tab and confirm whether the sponsor is amenable to these revisions by 4:00 P.M. today; otherwise, we will defer launch until next week.</p></div>",
+    "questions": [
+      {
+        "n": 147,
+        "q": "What is the primary purpose of Mr. Lindqvist's e-mail?",
+        "options": [
+          "To notify institutional investors that the Aldergate Logistics bond offering has been postponed",
+          "To challenge the accuracy of recent coastal customs throughput statistics",
+          "To require stricter credit protections and revised financial modeling before launching a loan deal",
+          "To authorize an increase in the borrower's leverage ratio to 5.5 times"
+        ],
+        "answer": "C",
+        "translation": "Mục đích chính của e-mail của ông Lindqvist là gì? — Yêu cầu bổ sung các điều khoản bảo vệ tín dụng chặt chẽ hơn và cập nhật mô hình tài chính trước khi phát hành thương vụ vay.",
+        "explanation": "Ông Lindqvist yêu cầu nhóm phụ trách xem xét lại mô hình, bổ sung điều khoản duy trì tỷ lệ bao phủ lãi vay, siết rổ nợ được phép ('adding a quarterly interest-coverage maintenance covenant and tightening the permitted-debt basket') và cập nhật kịch bản bất lợi trước khi gửi tài liệu chào bán. Việc hoãn phát hành chỉ xảy ra nếu nhà tài trợ không đồng ý trước 4 giờ chiều, chứ chưa thông báo hoãn cho nhà đầu tư.",
+        "vocab": [
+          ["throughput", "n.", "lưu lượng hàng hóa thông qua"],
+          ["deceleration", "n.", "sự giảm tốc, chững lại"],
+          ["amenable", "adj.", "sẵn lòng chấp thuận, hợp tác"]
+        ]
+      },
+      {
+        "n": 148,
+        "q": "What can be inferred about the credit committee's attitude toward management's base-case projections?",
+        "options": [
+          "It expects them to outperform coastal customs benchmarks next quarter.",
+          "It considers them overly optimistic in light of recent operational metrics.",
+          "It believes they already account for an eleven-percent drop in container volume.",
+          "It prefers removing maintenance covenants to accelerate investor bookbuilding."
+        ],
+        "answer": "B",
+        "translation": "Có thể suy ra điều gì về thái độ của ủy ban tín dụng đối với dự báo kịch bản cơ sở của ban điều hành? — Ủy ban cho rằng các dự báo đó quá lạc quan xét theo các chỉ số vận hành gần đây.",
+        "explanation": "Bài viết nêu lưu lượng container giảm 11% — 'a steeper deceleration than management's base case had anticipated' (mức giảm sâu hơn so với dự tính trong kịch bản cơ sở của ban điều hành), dẫn tới việc ủy ban không chấp thuận mức đòn bẩy 5,5 lần nếu thiếu ràng buộc bổ sung. Điều này hàm ý dự báo cơ sở đã đánh giá quá lạc quan.",
+        "vocab": [
+          ["base case", "n. phr.", "kịch bản cơ sở trong mô hình tài chính"],
+          ["underwrite", "v.", "bảo lãnh phát hành, cam kết thu xếp vốn"],
+          ["defer", "v.", "hoãn lại"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 149-151 refer to the following policy notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">INFORMATION SECURITY POLICY UPDATE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Policy ID: SEC-408 | Effective Date: 1 June<br>Scope: All Cloud Infrastructure &amp; Database Engineering Personnel</p><p class=\"mt-2\">To fortify production environments against credential hijacking, standing administrative privileges on cloud encryption key vaults will be abolished on 1 June. Going forward, engineers requiring access to hardware security modules must submit an automated just-in-time elevation request linked to an approved change-management ticket. Granted sessions will expire automatically after forty-five minutes and cannot be renewed without peer sign-off.</p><p class=\"mt-2\">In the event of a severity-one security incident, the on-call incident commander may invoke an emergency break-glass token stored in dual-custody offline vaults. Every break-glass invocation triggers an immediate alert to the audit committee and mandates a post-incident forensic review within forty-eight hours.</p></div>",
+    "questions": [
+      {
+        "n": 149,
+        "q": "The word 'standing' in paragraph 1 is closest in meaning to",
+        "options": ["erect", "prominent", "permanent", "vacant"],
+        "answer": "C",
+        "translation": "Từ 'standing' trong đoạn 1 gần nghĩa nhất với từ nào? — Vĩnh viễn / thường trực (permanent).",
+        "explanation": "Trong ngữ cảnh phân quyền hệ thống ('standing administrative privileges... will be abolished' thay bằng 'just-in-time elevation request' hết hạn sau 45 phút), 'standing' mang nghĩa quyền truy cập được cấp thường trực, dài hạn ('permanent'), đối lập với quyền tạm thời theo yêu cầu.",
+        "vocab": [
+          ["fortify", "v.", "gia cố, tăng cường bảo vệ"],
+          ["elevation", "n.", "sự nâng cấp đặc quyền truy cập"],
+          ["dual-custody", "adj.", "giám sát kép bởi hai người độc lập"]
+        ]
+      },
+      {
+        "n": 150,
+        "q": "Which of the following is NOT stated as a requirement under the updated policy?",
+        "options": [
+          "Two engineers must jointly approve every routine forty-five-minute session before it begins.",
+          "Temporary elevated sessions terminate automatically after forty-five minutes.",
+          "Routine key-vault access requests must reference an authorized change ticket.",
+          "Emergency token usage requires a forensic review within two days of the event."
+        ],
+        "answer": "A",
+        "translation": "Điều nào sau đây KHÔNG được nêu là yêu cầu theo chính sách cập nhật? — Hai kỹ sư phải cùng phê duyệt mỗi phiên 45 phút thông thường trước khi phiên bắt đầu.",
+        "explanation": "Theo bài, phê duyệt đồng nghiệp ('peer sign-off') chỉ bắt buộc khi muốn gia hạn phiên ('cannot be renewed without peer sign-off'), chứ không phải trước khi phiên thông thường bắt đầu. Các phương án còn lại đều được nêu rõ (liên kết ticket thay đổi, tự hết hạn sau 45 phút, rà soát điều tra trong 48 giờ).",
+        "vocab": [
+          ["abolish", "v.", "bãi bỏ hoàn toàn"],
+          ["forensic", "adj.", "thuộc điều tra kỹ thuật, truy vết"],
+          ["invocation", "n.", "việc kích hoạt, viện dẫn sử dụng"]
+        ]
+      },
+      {
+        "n": 151,
+        "q": "What is implied about the emergency break-glass token?",
+        "options": [
+          "It can be retrieved remotely from standard cloud key vaults.",
+          "It grants unlimited access to engineers who forget to file a change ticket.",
+          "It eliminates the need for audit committee oversight during peak hours.",
+          "It is intended only for extraordinary disruptions rather than daily maintenance."
+        ],
+        "answer": "D",
+        "translation": "Điều gì được ngụ ý về mã dự phòng khẩn cấp (break-glass token)? — Nó chỉ dành cho các sự cố đặc biệt nghiêm trọng chứ không phải bảo trì hằng ngày.",
+        "explanation": "Mã này chỉ được dùng khi xảy ra sự cố mức độ nghiêm trọng cấp một ('severity-one security incident'), lưu giữ ngoại tuyến theo cơ chế giữ kép, lập tức báo động tới ủy ban kiểm toán và bắt buộc điều tra hậu sự cố trong 48 giờ — hàm ý nó là cơ chế bất khả kháng chứ không dùng cho vận hành thường nhật.",
+        "vocab": [
+          ["offline vault", "n. phr.", "kho lưu trữ tách mạng ngoại tuyến"],
+          ["oversight", "n.", "sự giám sát"],
+          ["disruption", "n.", "sự gián đoạn nghiêm trọng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 152-154 refer to the following contract excerpt:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">MASTER STRATEGY ADVISORY AGREEMENT (EXCERPT)</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Section 6. Intellectual Property &amp; Methodology<br>All bespoke market-sizing models, diagnostic deliverables, and capital-allocation roadmaps produced specifically for the Client under this Statement of Work shall become the exclusive property of the Client upon full settlement of invoiced retainers. Notwithstanding the foregoing, the Consultant retains sole title to all pre-existing analytical frameworks, proprietary software scripts, and anonymized cross-industry benchmarks utilized in formulating such deliverables.</p><p class=\"mt-2\">Section 9. Contingent Success Fee<br>In addition to monthly fixed retainers, the Consultant shall be entitled to a performance fee equal to 1.25 percent of verified annualized procurement savings exceeding $12 million, provided such savings are sustained across two consecutive post-implementation quarters and certified by the Client's external auditor.</p></div>",
+    "questions": [
+      {
+        "n": 152,
+        "q": "Under Section 6, when does the Client acquire ownership of the custom deliverables?",
+        "options": [
+          "After all billed retainer fees have been paid in full",
+          "Upon signing the initial Statement of Work",
+          "As soon as the anonymized benchmarks are compiled",
+          "Once annualized procurement savings surpass $12 million"
+        ],
+        "answer": "A",
+        "translation": "Theo Điều 6, khi nào Khách hàng có quyền sở hữu các sản phẩm bàn giao tùy biến? — Sau khi toàn bộ các khoản phí cố định đã xuất hóa đơn được thanh toán đầy đủ.",
+        "explanation": "Điều 6 quy định các mô hình và lộ trình thiết kế riêng cho Khách hàng chỉ trở thành tài sản độc quyền của Khách hàng khi 'upon full settlement of invoiced retainers' (sau khi thanh toán đủ các khoản phí duy trì đã lập hóa đơn).",
+        "vocab": [
+          ["bespoke", "adj.", "thiết kế riêng theo yêu cầu"],
+          ["retainer", "n.", "phí duy trì dịch vụ tư vấn"],
+          ["foregoing", "n.", "những điều vừa nêu ở trên"]
+        ]
+      },
+      {
+        "n": 153,
+        "q": "What right does the Consultant preserve under Section 6?",
+        "options": [
+          "The authority to resell the Client's capital-allocation roadmap to competitors",
+          "The right to withhold diagnostic reports until the success fee is certified",
+          "Ownership of previously developed tools and de-identified industry data",
+          "Exclusive control over the Client's internal procurement software"
+        ],
+        "answer": "C",
+        "translation": "Bên Tư vấn giữ lại quyền nào theo Điều 6? — Quyền sở hữu đối với các công cụ đã phát triển từ trước và dữ liệu ngành đã ẩn danh.",
+        "explanation": "Câu thứ hai của Điều 6 nêu Bên Tư vấn giữ toàn quyền đối với 'pre-existing analytical frameworks, proprietary software scripts, and anonymized cross-industry benchmarks' — được diễn giải lại bằng 'previously developed tools and de-identified industry data'.",
+        "vocab": [
+          ["anonymized", "adj.", "đã được ẩn danh hóa"],
+          ["sole title", "n. phr.", "quyền sở hữu duy nhất"],
+          ["deliverable", "n.", "sản phẩm bàn giao theo hợp đồng"]
+        ]
+      },
+      {
+        "n": 154,
+        "q": "Which condition is necessary for the Consultant to earn the fee described in Section 9?",
+        "options": [
+          "The Client's internal finance staff must waive external auditor certification.",
+          "Verified cost reductions must persist for at least six months after rollout.",
+          "Monthly fixed retainers must remain below 1.25 percent of total revenue.",
+          "Savings must originate solely from proprietary software licensing."
+        ],
+        "answer": "B",
+        "translation": "Điều kiện nào là cần thiết để Bên Tư vấn được hưởng khoản phí nêu tại Điều 9? — Mức cắt giảm chi phí đã xác minh phải được duy trì trong ít nhất sáu tháng sau khi triển khai.",
+        "explanation": "Điều 9 yêu cầu khoản tiết kiệm phải được duy trì qua 'two consecutive post-implementation quarters' (hai quý liên tiếp sau triển khai, tương đương ít nhất 6 tháng) và được kiểm toán viên độc lập xác nhận, đồng thời vượt ngưỡng 12 triệu USD.",
+        "vocab": [
+          ["contingent", "adj.", "tùy thuộc vào điều kiện phát sinh"],
+          ["consecutive", "adj.", "liên tiếp nhau"],
+          ["certify", "v.", "xác nhận, chứng thực"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 155-157 refer to the following operational report:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">BIOMANUFACTURING OPERATIONS BRIEFING</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Facility: Basel Clinical Supply Plant | Period: Q2<br>Prepared by: Dr. Nadia Al-Mansoor, VP of Technical Operations</p><p class=\"mt-2\">During the second quarter, our viral-vector production suite achieved a 94 percent batch-release rate across sixteen engineering runs, surpassing our internal target by four percentage points. However, two scheduled runs were placed on administrative hold after environmental monitoring detected transient particulate spikes inside Grade B airlocks during shift handover.</p><p class=\"mt-2\">Although subsequent sterility testing confirmed that product containment remained uncompromised, regulatory protocol prohibits releasing clinical material until gowning-audit retraining is documented for all cleanroom technicians. Consequently, shipment of Lot BV-309 to European trial depots has shifted by ten business days. Capital upgrades to automated airlock pressure interlocks have been expedited to Q3.</p></div>",
+    "questions": [
+      {
+        "n": 155,
+        "q": "What caused the delay in shipping Lot BV-309 to European depots?",
+        "options": [
+          "Sterility assays revealed contamination inside the viral-vector vials.",
+          "The facility failed to meet its 90 percent quarterly batch-release benchmark.",
+          "Installation of automated pressure interlocks halted all Q2 production runs.",
+          "Mandatory retraining documentation was required following airlock monitoring alerts."
+        ],
+        "answer": "D",
+        "translation": "Nguyên nhân nào dẫn đến việc chậm giao Lô BV-309 tới các kho thử nghiệm châu Âu? — Tài liệu đào tạo lại bắt buộc được yêu cầu sau các cảnh báo giám sát buồng đệm khí.",
+        "explanation": "Bài viết nêu hai lô bị tạm giữ hành chính sau khi phát hiện hạt bụi thoáng qua trong buồng đệm khí cấp B; dù kiểm tra vô trùng cho thấy sản phẩm không bị ảnh hưởng, quy định pháp lý không cho phép xuất lô cho đến khi hoàn tất hồ sơ đào tạo lại quy trình mặc đồ bảo hộ ('gowning-audit retraining is documented'). Do đó lô BV-309 bị lùi 10 ngày làm việc.",
+        "vocab": [
+          ["transient", "adj.", "thoáng qua, tạm thời"],
+          ["containment", "n.", "sự cô lập, bảo toàn vô trùng"],
+          ["interlock", "n.", "cơ chế khóa liên động"]
+        ]
+      },
+      {
+        "n": 156,
+        "q": "What is suggested about the product quality of the two held batches?",
+        "options": [
+          "Their sterility remained intact despite the environmental alert.",
+          "They had to be discarded due to airlock pressure failures.",
+          "They were rerouted to non-European clinical sites without testing.",
+          "They yielded four percentage points less active material than expected."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được gợi ý về chất lượng sản phẩm của hai lô bị tạm giữ? — Độ vô trùng của chúng vẫn nguyên vẹn bất chấp cảnh báo môi trường.",
+        "explanation": "Cụm 'subsequent sterility testing confirmed that product containment remained uncompromised' chứng tỏ chất lượng vô trùng bên trong sản phẩm không bị ảnh hưởng; việc giữ hàng thuần túy do quy trình tuân thủ pháp quy.",
+        "vocab": [
+          ["uncompromised", "adj.", "không bị ảnh hưởng hay tổn hại"],
+          ["administrative hold", "n. phr.", "lệnh tạm giữ hành chính (chưa xuất xưởng)"],
+          ["expedite", "v.", "đẩy nhanh tiến độ"]
+        ]
+      },
+      {
+        "n": 157,
+        "q": "How is the overall tone of Dr. Al-Mansoor's briefing best described?",
+        "options": [
+          "Defensive and dismissive of regulatory oversight",
+          "Alarmist regarding impending plant closure",
+          "Measured and accountable regarding both gains and procedural setbacks",
+          "Speculative about future commercial drug pricing"
+        ],
+        "answer": "C",
+        "translation": "Giọng điệu tổng thể trong báo cáo của Tiến sĩ Al-Mansoor được mô tả đúng nhất như thế nào? — Điềm tĩnh, cân bằng và có trách nhiệm khi nêu cả thành tích lẫn trở ngại quy trình.",
+        "explanation": "Tác giả ghi nhận tỷ lệ xuất lô 94% vượt mục tiêu 4 điểm phần trăm, đồng thời thẳng thắn báo cáo sự cố giữ hai lô, giải thích rõ nguyên nhân tuân thủ quy định và biện pháp khắc phục đẩy nhanh nâng cấp thiết bị sang quý 3.",
+        "vocab": [
+          ["measured", "adj.", "điềm tĩnh, chừng mực"],
+          ["procedural", "adj.", "thuộc về quy trình thủ tục"],
+          ["setback", "n.", "trở ngại, bước lùi tạm thời"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 158-160 refer to the following financial news article:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">FINANCIAL SECTOR BRIEF</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">By Elena Rostova | Institutional Debt Markets</p><p class=\"mt-2\">For nearly a decade of ultra-low borrowing costs, private-credit funds routinely extended 'covenant-lite' loans to mid-sized buyouts, sacrificing early-warning financial triggers to win deal mandates away from commercial banks. That equilibrium is now reversing. With benchmark policy rates remaining elevated and refinancing walls looming across 2027 maturities, institutional lenders are reasserting strict leverage caps and cash-sweep mechanisms in newly syndicated facilities.</p><p class=\"mt-2\">According to a survey of forty European direct lenders, seventy-two percent now insist on monthly liquidity reporting before consenting to dividend recapitalizations. While private-equity sponsors warn that tighter documentation could slow acquisition velocity, analysts note that tighter covenants have already narrowed default-loss projections across senior secured portfolios.</p></div>",
+    "questions": [
+      {
+        "n": 158,
+        "q": "Why did private-credit funds previously offer 'covenant-lite' loans?",
+        "options": [
+          "To outbid traditional banks for corporate buyout financing deals",
+          "To comply with European central bank capital-adequacy directives",
+          "To force mid-sized borrowers to accelerate 2027 debt maturities",
+          "To eliminate the need for monthly liquidity reporting by commercial banks"
+        ],
+        "answer": "A",
+        "translation": "Vì sao trước đây các quỹ tín dụng tư nhân thường cấp các khoản vay nới lỏng điều khoản ('covenant-lite')? — Để cạnh tranh giành hợp đồng tài trợ mua lại doanh nghiệp từ các ngân hàng thương mại.",
+        "explanation": "Đoạn 1 nêu rõ trong kỷ nguyên lãi suất cực thấp, các quỹ tín dụng tư nhân nới lỏng điều khoản bảo vệ 'to win deal mandates away from commercial banks' (để giành lấy các thương vụ ủy thác tài trợ từ tay ngân hàng thương mại).",
+        "vocab": [
+          ["buyout", "n.", "thương vụ mua lại quyền kiểm soát doanh nghiệp"],
+          ["equilibrium", "n.", "trạng thái cân bằng"],
+          ["reassert", "v.", "khẳng định lại, áp dụng lại"]
+        ]
+      },
+      {
+        "n": 159,
+        "q": "The word 'walls' in paragraph 1 most nearly refers to",
+        "options": [
+          "regulatory barriers blocking foreign bank entry",
+          "physical firewalls separating trading desks",
+          "concentrated volumes of debt coming due simultaneously",
+          "strict bans on dividend recapitalizations"
+        ],
+        "answer": "C",
+        "translation": "Từ 'walls' trong đoạn 1 gần nghĩa nhất với điều gì? — Khối lượng lớn các khoản nợ tập trung đến hạn đáo hạn cùng lúc.",
+        "explanation": "Trong tài chính, cụm 'refinancing walls looming across 2027 maturities' chỉ 'bức tường đáo hạn' — tức lượng lớn khoản vay dồn vào thời điểm đáo hạn năm 2027 cần tái cấp vốn.",
+        "vocab": [
+          ["refinancing", "n.", "tái cấp vốn khoản nợ"],
+          ["maturity", "n.", "kỳ đáo hạn của công cụ nợ"],
+          ["cash-sweep", "n.", "cơ chế tự động trích tiền mặt dư để trả nợ"]
+        ]
+      },
+      {
+        "n": 160,
+        "q": "What tension is highlighted in the second paragraph?",
+        "options": [
+          "Analysts dispute whether senior secured portfolios face lower loss rates.",
+          "Buyout sponsors fear slower deal execution, whereas lenders value reduced credit losses.",
+          "Direct lenders refuse to finance any buyouts led by European sponsors.",
+          "Borrowers prefer monthly liquidity reporting over fixed interest rates."
+        ],
+        "answer": "B",
+        "translation": "Mâu thuẫn nào được nhấn mạnh trong đoạn thứ hai? — Các nhà tài trợ mua lại e ngại tốc độ chốt thương vụ chậm lại, trong khi bên cho vay coi trọng việc giảm tổn thất tín dụng.",
+        "explanation": "Đoạn 2 đối chiếu quan điểm của quỹ đầu tư vốn tư nhân ('private-equity sponsors warn that tighter documentation could slow acquisition velocity') với đánh giá tích cực về giảm thiểu tổn thất vỡ nợ ('narrowed default-loss projections across senior secured portfolios').",
+        "vocab": [
+          ["recapitalization", "n.", "tái cơ cấu nguồn vốn"],
+          ["velocity", "n.", "tốc độ triển khai giao dịch"],
+          ["senior secured", "adj. phr.", "có tài sản bảo đảm ưu tiên cao nhất"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 161-163 refer to the following advertisement:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">AETHERVAULT SOVEREIGN CLOUD — BUILT FOR REGULATED ENTERPRISE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Global investment banks and life-sciences innovators face an unforgiving trade-off: accelerating AI analytics without surrendering jurisdictional control over sensitive datasets. AetherVault resolves that tension through air-gapped key custody, customer-managed hardware security modules, and physically segregated compute nodes across twelve financial hubs.</p><p class=\"mt-2\">Unlike hyperscalers that pool metadata across shared control planes, AetherVault guarantees zero cross-border telemetry replication and backs every enterprise tenancy with a 99.995 percent uptime commitment. Our automated compliance engine maps workloads directly to ISO 27001, DORA, and GxP validation artifacts—cutting external audit preparation cycles by up to sixty percent. Schedule a technical architecture briefing before 30 September to qualify for complimentary migration engineering.</p></div>",
+    "questions": [
+      {
+        "n": 161,
+        "q": "Who is the primary target audience for this advertisement?",
+        "options": [
+          "Consumer mobile app developers seeking low-cost shared hosting",
+          "Independent hardware vendors manufacturing physical server racks",
+          "Retail e-commerce startups expanding cross-border advertising networks",
+          "Highly regulated institutions requiring strict data sovereignty and audit readiness"
+        ],
+        "answer": "D",
+        "translation": "Đối tượng khách hàng mục tiêu chính của quảng cáo này là ai? — Các tổ chức chịu sự quản lý nghiêm ngặt cần chủ quyền dữ liệu chặt chẽ và sẵn sàng cho kiểm toán.",
+        "explanation": "Bài quảng cáo hướng trực tiếp tới 'Global investment banks and life-sciences innovators' và nhấn mạnh lưu giữ khóa tách biệt, cô lập nút tính toán, không sao chép dữ liệu xuyên biên giới và đối chiếu chuẩn ISO 27001, DORA, GxP.",
+        "vocab": [
+          ["unforgiving", "adj.", "khắc nghiệt, không có chỗ cho sai sót"],
+          ["air-gapped", "adj.", "cô lập vật lý hoàn toàn khỏi mạng ngoài"],
+          ["tenancy", "n.", "môi trường thuê tài nguyên đám mây riêng biệt"]
+        ]
+      },
+      {
+        "n": 162,
+        "q": "How does AetherVault differentiate itself from large public cloud providers?",
+        "options": [
+          "It offers lower compute prices by pooling customer metadata centrally.",
+          "It waives ISO 27001 audits for financial institutions operating in twelve hubs.",
+          "It prevents shared control-plane metadata pooling and cross-border telemetry copying.",
+          "It outsources hardware key management to external consulting firms."
+        ],
+        "answer": "C",
+        "translation": "AetherVault tạo sự khác biệt so với các nhà cung cấp đám mây đại chúng lớn bằng cách nào? — Tránh gom siêu dữ liệu trên mặt phẳng điều khiển dùng chung và ngăn sao chép dữ liệu đo lường xuyên biên giới.",
+        "explanation": "Đoạn 2 nêu rõ: 'Unlike hyperscalers that pool metadata across shared control planes, AetherVault guarantees zero cross-border telemetry replication'. Các phương án khác đi ngược lại thông tin trong bài.",
+        "vocab": [
+          ["hyperscaler", "n.", "nhà cung cấp hạ tầng đám mây siêu quy mô"],
+          ["control plane", "n. phr.", "tầng điều khiển quản trị hạ tầng"],
+          ["complimentary", "adj.", "miễn phí (dịch vụ tặng kèm)"]
+        ]
+      },
+      {
+        "n": 163,
+        "q": "What incentive is offered to organizations that arrange a briefing prior to 30 September?",
+        "options": [
+          "A permanent discount on uptime service credits",
+          "Automatic certification under DORA and GxP standards",
+          "Free technical support for moving existing systems onto the platform",
+          "Dedicated physical compute nodes at no monthly fee"
+        ],
+        "answer": "C",
+        "translation": "Ưu đãi nào được dành cho các tổ chức đặt lịch trao đổi kỹ thuật trước ngày 30 tháng 9? — Hỗ trợ kỹ thuật miễn phí cho việc chuyển đổi hệ thống hiện có lên nền tảng.",
+        "explanation": "Câu cuối cùng đề cập 'complimentary migration engineering' (kỹ thuật di chuyển hệ thống miễn phí) cho đơn vị đặt lịch trước 30 tháng 9.",
+        "vocab": [
+          ["migration", "n.", "quá trình chuyển đổi dữ liệu/hệ thống"],
+          ["replication", "n.", "sự sao chép đồng bộ dữ liệu"],
+          ["artifact", "n.", "tài liệu bằng chứng kiểm định"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 164-166 refer to the following meeting minutes:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">BOARD REMUNERATION COMMITTEE — MINUTES (ABRIDGED)</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Date: 18 April | Chair: Margaret Vance (Independent Director)<br>In Attendance: General Counsel, Chief Human Resources Officer, External Compensation Advisor</p><p class=\"mt-2\">1. Share-Ownership Guidelines: The committee reviewed peer data from fourteen listed investment firms and voted unanimously to raise the Chief Executive Officer's mandatory equity holding multiple from four times to six times base salary, with a five-year compliance horizon for newly appointed officers.</p><p class=\"mt-2\">2. Clawback Expansion: Following shareholder feedback at last month's general meeting, legal counsel presented draft language enabling recoupment of vested performance shares in cases of gross risk-oversight negligence, regardless of whether an accounting restatement occurs. Adoption was deferred pending tax-enforceability verification in three European jurisdictions.</p></div>",
+    "questions": [
+      {
+        "n": 164,
+        "q": "What change did the committee formally approve during the meeting?",
+        "options": [
+          "An increase in the minimum equity value the CEO is required to hold",
+          "Immediate enforcement of a revised share-recoupment policy across Europe",
+          "A reduction in base salary for officers serving fewer than five years",
+          "The replacement of the external compensation advisor following shareholder feedback"
+        ],
+        "answer": "A",
+        "translation": "Ủy ban đã chính thức thông qua thay đổi nào trong cuộc họp? — Tăng giá trị cổ phần tối thiểu mà Tổng Giám đốc điều hành bắt buộc phải nắm giữ.",
+        "explanation": "Mục 1 ghi nhận ủy ban đã bỏ phiếu nhất trí nâng hệ số nắm giữ cổ phiếu bắt buộc của CEO từ gấp 4 lần lên gấp 6 lần lương cơ bản ('voted unanimously to raise the Chief Executive Officer's mandatory equity holding multiple from four times to six times base salary'). Việc mở rộng điều khoản thu hồi thưởng ở mục 2 mới bị tạm hoãn chờ rà soát thuế.",
+        "vocab": [
+          ["abridged", "adj.", "đã được rút gọn"],
+          ["unanimously", "adv.", "nhất trí hoàn toàn"],
+          ["equity holding", "n. phr.", "lượng cổ phần nắm giữ"]
+        ]
+      },
+      {
+        "n": 165,
+        "q": "Why was the expanded clawback provision NOT adopted at this session?",
+        "options": [
+          "Shareholders requested further revisions to accounting restatement rules.",
+          "Its legal enforceability regarding taxation in certain countries still needs confirmation.",
+          "The General Counsel had not yet drafted the revised legal language.",
+          "Independent directors disagreed over whether negligence should trigger recoupment."
+        ],
+        "answer": "B",
+        "translation": "Vì sao điều khoản mở rộng thu hồi thưởng CHƯA được thông qua tại phiên họp này? — Tính khả thi pháp lý liên quan đến thuế tại một số quốc gia vẫn cần được xác minh.",
+        "explanation": "Mục 2 giải thích rõ việc thông qua bị hoãn lại để chờ xác minh khả năng thực thi về mặt thuế tại ba khu vực pháp lý châu Âu ('Adoption was deferred pending tax-enforceability verification in three European jurisdictions').",
+        "vocab": [
+          ["recoupment", "n.", "sự thu hồi lại (tiền thưởng đã chi trả)"],
+          ["restatement", "n.", "sự điều chỉnh lại báo cáo tài chính"],
+          ["enforceability", "n.", "tính khả thi thực thi về mặt pháp lý"]
+        ]
+      },
+      {
+        "n": 166,
+        "q": "What can be inferred about the shareholder meeting held the previous month?",
+        "options": [
+          "The CEO was criticized for failing to meet the five-year equity compliance horizon.",
+          "Shareholders voted against benchmarking compensation against fourteen peer firms.",
+          "Investors urged tighter executive accountability even when financial statements are unchanged.",
+          "The General Counsel resigned due to cross-border tax disputes."
+        ],
+        "answer": "C",
+        "translation": "Có thể suy ra điều gì về đại hội cổ đông diễn ra tháng trước? — Các nhà đầu tư đã thúc giục siết chặt trách nhiệm giải trình của lãnh đạo ngay cả khi báo cáo tài chính không bị điều chỉnh lại.",
+        "explanation": "Cụm 'Following shareholder feedback at last month's general meeting, legal counsel presented draft language enabling recoupment... in cases of gross risk-oversight negligence, regardless of whether an accounting restatement occurs' ngụ ý cổ đông đã yêu cầu cơ chế quy trách nhiệm rộng hơn thay vì chỉ kích hoạt khi có sai sót kế toán phải lập lại báo cáo.",
+        "vocab": [
+          ["negligence", "n.", "sự tắc trách, thiếu cẩn trọng nghiêm trọng"],
+          ["accountability", "n.", "trách nhiệm giải trình"],
+          ["horizon", "n.", "khung thời gian thực hiện"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 167-169 refer to the following proposal schedule:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">STRATEGIC CLOUD TRANSFORMATION — FEE &amp; MILESTONE SCHEDULE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Prepared by: Veltrix Strategy Partners for: Meridian Bancorp</p><table class=\"mt-2 w-full text-left\"><tr><th>Phase</th><th>Deliverable</th><th>Duration</th><th>Fixed Fee</th></tr><tr><td>1. Diagnostic</td><td>Legacy workload inventory &amp; risk scoring</td><td>4 weeks</td><td>$140,000</td></tr><tr><td>2. Architecture</td><td>Zero-trust blueprint &amp; vendor TCO model</td><td>6 weeks</td><td>$215,000</td></tr><tr><td>3. Pilot</td><td>Core treasury sandbox migration</td><td>8 weeks</td><td>$290,000</td></tr><tr><td>4. Cutover</td><td>Production failover &amp; governance handover</td><td>6 weeks</td><td>$185,000</td></tr></table><p class=\"mt-2\">Note: Invoices are issued upon formal sign-off of each deliverable. Out-of-pocket travel expenses are billed separately at cost, capped at eight percent of the phase fee. If Veltrix fails to deliver Phase 2 or Phase 3 within the scheduled duration due to internal staffing shortages, the corresponding phase fee shall be discounted by ten percent.</p></div>",
+    "questions": [
+      {
+        "n": 167,
+        "q": "If Meridian Bancorp authorizes only the first two phases before halting the engagement, what is the maximum amount Veltrix could bill for travel expenses?",
+        "options": [
+          "$28,400",
+          "$17,200",
+          "$11,200",
+          "$35,500"
+        ],
+        "answer": "A",
+        "translation": "Nếu Meridian Bancorp chỉ phê duyệt hai giai đoạn đầu rồi dừng hợp đồng, số tiền tối đa Veltrix có thể xuất hóa đơn cho chi phí đi lại là bao nhiêu? — 28.400 đô la.",
+        "explanation": "Tổng phí cố định của Giai đoạn 1 ($140.000) và Giai đoạn 2 ($215.000) là $355.000. Chi phí đi lại bị giới hạn tối đa 8% mức phí giai đoạn: 8% × $355.000 = $28.400.",
+        "vocab": [
+          ["out-of-pocket", "adj.", "chi phí thực tế phát sinh trực tiếp"],
+          ["sign-off", "n.", "sự ký duyệt nghiệm thu chính thức"],
+          ["failover", "n.", "chuyển đổi dự phòng sang hệ thống mới"]
+        ]
+      },
+      {
+        "n": 168,
+        "q": "What would happen if Veltrix experienced consultant shortages that delayed Phase 3 to ten weeks?",
+        "options": [
+          "Phase 4 would automatically be canceled without penalty.",
+          "Meridian Bancorp would owe only $261,000 for Phase 3's fixed fee.",
+          "Travel expense reimbursement for Phase 3 would increase to ten percent.",
+          "Veltrix would be exempt from penalty because pilot delays are excluded."
+        ],
+        "answer": "B",
+        "translation": "Điều gì sẽ xảy ra nếu Veltrix gặp tình trạng thiếu chuyên gia tư vấn khiến Giai đoạn 3 bị kéo dài lên mười tuần? — Meridian Bancorp sẽ chỉ phải trả 261.000 đô la cho phí cố định của Giai đoạn 3.",
+        "explanation": "Giai đoạn 3 có thời lượng kế hoạch 8 tuần và phí $290.000. Phần ghi chú quy định nếu Veltrix chậm Giai đoạn 2 hoặc 3 do thiếu nhân sự nội bộ, phí giai đoạn tương ứng được giảm 10%: $290.000 − 10% ($29.000) = $261.000.",
+        "vocab": [
+          ["corresponding", "adj.", "tương ứng"],
+          ["authorization", "n.", "sự phê duyệt, cấp phép"],
+          ["handover", "n.", "sự bàn giao vận hành"]
+        ]
+      },
+      {
+        "n": 169,
+        "q": "Which of the following statements is supported by the schedule?",
+        "options": [
+          "Total cost of ownership analysis is produced during the Architecture phase.",
+          "Meridian Bancorp pays Veltrix prior to approving each phase's output.",
+          "The entire four-phase program is designed to finish within twenty weeks.",
+          "Phase 1 carries the same penalty discount for staffing delays as Phase 2."
+        ],
+        "answer": "A",
+        "translation": "Phát biểu nào sau đây được bảng kế hoạch chứng minh? — Phân tích tổng chi phí sở hữu (TCO) được thực hiện trong giai đoạn Kiến trúc.",
+        "explanation": "Dòng Phase 2 (Architecture) ghi sản phẩm bàn giao là 'Zero-trust blueprint & vendor TCO model' (trong tài chính/CNTT TCO = Total Cost of Ownership). C sai vì tổng thời gian là 4+6+8+6 = 24 tuần; B sai vì hóa đơn chỉ xuất sau khi nghiệm thu chính thức ('upon formal sign-off'); D sai vì điều khoản giảm giá chỉ nhắc tới Phase 2 và Phase 3.",
+        "vocab": [
+          ["blueprint", "n.", "bản thiết kế kiến trúc tổng thể"],
+          ["sandbox", "n.", "môi trường thử nghiệm cô lập"],
+          ["inventory", "n.", "bảng kiểm kê danh mục"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 170-172 refer to the following audit itinerary:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">EXTERNAL GxP COMPLIANCE AUDIT — SITE SCHEDULE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Auditing Body: Nordic Medicines Inspectorate | Lead Escort: Dr. Samuel Osei</p><table class=\"mt-2 w-full text-left\"><tr><th>Day</th><th>Site &amp; Unit</th><th>Primary Review Focus</th><th>Required Host</th></tr><tr><td>Mon, 12 Oct</td><td>Building A — Analytical Lab</td><td>HPLC calibration logs &amp; raw-data integrity</td><td>Lab QC Director</td></tr><tr><td>Tue, 13 Oct</td><td>Building C — Pilot Bioreactor</td><td>Batch deviation CAPA &amp; operator training files</td><td>Process Engineering Lead</td></tr><tr><td>Wed, 14 Oct</td><td>Building D — Cold Chain Hub</td><td>Excursion response &amp; dual-sensor redundancy</td><td>Global Logistics Manager</td></tr></table><p class=\"mt-2\">Inspectors have requested direct read-only access to the electronic archive forty-eight hours prior to arrival; paper printouts will not be accepted in lieu of raw audit trails. All site escorts must convene in Boardroom 2 at 8:00 A.M. daily for pre-audit briefing.</p></div>",
+    "questions": [
+      {
+        "n": 170,
+        "q": "When should the Nordic Medicines Inspectorate receive electronic archive access?",
+        "options": [
+          "At the conclusion of the cold-chain inspection",
+          "At 8:00 A.M. on Monday, 12 October",
+          "Immediately following the Tuesday bioreactor review",
+          "On Saturday, 10 October"
+        ],
+        "answer": "D",
+        "translation": "Khi nào Cơ quan Thanh tra Dược phẩm Bắc Âu cần được cấp quyền truy cập kho lưu trữ điện tử? — Vào thứ Bảy, ngày 10 tháng 10.",
+        "explanation": "Lịch thanh tra bắt đầu vào thứ Hai ngày 12 tháng 10, và đoạn ghi chú yêu cầu cấp quyền truy cập chỉ đọc trước khi đến 48 giờ ('forty-eight hours prior to arrival'), tức rơi vào thứ Bảy ngày 10 tháng 10.",
+        "vocab": [
+          ["itinerary", "n.", "lịch trình chi tiết"],
+          ["read-only", "adj.", "chế độ chỉ đọc (không chỉnh sửa)"],
+          ["in lieu of", "phrase", "thay cho, thay thế cho"]
+        ]
+      },
+      {
+        "n": 171,
+        "q": "Who is responsible for accompanying inspectors during the review of deviation corrective actions?",
+        "options": [
+          "The Lab QC Director",
+          "Only Dr. Samuel Osei without departmental hosts",
+          "The Global Logistics Manager",
+          "The Process Engineering Lead"
+        ],
+        "answer": "D",
+        "translation": "Ai chịu trách nhiệm tháp tùng thanh tra viên trong phần rà soát hành động khắc phục sai lệch? — Trưởng bộ phận Kỹ thuật Quy trình (Process Engineering Lead).",
+        "explanation": "Trong bảng lịch trình, ngày thứ Ba tại Building C xem xét 'Batch deviation CAPA' (hành động khắc phục và phòng ngừa sai lệch lô) có cột Required Host ghi rõ là 'Process Engineering Lead'.",
+        "vocab": [
+          ["deviation", "n.", "sai lệch quy trình"],
+          ["redundancy", "n.", "cơ chế dự phòng kép (cảm biến/hệ thống)"],
+          ["convene", "v.", "triệu tập, họp mặt"]
+        ]
+      },
+      {
+        "n": 172,
+        "q": "What can be inferred about the inspectors' approach to documentation?",
+        "options": [
+          "They intend to verify original digital records rather than static hard copies.",
+          "They will focus exclusively on cold-storage temperature failures.",
+          "They plan to interview laboratory technicians without supervisory hosts present.",
+          "They allow facilities to submit summarized spreadsheets instead of raw trails."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì về cách tiếp cận tài liệu của đoàn thanh tra? — Họ dự định kiểm chứng dữ liệu số nguyên bản thay vì các bản in giấy tĩnh.",
+        "explanation": "Câu 'paper printouts will not be accepted in lieu of raw audit trails' cùng yêu cầu truy cập trực tiếp kho lưu trữ điện tử trước 48 giờ cho thấy đoàn thanh tra muốn đối chiếu dữ liệu gốc trên hệ thống số chứ không chấp nhận bản in đối phó.",
+        "vocab": [
+          ["raw-data integrity", "n. phr.", "tính toàn vẹn của dữ liệu thô nguyên bản"],
+          ["audit trail", "n. phr.", "nhật ký truy vết mọi thay đổi hệ thống"],
+          ["printout", "n.", "bản in ra giấy"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 173-175 refer to the following survey summary:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">POST-ACQUISITION INTEGRATION PULSE SURVEY — EXECUTIVE BRIEF</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Prepared by: Cross-Border Integration Task Force | Sample: 118 Senior Directors (92% Response Rate)</p><p class=\"mt-2\">Six months after our acquisition of NordCloud Analytics, senior leaders across both legacy organizations report strong cultural convergence around client delivery standards (86 percent favorable). However, sentiment diverges sharply on compensation harmonization and infrastructure governance.</p><p class=\"mt-2\">Specifically, sixty-four percent of former NordCloud engineering directors express uncertainty regarding how legacy stock options will convert into the parent company's performance-unit structure. Meanwhile, nearly half of all respondents cite duplicate security reviews between acquired cloud clusters and corporate risk teams as the primary drag on enterprise client onboarding. Without prompt clarification of equity conversion ratios and streamlined security sign-offs, voluntary turnover among principal architects could erode projected deal synergies.</p></div>",
+    "questions": [
+      {
+        "n": 173,
+        "q": "In which area did respondents indicate the highest level of alignment?",
+        "options": [
+          "Shared commitment to client-service delivery norms",
+          "Equity conversion formulas for acquired staff",
+          "Streamlined security sign-offs for cloud clusters",
+          "Harmonized bonus structures across leadership tiers"
+        ],
+        "answer": "A",
+        "translation": "Những người tham gia khảo sát thể hiện mức độ đồng thuận cao nhất ở lĩnh vực nào? — Cam kết chung về chuẩn mực cung cấp dịch vụ khách hàng.",
+        "explanation": "Đoạn 1 ghi nhận 86% đánh giá tích cực về 'cultural convergence around client delivery standards' (sự hội tụ văn hóa xoay quanh các chuẩn mực phục vụ khách hàng), trong khi đãi ngộ và quản trị an ninh hạ tầng lại gây bất đồng.",
+        "vocab": [
+          ["convergence", "n.", "sự hội tụ, xích lại gần nhau"],
+          ["harmonization", "n.", "sự đồng bộ hóa, hài hòa hóa"],
+          ["synergy", "n.", "giá trị cộng hưởng sau sáp nhập"]
+        ]
+      },
+      {
+        "n": 174,
+        "q": "The word 'drag' in paragraph 2 is closest in meaning to",
+        "options": ["catalyst", "impediment", "benchmark", "incentive"],
+        "answer": "B",
+        "translation": "Từ 'drag' trong đoạn 2 gần nghĩa nhất với từ nào? — Vật cản, yếu tố kìm hãm (impediment).",
+        "explanation": "Cụm 'the primary drag on enterprise client onboarding' mô tả việc kiểm tra bảo mật trùng lặp là lực cản chính làm chậm quy trình tiếp nhận khách hàng doanh nghiệp, nên 'impediment' (trở ngại) là từ đồng nghĩa sát nhất.",
+        "vocab": [
+          ["impediment", "n.", "chướng ngại vật, yếu tố kìm hãm"],
+          ["onboarding", "n.", "quy trình tiếp nhận và triển khai ban đầu"],
+          ["erode", "v.", "làm xói mòn, bào mòn dần"]
+        ]
+      },
+      {
+        "n": 175,
+        "q": "What risk does the task force warn could undermine the acquisition's expected value?",
+        "options": [
+          "A decline in survey participation rates among legacy corporate directors",
+          "Departures of key technical specialists if pay and governance ambiguities persist",
+          "Immediate cancellation of all NordCloud client contracts within six months",
+          "Regulatory fines resulting from insufficient security reviews"
+        ],
+        "answer": "B",
+        "translation": "Nhóm đặc nhiệm cảnh báo rủi ro nào có thể làm suy giảm giá trị kỳ vọng của thương vụ mua lại? — Sự rời đi của các chuyên gia kỹ thuật chủ chốt nếu tình trạng mập mờ về đãi ngộ và quản trị kéo dài.",
+        "explanation": "Câu kết nêu rõ nếu không nhanh chóng làm rõ tỷ lệ chuyển đổi cổ phiếu và tinh gọn phê duyệt bảo mật, 'voluntary turnover among principal architects could erode projected deal synergies' (tỷ lệ nghỉ việc tự nguyện trong nhóm kiến trúc sư chủ chốt có thể làm xói mòn giá trị cộng hưởng dự kiến).",
+        "vocab": [
+          ["ambiguity", "n.", "sự mơ hồ, chưa rõ ràng"],
+          ["voluntary turnover", "n. phr.", "tỷ lệ nhân sự tự nguyện nghỉ việc"],
+          ["principal architect", "n. phr.", "kiến trúc sư trưởng hệ thống"]
+        ]
+      }
+    ]
+  }
+]

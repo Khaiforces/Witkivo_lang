@@ -1,0 +1,477 @@
+[
+  {
+    "passageTitle": "Questions 176-180 refer to the following e-mail and fee statement:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: E-mail</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Evelyn Cho, Group Treasurer, Helion Energy<br>To: Marcus Vance, Managing Director, Debt Capital Markets, Crestline Partners<br>Subject: Q1 Syndicated Facility Fee Statement — Discrepancies</p><p class=\"mt-2\">Dear Marcus,</p><p class=\"mt-2\">Thank you for sending over the Q1 billing summary for our $180 million revolving credit facility. Before our treasury team authorizes settlement, I need to flag two items on the statement that diverge from our executed credit agreement.</p><p class=\"mt-2\">First, while the drawn and undrawn balances accurately reflect our Q1 utilization, the undrawn commitment fee has been calculated at 0.50 percent per annum. Under Schedule B of the facility agreement, the undrawn rate drops to 0.35 percent per annum whenever our consolidated net leverage stays below 2.5 times—a threshold we satisfied throughout the first quarter, as confirmed in our February compliance certificate.</p><p class=\"mt-2\">Second, the $45,000 waiver and covenant amendment fee relates to our subsidiary divestiture in February. As documented in your 14 February side letter, Crestline Partners agreed to waive that administrative charge entirely. The structuring and agency fees are accurate and approved for payment once a corrected statement is issued.</p><p class=\"mt-2\">Best regards,<br>Evelyn Cho</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Fee Statement</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">CRESTLINE PARTNERS — Q1 SYNDICATED FACILITY STATEMENT<br>Borrower: Helion Energy | Total Facility: $180,000,000<br>Q1 Average Drawn Balance: $110,000,000 | Q1 Undrawn Portion: $70,000,000</p><table class=\"mt-2 w-full text-left\"><tr><th>Fee Component</th><th>Basis</th><th>Amount Billed</th></tr><tr><td>Structuring &amp; Arranging Fee</td><td>One-time closing fee</td><td>$240,000.00</td></tr><tr><td>Administrative Agent Fee</td><td>Annual agency retainer</td><td>$35,000.00</td></tr><tr><td>Undrawn Commitment Fee (Q1)</td><td>$70,000,000 at 0.50% p.a.</td><td>$87,500.00</td></tr><tr><td>Waiver &amp; Covenant Amendment Fee</td><td>February subsidiary divestiture</td><td>$45,000.00</td></tr><tr><td>Total Due</td><td></td><td>$407,500.00</td></tr></table><p class=\"mt-2\">Note: Quarterly commitment fees are calculated as exactly one-fourth of the applicable annual rate applied to the average undrawn portion.</p></div>",
+    "questions": [
+      {
+        "n": 176,
+        "q": "What is the primary purpose of Ms. Cho's e-mail?",
+        "options": [
+          "To dispute the Q1 average drawn balance reported by Crestline Partners",
+          "To submit Helion Energy's February consolidated leverage compliance certificate",
+          "To ask for a reduction in the annual administrative agent retainer",
+          "To request billing adjustments based on prior contractual terms before releasing funds"
+        ],
+        "answer": "D",
+        "translation": "Mục đích chính của e-mail của bà Cho là gì? — Yêu cầu điều chỉnh hóa đơn dựa trên các điều khoản đã ký kết trước đó trước khi giải ngân thanh toán.",
+        "explanation": "Bà Cho xác nhận số dư đã rút và chưa rút là đúng nhưng chỉ ra hai sai lệch so với hợp đồng tín dụng (mức phí cam kết chưa rút phải là 0,35% và phí miễn trừ tháng 2 đã được đồng ý xóa bỏ) trước khi bộ phận ngân quỹ phê duyệt thanh toán.",
+        "vocab": [
+          ["diverge", "v.", "chênh lệch, đi chệch khỏi"],
+          ["utilization", "n.", "mức độ sử dụng hạn mức vay"],
+          ["divestiture", "n.", "việc thoái vốn, bán công ty con"]
+        ]
+      },
+      {
+        "n": 177,
+        "q": "What can be inferred about Helion Energy's financial performance during the first quarter?",
+        "options": [
+          "Its consolidated net leverage exceeded 2.5 times due to the February divestiture.",
+          "It maintained a leverage ratio low enough to qualify for preferential commitment pricing.",
+          "It drew down the entire $180 million revolving facility in February.",
+          "It failed to deliver its quarterly compliance certificate on schedule."
+        ],
+        "answer": "B",
+        "translation": "Có thể suy ra điều gì về tình hình tài chính của Helion Energy trong quý I? — Công ty duy trì tỷ lệ đòn bẩy đủ thấp để đủ điều kiện hưởng mức phí cam kết ưu đãi.",
+        "explanation": "Bà Cho nêu tỷ lệ đòn bẩy ròng hợp nhất luôn dưới 2,5 lần suốt quý I ('consolidated net leverage stays below 2.5 times—a threshold we satisfied throughout the first quarter'), giúp công ty được hưởng mức phí giảm còn 0,35%/năm.",
+        "vocab": [
+          ["preferential", "adj.", "ưu đãi hơn mức thông thường"],
+          ["consolidated", "adj.", "hợp nhất (báo cáo tài chính)"],
+          ["revolving facility", "n. phr.", "hạn mức tín dụng tuần hoàn"]
+        ]
+      },
+      {
+        "n": 178,
+        "q": "Applying the 0.35 percent annual rate cited in the e-mail, how much was Helion Energy overcharged on the Q1 Undrawn Commitment Fee?",
+        "options": [
+          "$61,250.00",
+          "$26,250.00",
+          "$71,250.00",
+          "$105,000.00"
+        ],
+        "answer": "B",
+        "translation": "Áp dụng mức lãi suất năm 0,35% nêu trong e-mail, Helion Energy đã bị tính vượt bao nhiêu cho Phí Cam kết Chưa rút Quý I? — 26.250,00 đô la.",
+        "explanation": "Đối chiếu bảng sao kê cho thấy phần chưa rút là $70.000.000 và phí quý bằng 1/4 mức năm. Ở mức đúng 0,35%/năm: $70.000.000 × 0,35% ÷ 4 = $61.250,00. Hóa đơn tính $87.500,00 (ở mức 0,50%). Khoản thu vượt là $87.500,00 − $61.250,00 = $26.250,00.",
+        "vocab": [
+          ["undrawn", "adj.", "chưa rút vốn, chưa sử dụng"],
+          ["applicable", "adj.", "được áp dụng tương ứng"],
+          ["overcharge", "v.", "tính phí vượt mức quy định"]
+        ]
+      },
+      {
+        "n": 179,
+        "q": "Once both corrections requested in Ms. Cho's e-mail are applied, what will be the revised Total Due on the statement?",
+        "options": [
+          "$275,000.00",
+          "$381,250.00",
+          "$362,500.00",
+          "$336,250.00"
+        ],
+        "answer": "D",
+        "translation": "Sau khi áp dụng cả hai chỉnh sửa theo yêu cầu trong e-mail của bà Cho, Tổng số tiền phải trả đã điều chỉnh trên sao kê sẽ là bao nhiêu? — 336.250,00 đô la.",
+        "explanation": "Từ tổng cũ $407.500,00 trừ đi $26.250,00 tiền phí cam kết bị tính vượt và trừ tiếp $45.000,00 phí sửa đổi điều khoản đã được miễn (hoặc cộng $240.000 + $35.000 + $61.250) sẽ cho ra $336.250,00.",
+        "vocab": [
+          ["side letter", "n. phr.", "thư thỏa thuận phụ lục"],
+          ["waive", "v.", "miễn trừ, bỏ qua khoản thu"],
+          ["settlement", "n.", "việc thanh toán tất toán"]
+        ]
+      },
+      {
+        "n": 180,
+        "q": "Which fee component on the statement is NOT contested by Ms. Cho?",
+        "options": [
+          "The February subsidiary divestiture charge",
+          "The quarterly undrawn commitment calculation",
+          "The annual agency retainer",
+          "The consolidated leverage penalty"
+        ],
+        "answer": "C",
+        "translation": "Khoản phí nào trên sao kê KHÔNG bị bà Cho phản đối? — Khoản phí duy trì đại lý quản trị hằng năm.",
+        "explanation": "Bà Cho khẳng định rõ 'The structuring and agency fees are accurate and approved for payment'. Trong bảng, khoản đó là 'Administrative Agent Fee — Annual agency retainer' ($35.000).",
+        "vocab": [
+          ["contest", "v.", "tranh chấp, phản đối"],
+          ["structuring", "n.", "nghiệp vụ cấu trúc khoản vay"],
+          ["accurate", "adj.", "chính xác"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 181-185 refer to the following cloud proposal and internal e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: BastionCloud Enterprise Security Tiers</p><hr class=\"my-2 border-neutral-300\"><table class=\"mt-2 w-full text-left\"><tr><th>Specification</th><th>Tier Core</th><th>Tier Sovereign</th><th>Tier Sovereign Plus</th></tr><tr><td>Monthly Base Fee</td><td>$18,000</td><td>$29,500</td><td>$44,000</td></tr><tr><td>Data Residency</td><td>Multi-region US/EU</td><td>Single-country locked</td><td>Air-gapped dedicated nodes</td></tr><tr><td>Encryption Key Custody</td><td>Provider-managed KMS</td><td>Customer-managed HSM</td><td>Customer-managed dual HSM</td></tr><tr><td>Immutable Log Retention</td><td>90 days</td><td>365 days</td><td>7 years</td></tr><tr><td>SOC Incident SLA</td><td>60 minutes</td><td>30 minutes</td><td>15 minutes</td></tr></table><p class=\"mt-2\">Commercial Terms: Annual prepayment receives a 10 percent discount on monthly base fees. The one-time $25,000 migration engineering fee is waived on 24-month enterprise commitments.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Internal Engineering &amp; Risk E-mail</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Chief Information Security Officer<br>From: Tarik Mansour, Principal Cloud Architect<br>Subject: BastionCloud Tier Selection for Core Banking Migration</p><p class=\"mt-2\">I have completed our technical gap analysis against BastionCloud's proposal. While Tier Sovereign satisfies our single-country residency and customer-managed HSM policies, two regulatory constraints prevent us from adopting it. First, our banking supervisor mandates immutable audit log retention for a minimum of five years. Second, our board-approved cyber-resilience charter caps maximum SOC incident response times at twenty minutes.</p><p class=\"mt-2\">Accordingly, we must procure the only tier meeting both thresholds. To optimize capital expenditure, Finance recommends executing a 24-month commitment with annual prepayment upfront so we qualify for both the fee discount and the onboarding waiver. Please confirm if I may instruct Procurement to finalize the order before Friday's architecture freeze.</p></div>",
+    "questions": [
+      {
+        "n": 181,
+        "q": "Why does Mr. Mansour reject Tier Sovereign?",
+        "options": [
+          "It relies on provider-managed encryption keys across multiple regions.",
+          "Its monthly base fee exceeds the bank's core banking budget.",
+          "It does not qualify for the 10 percent annual prepayment discount.",
+          "Its audit log retention period and incident response window fail internal mandates."
+        ],
+        "answer": "D",
+        "translation": "Vì sao ông Mansour từ chối gói Tier Sovereign? — Thời gian lưu trữ nhật ký kiểm toán và khung thời gian phản ứng sự cố của gói này không đạt yêu cầu bắt buộc nội bộ.",
+        "explanation": "Đối chiếu hai tài liệu: ông Mansour nêu ngân hàng yêu cầu lưu trữ nhật ký tối thiểu 5 năm (Tier Sovereign chỉ lưu 365 ngày) và giới hạn thời gian phản ứng SOC tối đa 20 phút (Tier Sovereign là 30 phút).",
+        "vocab": [
+          ["gap analysis", "n. phr.", "phân tích khoảng cách đáp ứng yêu cầu"],
+          ["charter", "n.", "hiến chương, quy chế khung"],
+          ["immutable", "adj.", "bất biến, không thể xóa sửa"]
+        ]
+      },
+      {
+        "n": 182,
+        "q": "Under Finance's recommended payment structure, what will be the total first-year cost for the selected tier?",
+        "options": [
+          "$318,600",
+          "$528,000",
+          "$500,200",
+          "$475,200"
+        ],
+        "answer": "D",
+        "translation": "Theo cơ cấu thanh toán được bộ phận Tài chính khuyến nghị, tổng chi phí năm đầu tiên cho gói được chọn sẽ là bao nhiêu? — 475.200 đô la.",
+        "explanation": "Gói duy nhất đáp ứng cả hai ngưỡng (log ≥ 5 năm và SLA ≤ 20 phút) là Tier Sovereign Plus ($44.000/tháng). Với hợp đồng 24 tháng, phí chuyển đổi $25.000 được miễn; trả trước hằng năm được giảm 10%: $44.000 × 12 × 0,90 = $475.200.",
+        "vocab": [
+          ["prepayment", "n.", "việc thanh toán trả trước"],
+          ["commitment", "n.", "cam kết thời hạn hợp đồng"],
+          ["procure", "v.", "tiến hành mua sắm, ký hợp đồng"]
+        ]
+      },
+      {
+        "n": 183,
+        "q": "What is implied about the bank's upcoming Friday deadline?",
+        "options": [
+          "BastionCloud's 10 percent discount expires permanently on Friday.",
+          "Core banking data will finish migrating to air-gapped nodes by Friday.",
+          "No further architectural changes will be permitted after Friday's cutoff.",
+          "Finance will withdraw approval for a 24-month contract after Friday."
+        ],
+        "answer": "C",
+        "translation": "Điều gì được ngụ ý về hạn chót thứ Sáu sắp tới của ngân hàng? — Sau mốc thứ Sáu sẽ không cho phép thay đổi thiết kế kiến trúc nữa.",
+        "explanation": "Ông Mansour đề nghị chốt đơn đặt hàng 'before Friday's architecture freeze'. Thuật ngữ 'architecture freeze' (đóng băng kiến trúc) hàm ý thiết kế hạ tầng sẽ được khóa cố định sau mốc này.",
+        "vocab": [
+          ["freeze", "n.", "sự đóng băng, khóa cố định thay đổi"],
+          ["resilience", "n.", "khả năng chống chịu và phục hồi"],
+          ["cutoff", "n.", "mốc thời hạn chót"]
+        ]
+      },
+      {
+        "n": 184,
+        "q": "The word 'executed' or 'executing' in paragraph 2 of the e-mail is closest in meaning to",
+        "options": ["performing", "evaluating", "terminating", "signing"],
+        "answer": "D",
+        "translation": "Từ 'executing' trong đoạn 2 của e-mail gần nghĩa nhất với từ nào? — Ký kết chính thức (signing).",
+        "explanation": "Trong ngữ cảnh pháp lý và hợp đồng ('executing a 24-month commitment'), động từ 'execute' mang nghĩa ký kết, xác lập hiệu lực pháp lý của một thỏa thuận ('signing').",
+        "vocab": [
+          ["execute", "v.", "ký kết hợp đồng chính thức"],
+          ["threshold", "n.", "ngưỡng tiêu chuẩn"],
+          ["capital expenditure", "n. phr.", "chi phí đầu tư tài sản cố định"]
+        ]
+      },
+      {
+        "n": 185,
+        "q": "Which feature is shared by BOTH Tier Sovereign and Tier Sovereign Plus?",
+        "options": [
+          "Air-gapped dedicated compute nodes",
+          "Customer-managed hardware security modules",
+          "Seven-year audit log retention",
+          "Sub-twenty-minute SOC incident response"
+        ],
+        "answer": "B",
+        "translation": "Tính năng nào có ở CẢ HAI gói Tier Sovereign và Tier Sovereign Plus? — Mô-đun bảo mật phần cứng do khách hàng tự quản lý (HSM).",
+        "explanation": "Bảng thông số cho thấy cả Tier Sovereign ('Customer-managed HSM') và Tier Sovereign Plus ('Customer-managed dual HSM') đều sử dụng HSM do khách hàng quản lý, điều mà ông Mansour cũng xác nhận ở đầu e-mail.",
+        "vocab": [
+          ["custody", "n.", "quyền lưu giữ và kiểm soát"],
+          ["dedicated", "adj.", "dành riêng, không dùng chung"],
+          ["compliance", "n.", "sự tuân thủ quy định"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 186-190 refer to the following release schedule, e-mail, and deviation log:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Biologics Clinical Supply — Q3 Release Schedule</p><hr class=\"my-2 border-neutral-300\"><table class=\"mt-2 w-full text-left\"><tr><th>Lot ID</th><th>Candidate</th><th>Target Release Date</th><th>Assigned QA Lab</th></tr><tr><td>BIO-411</td><td>mAb-204</td><td>14 July</td><td>Zurich Lab</td></tr><tr><td>BIO-412</td><td>mAb-204</td><td>21 July</td><td>Dublin Lab</td></tr><tr><td>BIO-413</td><td>ADC-118</td><td>28 July</td><td>Basel Lab</td></tr><tr><td>BIO-414</td><td>mAb-204</td><td>4 August</td><td>Zurich Lab</td></tr></table><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: E-mail from VP of Quality Compliance</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Clinical Supply Operations | From: Dr. Claire Moreau<br>Subject: Q3 Release Contingencies &amp; Lab Routing</p><p class=\"mt-2\">Please incorporate two operational adjustments into our Q3 release tracker. First, per our revised quality directive, any lot linked to a Major Deviation requires formal CAPA effectiveness verification before release, which adds exactly fourteen calendar days to its target release date. Minor deviations resolved within twenty-four hours carry no schedule impact.</p><p class=\"mt-2\">Second, Dublin Lab's chromatography suite will undergo scheduled qualification maintenance from 18 July through 22 July. Any clinical lot originally assigned to Dublin with a target release window overlapping that maintenance period must have its final analytical samples couriered to Zurich Lab for cross-qualification testing.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 3: Deviation &amp; CAPA Incident Log</p><hr class=\"my-2 border-neutral-300\"><table class=\"mt-2 w-full text-left\"><tr><th>Incident ID</th><th>Affected Lot</th><th>Classification</th><th>Summary &amp; Resolution Status</th></tr><tr><td>DEV-88</td><td>BIO-411</td><td>Minor</td><td>Secondary carton label misalignment; corrected on-site in 3 hours.</td></tr><tr><td>DEV-89</td><td>BIO-413</td><td>Major</td><td>Bioreactor pH probe drift during harvest; CAPA validation pending.</td></tr><tr><td>DEV-90</td><td>BIO-412</td><td>Minor</td><td>Typographical error in raw-material manifest; amended within 18 hours.</td></tr></table></div>",
+    "questions": [
+      {
+        "n": 186,
+        "q": "Based on all three documents, what is the revised release date for Lot BIO-413?",
+        "options": [
+          "28 July",
+          "4 August",
+          "11 August",
+          "18 August"
+        ],
+        "answer": "C",
+        "translation": "Dựa trên cả ba tài liệu, ngày xuất xưởng điều chỉnh của Lô BIO-413 là khi nào? — Ngày 11 tháng 8.",
+        "explanation": "Lịch trình (Tài liệu 1) ghi ngày xuất xưởng dự kiến của BIO-413 là 28 tháng 7. Nhật ký sai lệch (Tài liệu 3) cho thấy BIO-413 gặp sự cố DEV-89 phân loại Major. Theo e-mail (Tài liệu 2), sai lệch Major cộng thêm đúng 14 ngày lịch vào ngày dự kiến: 28 tháng 7 + 14 ngày = 11 tháng 8.",
+        "vocab": [
+          ["deviation", "n.", "sai lệch so với quy trình chuẩn"],
+          ["contingency", "n.", "phương án dự phòng"],
+          ["cross-qualification", "n.", "thẩm định chéo giữa các phòng thí nghiệm"]
+        ]
+      },
+      {
+        "n": 187,
+        "q": "Why must analytical samples from Lot BIO-412 be shipped to Zurich Lab?",
+        "options": [
+          "Lot BIO-412 experienced a Major Deviation requiring external CAPA review.",
+          "Zurich Lab is the sole facility certified to test ADC-118 drug candidates.",
+          "Its target release date falls during Dublin Lab's planned equipment maintenance.",
+          "A raw-material manifest error invalidated Dublin Lab's chromatography data."
+        ],
+        "answer": "C",
+        "translation": "Vì sao các mẫu phân tích của Lô BIO-412 phải được gửi tới Phòng thí nghiệm Zurich? — Ngày xuất xưởng dự kiến của lô này rơi vào thời gian bảo trì thiết bị theo kế hoạch của Phòng thí nghiệm Dublin.",
+        "explanation": "Tài liệu 1 cho thấy BIO-412 được giao cho Dublin Lab với ngày dự kiến 21 tháng 7, nằm trọn trong giai đoạn bảo trì sắc ký 18–22 tháng 7 nêu trong Tài liệu 2, nên phải gửi mẫu sang Zurich Lab.",
+        "vocab": [
+          ["chromatography", "n.", "phương pháp sắc ký phân tích"],
+          ["manifest", "n.", "bảng kê khai nguyên vật liệu"],
+          ["overlap", "v.", "trùng lấn về mặt thời gian"]
+        ]
+      },
+      {
+        "n": 188,
+        "q": "What can be inferred about Lot BIO-411 and Lot BIO-414?",
+        "options": [
+          "Neither lot contains the mAb-204 biologic candidate.",
+          "Lot BIO-411 will be delayed by two weeks due to label misalignment.",
+          "Lot BIO-414 must be diverted to Basel Lab because of Zurich's workload.",
+          "Both lots are scheduled for final quality review at the same laboratory."
+        ],
+        "answer": "D",
+        "translation": "Có thể suy ra điều gì về Lô BIO-411 và Lô BIO-414? — Cả hai lô đều được xếp lịch kiểm định chất lượng cuối cùng tại cùng một phòng thí nghiệm.",
+        "explanation": "Trong Tài liệu 1, cả BIO-411 và BIO-414 đều ghi cột Assigned QA Lab là 'Zurich Lab'. BIO-411 chỉ gặp sai lệch Minor xử lý trong 3 giờ nên không bị trễ hạn.",
+        "vocab": [
+          ["misalignment", "n.", "sự lệch vị trí, sai lệch căn chỉnh"],
+          ["biologic", "n.", "dược phẩm sinh học"],
+          ["tracker", "n.", "bảng theo dõi tiến độ"]
+        ]
+      },
+      {
+        "n": 189,
+        "q": "Which incident required more than three hours but remained exempt from a release delay?",
+        "options": [
+          "DEV-90",
+          "DEV-89",
+          "DEV-88",
+          "Both DEV-88 and DEV-89"
+        ],
+        "answer": "A",
+        "translation": "Sự cố nào mất nhiều hơn ba giờ để xử lý nhưng vẫn được miễn chậm tiến độ xuất xưởng? — DEV-90.",
+        "explanation": "DEV-90 mất 18 giờ để chỉnh sửa (nhiều hơn 3 giờ của DEV-88) nhưng vẫn nằm dưới ngưỡng 24 giờ cho sai lệch Minor nên không làm chậm ngày xuất xưởng theo quy tắc ở Tài liệu 2.",
+        "vocab": [
+          ["exempt", "adj.", "được miễn trừ khỏi"],
+          ["amend", "v.", "sửa đổi, chỉnh sửa"],
+          ["pending", "adj.", "đang chờ xử lý hoàn tất"]
+        ]
+      },
+      {
+        "n": 190,
+        "q": "What is the primary goal of Dr. Moreau's e-mail?",
+        "options": [
+          "To announce the permanent closure of Dublin Lab's chromatography unit",
+          "To assign blame for bioreactor pH probe failures in Basel",
+          "To explain how quality rules and lab maintenance affect Q3 lot tracking",
+          "To cancel shipment of all mAb-204 batches scheduled in July"
+        ],
+        "answer": "C",
+        "translation": "Mục tiêu chính trong e-mail của Tiến sĩ Moreau là gì? — Giải thích cách các quy định chất lượng và lịch bảo trì phòng lab ảnh hưởng đến kế hoạch theo dõi lô hàng Quý III.",
+        "explanation": "Bà Moreau yêu cầu cập nhật hai điều chỉnh vận hành vào bảng theo dõi Quý III: cộng 14 ngày cho sai lệch Major và chuyển mẫu từ Dublin sang Zurich trong tuần bảo trì 18–22 tháng 7.",
+        "vocab": [
+          ["incorporate", "v.", "tích hợp, đưa vào"],
+          ["probe", "n.", "đầu dò cảm biến"],
+          ["harvest", "n.", "công đoạn thu hoạch dịch nuôi cấy"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 191-195 refer to the following compensation matrix, election form, and e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Executive Compensation Tier Matrix</p><hr class=\"my-2 border-neutral-300\"><table class=\"mt-2 w-full text-left\"><tr><th>Band</th><th>Base Salary</th><th>Target Cash Bonus</th><th>Base Equity Grant</th><th>Relocation Cap</th></tr><tr><td>E1 (Managing Director)</td><td>$340,000</td><td>45% of base</td><td>$400,000</td><td>$30,000</td></tr><tr><td>E2 (Executive VP)</td><td>$480,000</td><td>60% of base</td><td>$720,000</td><td>$45,000</td></tr><tr><td>E3 (Chief Officer)</td><td>$650,000</td><td>80% of base</td><td>$1,200,000</td><td>$60,000</td></tr></table><p class=\"mt-2\">Equity Split Elections: Option A provides 50% Performance Share Units (PSU) and 50% Restricted Stock Units (RSU). Option B provides 75% PSU and 25% RSU, and adds a 10 percent premium to the Base Equity Grant. PSUs cliff-vest at Year 3; RSUs vest ratably over three years.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Executive Onboarding Election Form</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Candidate: Jonathan Thorne | Appointed Role: Executive Vice President, Strategy (Band E2)<br>Selected Equity Split: Option B | Relocation Reimbursement Claimed: $38,500 (Receipts verified)<br>Optional Deferral Request: Defer 50% of Year-1 Cash Bonus under Cross-Border Plan</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 3: E-mail from Chief People Officer</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Sora Takahashi, Chief People Officer | To: Jonathan Thorne<br>Subject: Welcome &amp; Finalizing Your Onboarding Package</p><p class=\"mt-2\">Dear Jonathan,</p><p class=\"mt-2\">We are delighted to confirm receipt of your onboarding election form. Your verified relocation expenses fall comfortably within your band's ceiling and will be reimbursed in your first payroll cycle. However, two governance notes apply to your package. First, effective this quarter, executives at Band E2 and above must retain at least 50 percent of net vested shares until their total company equity reaches four times base salary. Second, while your equity election is locked in, your request to defer half of your cash bonus requires submitting the supplemental cross-border tax addendum no later than 25 May.</p><p class=\"mt-2\">Warm regards,<br>Sora Takahashi</p></div>",
+    "questions": [
+      {
+        "n": 191,
+        "q": "Based on Mr. Thorne's appointed band and equity election, what is the total grant value of his Performance Share Units (PSUs)?",
+        "options": [
+          "$594,000",
+          "$540,000",
+          "$396,000",
+          "$792,000"
+        ],
+        "answer": "A",
+        "translation": "Dựa trên cấp bậc bổ nhiệm và lựa chọn cổ phiếu của ông Thorne, tổng giá trị khoản thưởng Đơn vị Cổ phiếu Hiệu suất (PSU) của ông là bao nhiêu? — 594.000 đô la.",
+        "explanation": "Ông Thorne thuộc Band E2 với Base Equity Grant là $720.000. Do ông chọn Option B (Tài liệu 2), ông được cộng thêm 10% giá trị thưởng cổ phiếu: $720.000 × 1,10 = $792.000. Option B phân bổ 75% cho PSU: 75% × $792.000 = $594.000.",
+        "vocab": [
+          ["cliff-vest", "v.", "trao quyền sở hữu toàn bộ một lần tại cuối kỳ"],
+          ["ratably", "adv.", "theo tỷ lệ chia đều từng kỳ"],
+          ["premium", "n.", "phần giá trị cộng thêm"]
+        ]
+      },
+      {
+        "n": 192,
+        "q": "What minimum total value of company shares must Mr. Thorne accumulate before he is free to sell more than half of newly vested net shares?",
+        "options": [
+          "$1,360,000",
+          "$2,880,000",
+          "$2,600,000",
+          "$1,920,000"
+        ],
+        "answer": "D",
+        "translation": "Ông Thorne phải tích lũy tổng giá trị cổ phiếu công ty tối thiểu bao nhiêu trước khi được tự do bán quá một nửa số cổ phiếu ròng mới được trao quyền? — 1.920.000 đô la.",
+        "explanation": "E-mail (Tài liệu 3) quy định cấp E2 trở lên phải giữ tối thiểu 50% cổ phiếu ròng đến khi tổng cổ phiếu nắm giữ đạt gấp 4 lần lương cơ bản. Lương cơ bản của Band E2 (Tài liệu 1) là $480.000, nên ngưỡng nắm giữ là 4 × $480.000 = $1.920.000.",
+        "vocab": [
+          ["accumulate", "v.", "tích lũy dần"],
+          ["net vested shares", "n. phr.", "số cổ phiếu đã trao quyền sau khấu trừ thuế"],
+          ["ceiling", "n.", "mức trần tối đa"]
+        ]
+      },
+      {
+        "n": 193,
+        "q": "What can be inferred about Mr. Thorne's relocation reimbursement?",
+        "options": [
+          "He will have to absorb $6,500 out of pocket.",
+          "His entire $38,500 claim will be paid without reduction.",
+          "Payment will be delayed until his cross-border tax addendum is filed.",
+          "It is excluded from payroll processing until Year 3."
+        ],
+        "answer": "B",
+        "translation": "Có thể suy ra điều gì về khoản hoàn trả chi phí chuyển chỗ ở của ông Thorne? — Toàn bộ khoản yêu cầu 38.500 đô la của ông sẽ được thanh toán mà không bị cắt giảm.",
+        "explanation": "Khoản ông Thorne yêu cầu ($38.500, đã xác minh hóa đơn) thấp hơn trần $45.000 của Band E2, và bà Takahashi xác nhận khoản này 'will be reimbursed in your first payroll cycle'. Việc chậm nộp mẫu thuế chỉ ảnh hưởng đến yêu cầu hoãn nhận thưởng tiền mặt.",
+        "vocab": [
+          ["reimbursement", "n.", "khoản hoàn trả chi phí"],
+          ["deferral", "n.", "việc hoãn nhận thu nhập/chi trả"],
+          ["addendum", "n.", "phụ lục bổ sung"]
+        ]
+      },
+      {
+        "n": 194,
+        "q": "What must Mr. Thorne do by 25 May if he wishes to postpone receiving half of his first-year cash bonus?",
+        "options": [
+          "Switch from Option B to Option A on the onboarding form",
+          "Request a base salary adjustment to Band E3",
+          "Provide additional cross-border tax documentation",
+          "Forfeit the 10 percent equity grant premium"
+        ],
+        "answer": "C",
+        "translation": "Ông Thorne phải làm gì trước ngày 25 tháng 5 nếu muốn hoãn nhận một nửa tiền thưởng tiền mặt năm đầu tiên? — Cung cấp thêm tài liệu thuế xuyên biên giới bổ sung.",
+        "explanation": "Tài liệu 3 nêu rõ yêu cầu hoãn một nửa thưởng tiền mặt của ông 'requires submitting the supplemental cross-border tax addendum no later than 25 May'.",
+        "vocab": [
+          ["supplemental", "adj.", "bổ sung thêm"],
+          ["lock in", "phr. v.", "chốt cố định, xác nhận không đổi"],
+          ["payroll cycle", "n. phr.", "kỳ chi trả lương"]
+        ]
+      },
+      {
+        "n": 195,
+        "q": "Assuming Mr. Thorne achieves 100 percent of his target bonus, how much cash would he defer if his deferral request is approved?",
+        "options": [
+          "$240,000",
+          "$144,000",
+          "$288,000",
+          "$360,000"
+        ],
+        "answer": "B",
+        "translation": "Giả sử ông Thorne đạt 100% mức thưởng mục tiêu, ông sẽ hoãn nhận bao nhiêu tiền mặt nếu đề nghị hoãn chi trả được chấp thuận? — 144.000 đô la.",
+        "explanation": "Lương cơ bản Band E2 là $480.000 và Target Cash Bonus là 60% lương cơ bản = $288.000. Ông Thorne xin hoãn 50% thưởng tiền mặt năm đầu tiên (Tài liệu 2): 50% × $288.000 = $144.000.",
+        "vocab": [
+          ["target bonus", "n. phr.", "mức thưởng mục tiêu theo kế hoạch"],
+          ["appointed", "adj.", "được bổ nhiệm"],
+          ["postpone", "v.", "trì hoãn, lùi thời điểm"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 196-200 refer to the following staffing bulletin, availability matrix, and e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Practice Staffing Bulletin — Project Horizon</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Engagement: Project Horizon (Working-Capital Optimization — Phase 2)<br>Start Date: 1 July | Duration: 8 Weeks</p><p class=\"mt-2\">Our Strategy Practice requires two senior additions for Phase 2:<br>1. Senior Manager (Supply Chain Focus): Minimum 50 percent available capacity throughout July and August.<br>2. Lead Financial Modeler: Must hold an active CFA charter and maintain at least 75 percent available capacity for Q3.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Q3 Consultant Availability &amp; Billing Matrix</p><hr class=\"my-2 border-neutral-300\"><table class=\"mt-2 w-full text-left\"><tr><th>Consultant</th><th>Rank</th><th>Specialty / Credential</th><th>Committed Q3 Allocation</th><th>Hourly Rate</th></tr><tr><td>Dr. Hannah Lindholm</td><td>Senior Manager</td><td>Supply Chain &amp; Procurement</td><td>40%</td><td>$420</td></tr><tr><td>Rajiv Patel</td><td>Senior Manager</td><td>Post-Merger IT Integration</td><td>30%</td><td>$410</td></tr><tr><td>Kenji Sato</td><td>Principal Modeler</td><td>Corporate Valuation (CFA)</td><td>20%</td><td>$360</td></tr><tr><td>Sofia Alvarez</td><td>Principal Modeler</td><td>Commercial Pricing (CPA)</td><td>15%</td><td>$350</td></tr></table><p class=\"mt-2\">Note: Available capacity equals 100 percent minus Committed Q3 Allocation.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 3: E-mail from Managing Partner</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Elena Novak, Managing Partner | To: Staffing Coordinator<br>Subject: Re: Project Horizon Phase 2 Assignments</p><p class=\"mt-2\">Please note a late conflict affecting Dr. Lindholm: she was just assigned an additional 15 percent allocation for an urgent Frankfurt board review during July, which pushes her below the required availability threshold for Project Horizon. Until we onboard an external supply-chain subcontractor, assign Rajiv Patel to oversee the interim workstream for 80 billable hours in July. For the Lead Financial Modeler seat, confirm the only candidate meeting both credential and capacity criteria, and budget 120 hours for their initial modeling sprint. Send me the updated labor cost estimate by noon.</p></div>",
+    "questions": [
+      {
+        "n": 196,
+        "q": "Why was Dr. Lindholm disqualified from leading the Senior Manager workstream on Project Horizon?",
+        "options": [
+          "Her hourly billing rate exceeds the project's Phase 2 fee cap.",
+          "An added July assignment reduces her available capacity to 45 percent.",
+          "She lacks experience in working-capital and procurement optimization.",
+          "She was reassigned permanently to an IT integration engagement."
+        ],
+        "answer": "B",
+        "translation": "Vì sao Tiến sĩ Lindholm không đủ điều kiện phụ trách mảng Quản lý Cấp cao trong Dự án Horizon? — Một nhiệm vụ bổ sung trong tháng 7 làm giảm quỹ thời gian trống của bà xuống còn 45 phần trăm.",
+        "explanation": "Trong Tài liệu 2, Dr. Lindholm đã cam kết 40% (còn trống 60%). Tài liệu 3 cho biết bà mới nhận thêm 15% công việc ở Frankfurt trong tháng 7, nâng tổng phân bổ lên 55% và khiến quỹ thời gian trống còn 45% — thấp hơn mức tối thiểu 50% yêu cầu ở Tài liệu 1.",
+        "vocab": [
+          ["disqualify", "v.", "loại khỏi điều kiện tham gia"],
+          ["allocation", "n.", "tỷ lệ phân bổ thời gian làm việc"],
+          ["subcontractor", "n.", "nhà thầu phụ, chuyên gia thuê ngoài"]
+        ]
+      },
+      {
+        "n": 197,
+        "q": "Who should be assigned to the Lead Financial Modeler position?",
+        "options": [
+          "Dr. Hannah Lindholm",
+          "Rajiv Patel",
+          "Sofia Alvarez",
+          "Kenji Sato"
+        ],
+        "answer": "D",
+        "translation": "Ai nên được phân công vào vị trí Chuyên gia Mô hình Tài chính Trưởng? — Kenji Sato.",
+        "explanation": "Tài liệu 1 yêu cầu vị trí này phải có chứng chỉ CFA và quỹ thời gian trống tối thiểu 75%. Trong Tài liệu 2, chỉ Kenji Sato có chứng chỉ CFA (Sofia Alvarez có CPA) và mức cam kết 20% đồng nghĩa quỹ thời gian trống là 80% (≥ 75%).",
+        "vocab": [
+          ["credential", "n.", "chứng chỉ, bằng cấp chuyên môn"],
+          ["capacity", "n.", "năng lực, quỹ thời gian khả dụng"],
+          ["sprint", "n.", "đợt làm việc tập trung ngắn hạn"]
+        ]
+      },
+      {
+        "n": 198,
+        "q": "What is the total budgeted labor cost for the interim Senior Manager and Lead Financial Modeler hours specified in Ms. Novak's e-mail?",
+        "options": [
+          "$76,000",
+          "$74,800",
+          "$76,800",
+          "$82,000"
+        ],
+        "answer": "A",
+        "translation": "Tổng chi phí nhân công dự toán cho số giờ của Quản lý Cấp cao tạm thời và Chuyên gia Mô hình Tài chính Trưởng nêu trong e-mail của bà Novak là bao nhiêu? — 76.000 đô la.",
+        "explanation": "Tài liệu 3 yêu cầu tính 80 giờ cho Rajiv Patel ($410/giờ = $32.800) và 120 giờ cho người trúng tuyển Lead Modeler là Kenji Sato ($360/giờ = $43.200). Tổng cộng: $32.800 + $43.200 = $76.000.",
+        "vocab": [
+          ["billable", "adj.", "được tính phí cho khách hàng"],
+          ["interim", "adj.", "tạm thời trong thời gian chuyển tiếp"],
+          ["labor cost", "n. phr.", "chi phí nhân công"]
+        ]
+      },
+      {
+        "n": 199,
+        "q": "What can be inferred about Sofia Alvarez's suitability for the Lead Financial Modeler role?",
+        "options": [
+          "Her available capacity is too low to meet the 75 percent threshold.",
+          "She is already committed to the urgent Frankfurt board review.",
+          "Her hourly rate is higher than Dr. Lindholm's and Mr. Patel's rates.",
+          "Her accounting credential does not satisfy the specific charter requirement."
+        ],
+        "answer": "D",
+        "translation": "Có thể suy ra điều gì về mức độ phù hợp của Sofia Alvarez cho vai trò Chuyên gia Mô hình Tài chính Trưởng? — Chứng chỉ kế toán của bà không đáp ứng yêu cầu chứng chỉ cụ thể của vị trí.",
+        "explanation": "Sofia Alvarez có quỹ thời gian trống 85% (đạt ngưỡng ≥ 75%), nhưng bà chỉ có chứng chỉ CPA (kế toán công chứng) trong khi Tài liệu 1 bắt buộc phải có chứng chỉ CFA ('Must hold an active CFA charter').",
+        "vocab": [
+          ["suitability", "n.", "mức độ phù hợp"],
+          ["workstream", "n.", "luồng công việc trong dự án"],
+          ["oversee", "v.", "giám sát, điều phối"]
+        ]
+      },
+      {
+        "n": 200,
+        "q": "What is implied about Rajiv Patel's assignment to Project Horizon?",
+        "options": [
+          "He is intended to serve as a temporary bridge until external specialist support arrives.",
+          "He will permanently replace Dr. Lindholm on all Q3 supply-chain engagements.",
+          "He holds greater supply-chain expertise than Dr. Lindholm.",
+          "He will reduce his committed Q3 allocation on IT integration to zero."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được ngụ ý về việc phân công Rajiv Patel vào Dự án Horizon? — Ông được bố trí làm giải pháp cầu nối tạm thời cho đến khi có chuyên gia thuê ngoài bổ sung.",
+        "explanation": "Bà Novak viết 'Until we onboard an external supply-chain subcontractor, assign Rajiv Patel to oversee the interim workstream for 80 billable hours in July', cho thấy vai trò của ông là tạm thời trong lúc chờ nhà thầu phụ chuyên chuỗi cung ứng.",
+        "vocab": [
+          ["bridge", "n.", "giải pháp cầu nối tạm thời"],
+          ["specialty", "n.", "chuyên môn sâu"],
+          ["turnaround", "n.", "tái cấu trúc xoay chuyển hoạt động"]
+        ]
+      }
+    ]
+  }
+]

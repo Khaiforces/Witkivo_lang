@@ -35,15 +35,18 @@ Object.assign(app, {
         const level = this.state.listeningLevel || 1;
         const official = (window.DAU_DATA.etsListeningTests || []).filter(t => (t.level || 1) === level);
         const isDictation = this.state.listeningMode !== "abcd";
+        const defaultTotals = isDictation ? { 1: 6, 2: 100, 3: 39, 4: 30 } : { 1: 6, 2: 25, 3: 39, 4: 30 };
         return Array.from({ length: 10 }, (_, index) => {
             const meta = official[index];
             const id = meta ? meta.id : `listening-lv${level}-test-${index + 1}`;
             const parts = [1, 2, 3, 4].map(partNumber => {
                 const items = list.filter(item => item.etsTestId === id && item.partNumber === partNumber);
-                const total = isDictation && (partNumber === 1 || partNumber === 2)
-                    ? items.reduce((sum, item) => sum + this.getListeningPart1ItemExercises(item).length, 0)
-                    : items.length;
-                return { partNumber, total, done: total ? this.countListeningDone(id, partNumber) : 0 };
+                const total = items.length
+                    ? (isDictation && (partNumber === 1 || partNumber === 2)
+                        ? items.reduce((sum, item) => sum + this.getListeningPart1ItemExercises(item).length, 0)
+                        : items.length)
+                    : (meta ? (defaultTotals[partNumber] || 0) : 0);
+                return { partNumber, total, done: items.length ? this.countListeningDone(id, partNumber) : 0 };
             });
             return { number: index + 1, id, meta, parts, total: parts.reduce((sum, part) => sum + part.total, 0), done: parts.reduce((sum, part) => sum + part.done, 0) };
         });
@@ -128,8 +131,19 @@ Object.assign(app, {
     },
 
     // historyMode: "push" (mở bài mới) | "replace" (đổi Part trong cùng bài) | "none" (khôi phục từ history)
-    selectListeningTestPart(testId, partNumber, historyMode = "push") {
+    async selectListeningTestPart(testId, partNumber, historyMode = "push") {
         if (!this.requireAuthToContinue("tiếp tục luyện nghe")) return;
+        if (typeof this.ensureListeningTestLoaded === "function") {
+            try {
+                if (!(window.DAU_DATA.listeningExercises || []).some(item => item.etsTestId === testId)) {
+                    this.showToast("Đang tải dữ liệu bài nghe...");
+                }
+                await this.ensureListeningTestLoaded(testId);
+            } catch (err) {
+                this.showToast(err?.message || "Không thể tải dữ liệu bài nghe.");
+                return;
+            }
+        }
         const list = window.DAU_DATA.listeningExercises || [];
         const part = `Part ${partNumber}`;
         const ids = list
@@ -147,6 +161,9 @@ Object.assign(app, {
         this.state.activeListeningPracticeIndex = ids[0];
         if (partNumber === 1 || partNumber === 2) {
             this.state.activeListeningPart1ExerciseIndex = this.getListeningPart1ExerciseIndex(list[ids[0]], list);
+        }
+        if (this.state.listeningMode !== "abcd" && partNumber >= 2) {
+            this.ensureListeningDictationTranscript(list[ids[0]]);
         }
         this.renderListeningPractice(document.getElementById("app-main"));
         if (historyMode === "push") this.saveListeningHistoryState(true);
@@ -245,15 +262,22 @@ Object.assign(app, {
 
     toggleListeningTranscript(questionId) {
         this.state.listeningLearnRevealedIds[questionId] = !this.state.listeningLearnRevealedIds[questionId];
+        if (this.state.listeningLearnRevealedIds[questionId]) {
+            const q = (window.DAU_DATA.listeningExercises || []).find(item => item.id === questionId);
+            if (q && !q._transcriptLoaded && !q.vietnamese) {
+                this.ensureListeningDictationTranscript(q);
+            }
+        }
         this.renderListeningPractice(document.getElementById("app-main"));
     },
 
     getListeningClozeTokens(question) {
-        const words = question.fullTranscript.match(/[A-Za-z0-9]+(?:['’][A-Za-z0-9]+)*/g) || [];
-        const punctuation = question.fullTranscript.match(/[^A-Za-z0-9\s]+/g) || [];
+        const transcript = String(question?.fullTranscript || "");
+        const words = transcript.match(/[A-Za-z0-9]+(?:['’][A-Za-z0-9]+)*/g) || [];
+        const punctuation = transcript.match(/[^A-Za-z0-9\s]+/g) || [];
         let wordIndex = 0;
         let punctuationIndex = 0;
-        const tokens = question.fullTranscript.match(/[A-Za-z0-9]+(?:['’][A-Za-z0-9]+)*|[^A-Za-z0-9\s]+|\s+/g) || [];
+        const tokens = transcript.match(/[A-Za-z0-9]+(?:['’][A-Za-z0-9]+)*|[^A-Za-z0-9\s]+|\s+/g) || [];
         return tokens.map(token => {
             if (/^[A-Za-z0-9]/.test(token)) return { type: "word", text: words[wordIndex++] };
             if (/^\s+$/.test(token)) return { type: "space", text: token };
@@ -512,19 +536,18 @@ Object.assign(app, {
                 .replace(/^\s*Question\s*:\s*/i, "").trim();
             const qVi = (question.questionVi || viLines[0] || "")
                 .replace(/^\s*(?:Hỏi|Câu hỏi|Câu trần thuật|Phát biểu|Đề nghị|Question)\s*:\s*/i, "").trim();
-            if (qText) {
-                items.push({
-                    id: `${question.id}-stem`,
-                    key: "Q",
-                    label: "Câu hỏi",
-                    questionId: question.id,
-                    audioUrl: question.questionAudioUrl || "",
-                    fullTranscript: qText,
-                    vietnamese: qVi,
-                    hintWords: toHints(qText),
-                    keyVocab: question.questionVocab?.length ? question.questionVocab : (question.keyVocab || [])
-                });
-            }
+            items.push({
+                id: `${question.id}-stem`,
+                key: "Q",
+                label: "Câu hỏi",
+                questionId: question.id,
+                audioUrl: question.questionAudioUrl || "",
+                fullTranscript: qText,
+                vietnamese: qVi,
+                hintWords: qText ? toHints(qText) : [],
+                keyVocab: question.questionVocab?.length ? question.questionVocab : (question.keyVocab || []),
+                _needsTranscript: !qText
+            });
         }
         (question.practiceOptions || []).forEach((option, idx) => {
             const optRe = new RegExp(`^(?:\\(${option.key}\\)|${option.key}[.)])\\s*`, "i");
@@ -628,7 +651,7 @@ Object.assign(app, {
                         ${exercise.subs ? `<div class="space-y-4">${exercise.subs.map(s => {
                             const isCurrentSub = (this.state.listeningActiveSubId === s.id) || (!exercise.subs.some(x => x.id === this.state.listeningActiveSubId) && s === exercise.subs[0]);
                             return `<div class="flex items-start gap-2 border-b border-slate-700/60 pb-3 last:border-0 last:pb-0 ${isCurrentSub ? "bg-blue-500/5 -mx-2 px-2 py-1.5 rounded-xl border-blue-500/30" : ""}"><span class="shrink-0 font-extrabold ${isCurrentSub ? "text-blue-400" : "text-blue-300"}">(${s.key})</span><div class="min-w-0 flex-1">${this.renderListeningCloze(s)}</div><button type="button" onclick="app.revealListeningWords(1, '${this.escapeJsString(s.id)}')" title="Lật 1 từ dòng ${s.key}" aria-label="Lật 1 từ ở đáp án ${s.key}" class="mt-1 h-8 shrink-0 rounded-lg border border-slate-700 bg-[#10161e] px-2 text-xs font-bold text-slate-300 hover:border-blue-400"><i class="fa-regular fa-eye"></i> 1 từ</button></div>`;
-                        }).join("")}</div>` : this.renderListeningCloze(exercise)}
+                        }).join("")}</div>` : (exercise._needsTranscript ? `<p class="text-xs text-slate-300">Đang tải nội dung câu hỏi...</p>` : this.renderListeningCloze(exercise))}
                     </div>
                 </section>
                 <div class="flex items-center justify-between gap-3">
@@ -639,11 +662,69 @@ Object.assign(app, {
         `;
     },
 
-    answerListeningPractice(index, answer) {
-        const question = window.DAU_DATA.listeningExercises[index];
+    async ensureListeningDictationTranscript(question) {
+        if (!question || !question.etsTestId || question._loadingTranscript || question._transcriptLoaded || question.fullTranscript) return;
+        if (typeof this.checkQuestionViaRpc !== "function") return;
+        question._loadingTranscript = true;
+        try {
+            const res = await this.checkQuestionViaRpc(question.etsTestId, question.id, "");
+            if (res && !res.error) {
+                question.fullTranscript = res.fullTranscript || "";
+                question.rawAudioScript = res.rawAudioScript || "";
+                question.vietnamese = res.vietnamese || "";
+                if (question.partNumber === 2) {
+                    question.questionScript = String(res.fullTranscript || "")
+                        .replace(/^\s*Question\s*:\s*/i, "")
+                        .split(/\s*\(A\)\s*/i)[0]
+                        .trim();
+                    question.questionVi = String(res.vietnamese || "").split(/\r?\n/)[0] || "";
+                }
+                question._transcriptLoaded = true;
+            }
+        } catch (err) {
+            this.showToast(err?.message || "Không thể tải nội dung câu nghe.");
+        } finally {
+            question._loadingTranscript = false;
+            if (this.state.currentView === "listening" && this.state.listeningTestId === question.etsTestId) {
+                const cur = (window.DAU_DATA.listeningExercises || [])[this.state.activeDictationIndex];
+                if (cur && cur.id === question.id) {
+                    this.renderListeningPractice(document.getElementById("app-main"));
+                }
+            }
+        }
+    },
+
+    async answerListeningPractice(index, answer) {
+        const question = (window.DAU_DATA.listeningExercises || [])[index];
         if (!question || !question.practiceOptions?.some(option => option.key === answer)) return;
+        if (question._checking) return;
         this.state.listeningPracticeAnswers[question.id] = answer;
+        if (question.practiceOptions.some(o => o.correct) || typeof this.checkQuestionViaRpc !== "function") {
+            this.renderListeningPractice(document.getElementById("app-main"));
+            return;
+        }
+        question._checking = true;
         this.renderListeningPractice(document.getElementById("app-main"));
+        try {
+            const res = await this.checkQuestionViaRpc(question.etsTestId, question.id, answer);
+            const rightKey = res?.correct || "";
+            question.practiceOptions.forEach(o => { o.correct = (o.key === rightKey); });
+            question.correct = rightKey;
+            question.explanation = res?.explanation || "";
+            question.vietnamese = res?.vietnamese || "";
+            question.optionTranslations = res?.optionTranslations || "";
+            question.fullTranscript = res?.fullTranscript || "";
+            question.rawAudioScript = res?.rawAudioScript || "";
+            question._transcriptLoaded = true;
+        } catch (err) {
+            delete this.state.listeningPracticeAnswers[question.id];
+            this.showToast(err?.message || "Không thể kiểm tra đáp án. Vui lòng thử lại.");
+        } finally {
+            question._checking = false;
+            if (this.state.currentView === "listening") {
+                this.renderListeningPractice(document.getElementById("app-main"));
+            }
+        }
     },
 
     renderListeningPalette(list, filtered) {
@@ -669,7 +750,7 @@ Object.assign(app, {
                     ? "active"
                     : ans === undefined
                         ? (inActiveGroup ? "active" : "todo")
-                        : ans === correctKey ? "ok" : "bad";
+                        : !correctKey ? "todo" : ans === correctKey ? "ok" : "bad";
                 return { num: idx + 1, title: entry.item.title || `Câu ${idx + 1}`, onclick: `app.selectListeningPractice(${entry.globalIndex})`, status, done: ans !== undefined, inGroup: inActiveGroup };
             });
         } else if (this.isSplitDictationPart(current)) {
@@ -726,12 +807,29 @@ Object.assign(app, {
 
     renderListeningPractice(container) {
         const list = window.DAU_DATA.listeningExercises || [];
-        if (!list.length) {
+        const hasMeta = (window.DAU_DATA.etsListeningTests || []).length > 0;
+        if (!list.length && !hasMeta) {
+            if (!this._r2ManifestLoaded && typeof this.ensureManifestLoaded === "function") {
+                container.innerHTML = `
+                    <div class="max-w-3xl mx-auto px-4 py-20 text-center">
+                        <div class="mx-auto mb-4 h-10 w-10 animate-spin rounded-full border-4 border-slate-200 border-t-brand-600"></div>
+                        <p class="text-sm font-bold text-slate-600">Đang tải danh sách bài nghe...</p>
+                    </div>
+                `;
+                this.ensureManifestLoaded()
+                    .then(() => {
+                        if (this.state.currentView === "listening") this.renderListeningPractice(container);
+                    })
+                    .catch(err => {
+                        this.showToast(err?.message || "Không thể tải danh sách bài nghe.");
+                    });
+                return;
+            }
             container.innerHTML = `
                 <div class="max-w-3xl mx-auto px-4 py-20 text-center">
                     <div class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 text-slate-400"><i class="fa-solid fa-headphones text-2xl"></i></div>
                     <h1 class="text-2xl font-extrabold text-slate-900">Thư viện bài nghe đang trống</h1>
-                    <p class="mt-2 text-sm text-slate-600">Chưa có bài luyện nghe nào trong hệ thống. Hãy thêm dữ liệu vào mục <code class="rounded bg-slate-100 px-1.5 py-0.5">listeningExercises</code> của <code class="rounded bg-slate-100 px-1.5 py-0.5">data.js</code> rồi tải lại trang.</p>
+                    <p class="mt-2 text-sm text-slate-600">Chưa có bài luyện nghe nào trong hệ thống. Vui lòng kiểm tra kết nối và tải lại trang.</p>
                     <button onclick="app.navigate('home')" class="mt-6 rounded-xl bg-brand-600 px-5 py-2.5 text-sm font-extrabold text-white hover:bg-brand-700">Về trang chủ</button>
                 </div>
             `;
@@ -745,6 +843,15 @@ Object.assign(app, {
         }
         this.setListeningImmersive(true); // đang làm bài: ẩn header/menu/footer
         const current = list[this.state.activeDictationIndex] || list[0];
+        if (!current) {
+            this.state.listeningTestId = null;
+            this.setListeningImmersive(false);
+            container.innerHTML = this.renderListeningSelection(list);
+            return;
+        }
+        if (this.state.listeningTab !== "practice" && (current.partNumber || 0) >= 2 && !current.fullTranscript && !current._transcriptLoaded) {
+            this.ensureListeningDictationTranscript(current);
+        }
         const isPart1Dictation = this.state.listeningTab !== "practice" && this.isSplitDictationPart(current);
         const part1Exercises = isPart1Dictation ? this.getListeningPart1ClozeExercises(current, list) : [];
         const activePart1Ex = isPart1Dictation ? this.getActiveListeningPart1Exercise(current, list) : null;
@@ -812,7 +919,9 @@ Object.assign(app, {
                         <div class="min-h-16 rounded-xl bg-[#202833] px-3 py-3 sm:px-4 sm:py-4 text-sm leading-9 text-white" aria-label="Câu nghe điền khuyết">
                             ${this.isSplitDictationPart(current)
                                 ? this.renderListeningPart1ClozeSet(current, list)
-                                : this.renderListeningCloze(current)}
+                                : ((current.partNumber || 0) >= 2 && !current.fullTranscript && !current._transcriptLoaded
+                                    ? `<p class="text-xs text-slate-300">Đang tải nội dung câu nghe...</p>`
+                                    : this.renderListeningCloze(current))}
                         </div>
                         <div class="mt-4 flex flex-wrap items-center gap-2">
                             <span class="mr-1 text-xs font-bold uppercase tracking-wide text-slate-400">Lật từ</span>
@@ -904,18 +1013,21 @@ Object.assign(app, {
                 const q = entry.item;
                 const qAns = this.state.listeningPracticeAnswers[q.id];
                 const qCorrect = q.practiceOptions?.find(o => o.correct);
+                const qChecking = qAns !== undefined && (q._checking || !qCorrect);
                 const qLabel = q.questionNumber || Number(String(q.id || "").split("-q").pop()) || (filtered.findIndex(f => f.globalIndex === entry.globalIndex) + 1);
                 const qOptsHtml = (q.practiceOptions || []).map(option => {
                     const answered = qAns !== undefined;
                     const isSelected = qAns === option.key;
                     const isCorrect = option.correct;
                     const style = answered
-                        ? (isCorrect ? "border-emerald-400 bg-emerald-50" : isSelected ? "border-rose-400 bg-rose-50" : "border-slate-200 bg-white")
+                        ? (qChecking
+                            ? (isSelected ? "border-indigo-400 bg-indigo-50" : "border-slate-200 bg-white")
+                            : (isCorrect ? "border-emerald-400 bg-emerald-50" : isSelected ? "border-rose-400 bg-rose-50" : "border-slate-200 bg-white"))
                         : "border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50";
                     return `
                         <button type="button" ${answered ? "disabled" : ""} onclick="app.answerListeningPractice(${entry.globalIndex}, '${option.key}')" class="flex items-center gap-3 rounded-xl border-2 ${style} p-3 text-left transition disabled:cursor-default">
                             <span class="w-8 h-8 rounded-full bg-indigo-100 text-indigo-800 text-xs font-extrabold flex items-center justify-center shrink-0">${option.key}</span>
-                            <span class="text-sm font-semibold ${answered && isSelected ? (isCorrect ? "text-emerald-800" : "text-rose-800") : "text-slate-800"}">${this.escapeHtml(option.text)}</span>
+                            <span class="text-sm font-semibold ${answered && !qChecking && isSelected ? (isCorrect ? "text-emerald-800" : "text-rose-800") : "text-slate-800"}">${this.escapeHtml(option.text)}</span>
                         </button>
                     `;
                 }).join("");
@@ -923,13 +1035,17 @@ Object.assign(app, {
                     <div class="rounded-2xl border border-slate-200 bg-slate-50/60 p-4 sm:p-5">
                         <p class="text-sm sm:text-base font-extrabold text-slate-900 mb-3">Câu ${qLabel}. ${this.escapeHtml(q.questionPrompt || q.questionText || "")}</p>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">${qOptsHtml}</div>
-                        ${qAns !== undefined ? `
+                        ${qAns !== undefined ? (qChecking ? `
+                            <div class="mt-3 rounded-xl p-3.5 bg-slate-100 border border-slate-200 text-slate-600 text-sm font-bold">
+                                <i class="fa-solid fa-spinner fa-spin mr-1.5"></i>Đang kiểm tra đáp án...
+                            </div>
+                        ` : `
                             <div class="mt-3 rounded-xl p-3.5 ${qAns === qCorrect?.key ? "bg-emerald-50 border border-emerald-200 text-emerald-800" : "bg-rose-50 border border-rose-200 text-rose-800"}">
                                 <p class="text-sm font-extrabold">${qAns === qCorrect?.key ? "Chính xác!" : `Chưa chính xác. Đáp án đúng là ${qCorrect?.key}.`}</p>
                                 ${q.explanation ? `<p class="text-xs sm:text-sm mt-1.5 text-slate-700"><strong>Giải thích:</strong> ${this.escapeHtml(q.explanation)}</p>` : ""}
                                 ${q.optionTranslations ? `<p class="text-xs sm:text-sm mt-1.5 text-slate-600 whitespace-pre-line"><strong>Dịch:</strong>\n${this.escapeHtml(q.optionTranslations)}</p>` : ""}
                             </div>
-                        ` : ""}
+                        `) : ""}
                     </div>
                 `;
             }).join("");
@@ -961,18 +1077,21 @@ Object.assign(app, {
                 ${practicePlayerBarHtml}
             `;
         } else {
+            const isSingleChecking = selectedAnswer !== undefined && (practiceQuestion._checking || !correctOption);
             const optionHtml = (practiceQuestion.practiceOptions || []).map(option => {
                 const answered = selectedAnswer !== undefined;
                 const isSelected = selectedAnswer === option.key;
                 const isCorrect = option.correct;
                 const style = answered
-                    ? (isCorrect ? "border-emerald-400 bg-emerald-50" : isSelected ? "border-rose-400 bg-rose-50" : "border-slate-200 bg-white")
+                    ? (isSingleChecking
+                        ? (isSelected ? "border-indigo-400 bg-indigo-50" : "border-slate-200 bg-white")
+                        : (isCorrect ? "border-emerald-400 bg-emerald-50" : isSelected ? "border-rose-400 bg-rose-50" : "border-slate-200 bg-white"))
                     : "border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50";
                 return `
                     <div class="flex items-center gap-2 rounded-xl border-2 ${style} p-2.5">
                         <button type="button" ${answered ? "disabled" : ""} onclick="app.answerListeningPractice(${practiceIndex}, '${option.key}')" class="flex-1 flex items-center gap-3 text-left disabled:cursor-default">
                             <span class="w-9 h-9 rounded-full bg-indigo-100 text-indigo-800 font-extrabold flex items-center justify-center shrink-0">${option.key}</span>
-                            <span class="text-sm font-bold ${answered && isSelected ? isCorrect ? "text-emerald-800" : "text-rose-800" : "text-slate-700"}">${answered ? this.escapeHtml(option.text) : `Phương án ${option.key}`}</span>
+                            <span class="text-sm font-bold ${answered && !isSingleChecking && isSelected ? isCorrect ? "text-emerald-800" : "text-rose-800" : "text-slate-700"}">${answered && !isSingleChecking ? this.escapeHtml(option.text) : `Phương án ${option.key}`}</span>
                         </button>
                         <button type="button" aria-label="Phát âm thanh phương án ${option.key}" onclick="app.playListeningMp3('${this.escapeJsString(option.audioUrl || "")}', { rate: 1 }) || app.speakText('${this.escapeJsString(option.text)}')" class="w-10 h-10 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white flex items-center justify-center shrink-0"><i class="fa-solid fa-volume-high"></i></button>
                     </div>
@@ -991,7 +1110,11 @@ Object.assign(app, {
                         </div>
                         ${practiceQuestion.imageUrl ? this.renderListeningIllustration(practiceQuestion.imageType, practiceQuestion.imageCaption, practiceQuestion.imageUrl) : ""}
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-5">${optionHtml}</div>
-                        ${selectedAnswer !== undefined ? `
+                        ${selectedAnswer !== undefined ? (isSingleChecking ? `
+                            <div class="mt-5 rounded-xl p-4 bg-slate-100 border border-slate-200 text-slate-600 font-bold text-sm">
+                                <i class="fa-solid fa-spinner fa-spin mr-1.5"></i>Đang kiểm tra đáp án...
+                            </div>
+                        ` : `
                             <div class="mt-5 rounded-xl p-4 ${selectedAnswer === correctOption?.key ? "bg-emerald-50 border border-emerald-200 text-emerald-800" : "bg-rose-50 border border-rose-200 text-rose-800"}">
                                 <p class="font-extrabold">${selectedAnswer === correctOption?.key ? "Chính xác!" : `Chưa chính xác. Đáp án đúng là ${correctOption?.key}.`}</p>
                                 <p class="text-sm mt-1">${this.escapeHtml(correctOption?.text || "")}</p>
@@ -999,7 +1122,7 @@ Object.assign(app, {
                                 ${practiceQuestion.optionTranslations ? `<p class="text-sm mt-2 text-slate-600 whitespace-pre-line"><strong>Dịch:</strong>\n${this.escapeHtml(practiceQuestion.optionTranslations)}</p>` : ""}
                                 ${practiceQuestion.partNumber >= 2 ? `<p class="text-xs mt-2 text-slate-500"><strong>Transcript:</strong> ${this.escapeHtml(practiceQuestion.fullTranscript || "")}</p>` : ""}
                             </div>
-                        ` : ""}
+                        `) : ""}
                         <div class="flex items-center justify-between gap-3 mt-6">
                             <button type="button" ${practiceFilteredPos <= 0 ? "disabled" : ""} onclick="app.stepListening('practice', -1)" class="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-700 font-bold text-sm disabled:opacity-40"><i class="fa-solid fa-arrow-left mr-2"></i>Câu trước</button>
                             <button type="button" ${practiceFilteredPos >= filtered.length - 1 ? "disabled" : ""} onclick="app.stepListening('practice', 1)" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm disabled:opacity-40">Câu tiếp theo<i class="fa-solid fa-arrow-right ml-2"></i></button>

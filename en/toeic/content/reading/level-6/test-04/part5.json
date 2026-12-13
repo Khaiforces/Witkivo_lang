@@ -1,0 +1,392 @@
+[
+  {
+    "n": 101,
+    "q": "Had the customs brokerage _______ the harmonized tariff codes prior to vessel departure, the consignment would not have been detained at the port of entry.",
+    "options": ["verified", "verifying", "verify", "to verify"],
+    "answer": "A",
+    "translation": "Giá như công ty môi giới hải quan đã xác minh các mã biểu thuế hài hòa trước khi tàu khởi hành, lô hàng đã không bị giữ lại tại cảng nhập khẩu.",
+    "explanation": "Cấu trúc đảo ngữ điều kiện loại 3: 'Had + S + V3/ed' tương đương 'If + S + had + V3/ed'. Do đó cần phân từ quá khứ 'verified'; các dạng 'verifying', 'verify' và 'to verify' không đúng cấu trúc hoàn thành.",
+    "vocab": [
+      ["brokerage", "n.", "công ty môi giới"],
+      ["consignment", "n.", "lô hàng gửi"],
+      ["detain", "v.", "tạm giữ, giữ lại"]
+    ]
+  },
+  {
+    "n": 102,
+    "q": "Not only _______ the commercial landlord refuse to waive the restoration clause, but the lease also mandates quarterly structural inspections.",
+    "options": ["was", "had", "did", "would"],
+    "answer": "C",
+    "translation": "Chủ bất động sản thương mại không những từ chối miễn trừ điều khoản hoàn trả mặt bằng mà hợp đồng thuê còn bắt buộc kiểm định kết cấu hằng quý.",
+    "explanation": "Khi 'Not only' đứng đầu câu, mệnh đề theo sau phải đảo trợ động từ lên trước chủ ngữ. Động từ chính 'refuse' ở dạng nguyên mẫu và vế sau nói về quy định hiện hành hoặc hành động trong ngữ cảnh, trợ động từ 'did' kết hợp với 'refuse' tạo cấu trúc đúng; 'was' không đi với động từ nguyên mẫu, 'had' đòi hỏi V3, và 'would' làm sai nghĩa khẳng định thực tế.",
+    "vocab": [
+      ["waive", "v.", "miễn trừ, từ bỏ quyền"],
+      ["restoration clause", "n.", "điều khoản hoàn trả nguyên trạng"],
+      ["mandate", "v.", "bắt buộc, quy định"]
+    ]
+  },
+  {
+    "n": 103,
+    "q": "The board of directors insisted that the quarterly earnings guidance _______ revised downward before institutional investors convened in Zurich.",
+    "options": ["is", "be", "was", "would be"],
+    "answer": "B",
+    "translation": "Hội đồng quản trị kiên quyết yêu cầu bản dự báo lợi nhuận hằng quý phải được điều chỉnh giảm trước khi các nhà đầu tư tổ chức họp tại Zurich.",
+    "explanation": "Cấu trúc giả định cách bắt buộc (mandative subjunctive) sau động từ 'insist that' yêu cầu động từ ở dạng nguyên mẫu không 'to'. Vì 'earnings guidance' mang nghĩa bị động, đáp án đúng là 'be' (be revised); 'is', 'was' và 'would be' là các dạng chia thì thông thường không chuẩn trong văn phong trang trọng.",
+    "vocab": [
+      ["earnings guidance", "n.", "dự báo kết quả kinh doanh"],
+      ["downward", "adv.", "theo chiều hướng giảm"],
+      ["convene", "v.", "triệu tập, họp mặt"]
+    ]
+  },
+  {
+    "n": 104,
+    "q": "_______ substantial capital into cleanroom robotics, the semiconductor foundry managed to double wafer throughput without expanding its floor footprint.",
+    "options": ["Having invested", "To invest", "Invested", "Having been invested"],
+    "answer": "A",
+    "translation": "Sau khi đầu tư nguồn vốn lớn vào robot phòng sạch, nhà máy đúc bán dẫn đã tăng gấp đôi sản lượng tấm bán dẫn mà không cần mở rộng diện tích sàn.",
+    "explanation": "Mệnh đề phân từ hoàn thành chủ động 'Having invested' diễn tả hành động xảy ra trước hành động ở mệnh đề chính ('managed') và có cùng chủ ngữ là 'the semiconductor foundry'. 'Invested' hay 'Having been invested' mang nghĩa bị động không hợp với tân ngữ 'substantial capital', còn 'To invest' chỉ mục đích.",
+    "vocab": [
+      ["cleanroom", "n.", "phòng sạch tiêu chuẩn cao"],
+      ["foundry", "n.", "nhà máy sản xuất bán dẫn"],
+      ["throughput", "n.", "năng suất, sản lượng thông qua"]
+    ]
+  },
+  {
+    "n": 105,
+    "q": "Leading international air-cargo carriers remain firmly committed to _______ sustainable aviation fuel across transpacific freighter routes despite persistent refinery supply bottlenecks.",
+    "options": ["adopt", "adopted", "adopting", "be adopted"],
+    "answer": "C",
+    "translation": "Các hãng vận tải hàng không quốc tế hàng đầu vẫn kiên định cam kết áp dụng nhiên liệu hàng không bền vững trên các tuyến máy bay chở hàng xuyên Thái Bình Dương bất chấp tình trạng tắc nghẽn nguồn cung kéo dài từ nhà máy lọc nhiên liệu.",
+    "explanation": "Trong cấu trúc 'be committed to + V-ing/N', từ 'to' là giới từ chứ không phải 'to' của động từ nguyên mẫu, nên theo sau phải là danh động từ 'adopting'. Các phương án 'adopt', 'adopted' và 'be adopted' đều sai dạng ngữ pháp sau giới từ.",
+    "vocab": [
+      ["carrier", "n.", "hãng vận tải"],
+      ["persistent", "adj.", "dai dẳng, kéo dài"],
+      ["bottleneck", "n.", "điểm nghẽn"]
+    ]
+  },
+  {
+    "n": 106,
+    "q": "_______ the abrupt imposition of retaliatory tariffs, the conglomerate preserved its operating margin by shifting assembly to a bonded facility.",
+    "options": ["Notwithstanding", "Whereas", "Provided that", "Inasmuch as"],
+    "answer": "A",
+    "translation": "Bất chấp việc áp đặt đột ngột các mức thuế quan trả đũa, tập đoàn vẫn duy trì được biên lợi nhuận hoạt động bằng cách chuyển khâu lắp ráp sang một cơ sở kho ngoại quan.",
+    "explanation": "'Notwithstanding' là giới từ mang nghĩa 'bất chấp, mặc dù', đi trực tiếp trước cụm danh từ 'the abrupt imposition...'. Ba phương án 'Whereas', 'Provided that' và 'Inasmuch as' đều là liên từ đòi hỏi một mệnh đề đầy đủ có chủ ngữ và động từ chia thì.",
+    "vocab": [
+      ["retaliatory tariff", "n.", "thuế quan trả đũa"],
+      ["operating margin", "n.", "biên lợi nhuận hoạt động"],
+      ["bonded facility", "n.", "cơ sở kho ngoại quan"]
+    ]
+  },
+  {
+    "n": 107,
+    "q": "Rarely _______ such unanimous endorsement from minority shareholders during an extraordinary general meeting convened to vote on a divestiture.",
+    "options": ["management has received", "has management received", "did management received", "receives management"],
+    "answer": "B",
+    "translation": "Hiếm khi ban lãnh đạo nhận được sự tán thành đồng thuận như vậy từ các cổ đông thiểu số trong một đại hội đồng bất thường được triệu tập để biểu quyết thoái vốn.",
+    "explanation": "Trạng từ phủ định 'Rarely' đứng đầu câu kích hoạt đảo ngữ: trợ động từ + chủ ngữ + động từ chính. 'has management received' đúng thì hiện tại hoàn thành và đúng trật tự đảo ngữ; 'management has received' không đảo ngữ, 'did management received' sai dạng động từ sau 'did', và 'receives management' thiếu trợ động từ.",
+    "vocab": [
+      ["endorsement", "n.", "sự tán thành, ủng hộ"],
+      ["minority shareholder", "n.", "cổ đông thiểu số"],
+      ["divestiture", "n.", "việc thoái vốn, bán bớt tài sản"]
+    ]
+  },
+  {
+    "n": 108,
+    "q": "By the time the intermodal rail terminal opens in October, logistics coordinators _______ over forty regional drayage contracts.",
+    "options": ["renegotiate", "had renegotiated", "will have renegotiated", "have been renegotiating"],
+    "answer": "C",
+    "translation": "Tính đến thời điểm ga đường sắt vận tải đa phương thức khai trương vào tháng Mười, các điều phối viên logistics sẽ đã đàm phán lại hơn bốn mươi hợp đồng vận chuyển chặng ngắn khu vực.",
+    "explanation": "Cụm thời gian 'By the time + mệnh đề hiện tại đơn chỉ tương lai' đòi hỏi mệnh đề chính chia thì tương lai hoàn thành để diễn tả hành động hoàn tất trước một mốc tương lai. Vì vậy 'will have renegotiated' là chính xác; 'renegotiate' thiếu sắc thái hoàn thành, 'had renegotiated' thuộc quá khứ, và 'have been renegotiating' chỉ quá trình kéo dài đến hiện tại.",
+    "vocab": [
+      ["intermodal", "adj.", "vận tải đa phương thức"],
+      ["drayage", "n.", "vận tải hàng hóa chặng ngắn từ cảng/ga"],
+      ["renegotiate", "v.", "đàm phán lại"]
+    ]
+  },
+  {
+    "n": 109,
+    "q": "Prospective anchor tenants must demonstrate liquidity sufficient to cover twenty-four months of base rent, _______ the property owner will require a bank guarantee.",
+    "options": ["failing which", "in lieu of", "conducive to", "given that"],
+    "answer": "A",
+    "translation": "Các khách thuê chủ chốt tiềm năng phải chứng minh khả năng thanh khoản đủ trang trải hai mươi bốn tháng tiền thuê cơ bản; nếu không đáp ứng được điều đó, chủ sở hữu bất động sản sẽ yêu cầu bảo lãnh ngân hàng.",
+    "explanation": "Cụm liên kết trang trọng 'failing which' có nghĩa là 'nếu không làm được điều đó thì', dùng để nối hai mệnh đề trong văn bản pháp lý và thương mại. 'in lieu of' (thay cho) và 'conducive to' (có lợi cho) là cụm giới từ theo sau bởi danh từ, còn 'given that' (xét thấy rằng) sai quan hệ logic.",
+    "vocab": [
+      ["anchor tenant", "n.", "khách thuê chủ chốt"],
+      ["liquidity", "n.", "tính thanh khoản"],
+      ["bank guarantee", "n.", "bảo lãnh ngân hàng"]
+    ]
+  },
+  {
+    "n": 110,
+    "q": "Every autonomous guided vehicle on the fabrication floor _______ calibrated daily to prevent microscopic alignment drift during wafer transfer.",
+    "options": ["must be", "must have", "ought to", "needs be"],
+    "answer": "A",
+    "translation": "Mọi xe dẫn đường tự hành trên sàn chế tạo phải được hiệu chuẩn hằng ngày để ngăn ngừa sai lệch căn chỉnh vi mô trong quá trình chuyển tấm bán dẫn.",
+    "explanation": "Chủ ngữ 'Every autonomous guided vehicle' là đối tượng chịu tác động của hành động hiệu chuẩn ('calibrated'), nên cần cấu trúc bị động với động từ khuyết thiếu 'must be' + V3 ('calibrated'). 'must have' thiếu 'been', 'ought to' thiếu 'be', còn 'needs be' sai ngữ pháp trong cấu trúc khẳng định này.",
+    "vocab": [
+      ["autonomous guided vehicle", "n.", "xe dẫn đường tự hành"],
+      ["calibrate", "v.", "hiệu chuẩn"],
+      ["drift", "n.", "sự trôi lệch, sai số dần"]
+    ]
+  },
+  {
+    "n": 111,
+    "q": "The investor-relations team drafted a nuanced press release _______ misconstruing the restructuring charge as a permanent decline in cash flow.",
+    "options": ["lest", "for fear of", "in order that", "so as not to"],
+    "answer": "B",
+    "translation": "Nhóm quan hệ nhà đầu tư đã soạn thông cáo báo chí thận trọng vì lo ngại công chúng hiểu nhầm khoản chi phí tái cơ cấu là sự suy giảm vĩnh viễn của dòng tiền.",
+    "explanation": "Theo sau chỗ trống là cụm danh động từ 'misconstruing...', nên cần cụm giới từ phù hợp nghĩa phòng ngừa là 'for fear of' (vì lo ngại). 'lest' và 'in order that' phải đi với mệnh đề (có chủ ngữ + động từ), còn 'so as not to' phải đi với động từ nguyên mẫu ('misconstrue').",
+    "vocab": [
+      ["nuanced", "adj.", "tinh tế, có sắc thái thận trọng"],
+      ["misconstrue", "v.", "hiểu sai, diễn giải nhầm"],
+      ["restructuring charge", "n.", "chi phí tái cơ cấu"]
+    ]
+  },
+  {
+    "n": 112,
+    "q": "Were the aviation authority _______ night-curfew exemptions for wide-body freighters, regional express hubs could process thirty percent more volume.",
+    "options": ["granting", "to grant", "granted", "grant"],
+    "answer": "B",
+    "translation": "Nếu cơ quan hàng không cấp ngoại lệ cho lệnh giới nghiêm ban đêm đối với máy bay chở hàng thân rộng, các trung tâm chuyển phát nhanh khu vực có thể xử lý thêm ba mươi phần trăm sản lượng.",
+    "explanation": "Cấu trúc đảo ngữ điều kiện loại 2 diễn tả giả định tương lai ít khả năng xảy ra: 'Were + S + to V' tương đương 'If + S + were to V'. Do đó 'to grant' là đáp án đúng; 'granting' tạo nghĩa tiếp diễn không khớp với cấu trúc giả định chuẩn này, 'granted' tạo nghĩa bị động sai, và 'grant' thiếu 'to'.",
+    "vocab": [
+      ["night curfew", "n.", "lệnh giới nghiêm ban đêm"],
+      ["exemption", "n.", "sự miễn trừ, ngoại lệ"],
+      ["freighter", "n.", "máy bay vận tải hàng hóa"]
+    ]
+  },
+  {
+    "n": 113,
+    "q": "Safety protocols inside the lithography bay take precedence _______ production quotas whenever ambient vibration exceeds the designated tolerance.",
+    "options": ["above", "over", "against", "beyond"],
+    "answer": "B",
+    "translation": "Các quy trình an toàn bên trong khu vực quang khắc luôn được ưu tiên hơn hạn mức sản xuất bất cứ khi nào độ rung môi trường vượt quá ngưỡng dung sai quy định.",
+    "explanation": "Cụm cố định 'take precedence over' mang nghĩa 'được ưu tiên hơn, đứng trước cái gì'. Các giới từ 'above', 'against' và 'beyond' không đi kèm với danh từ 'precedence' trong cách dùng chuẩn.",
+    "vocab": [
+      ["lithography", "n.", "công nghệ quang khắc (bán dẫn)"],
+      ["take precedence over", "v. phr.", "được ưu tiên hơn"],
+      ["tolerance", "n.", "ngưỡng dung sai"]
+    ]
+  },
+  {
+    "n": 114,
+    "q": "Although the downtown office tower boasts LEED Platinum certification, its leasing velocity has fallen _______ initial projections due to elevated fit-out expenses.",
+    "options": ["short of", "behind of", "away from", "out of"],
+    "answer": "A",
+    "translation": "Mặc dù tòa tháp văn phòng trung tâm đạt chứng nhận LEED Platinum, tốc độ cho thuê vẫn không đạt kỳ vọng ban đầu do chi phí hoàn thiện nội thất cao.",
+    "explanation": "Thành ngữ chuẩn trong kinh doanh là 'fall short of + danh từ' (không đạt mức dự kiến/tiêu chuẩn). Ba giới từ 'behind of', 'away from' và 'out of' không tạo thành cụm cố định mang nghĩa hụt chỉ tiêu với 'fallen'.",
+    "vocab": [
+      ["leasing velocity", "n.", "tốc độ lấp đầy / cho thuê"],
+      ["fall short of", "v. phr.", "không đạt tới mức"],
+      ["fit-out", "n.", "việc thi công hoàn thiện nội thất"]
+    ]
+  },
+  {
+    "n": 115,
+    "q": "The customs tribunal ruled that the declared valuation could not _______ without itemized bills of lading and verified insurance certificates.",
+    "options": ["substantiate", "be substantiated", "have substantiated", "substantiating"],
+    "answer": "B",
+    "translation": "Hội đồng hải quan phán quyết rằng mức định giá khai báo không thể được chứng minh tính xác thực nếu thiếu vận đơn chi tiết từng hạng mục và chứng thư bảo hiểm đã xác nhận.",
+    "explanation": "Chủ ngữ 'the declared valuation' không tự thực hiện hành động chứng minh mà phải 'được chứng minh', nên sau động từ khuyết thiếu 'could not' cần dạng bị động nguyên mẫu 'be substantiated'. 'substantiate' và 'have substantiated' ở thể chủ động không có tân ngữ, còn 'substantiating' sai dạng sau 'could not'.",
+    "vocab": [
+      ["tribunal", "n.", "hội đồng xét xử / trọng tài"],
+      ["substantiate", "v.", "chứng minh bằng căn cứ"],
+      ["bill of lading", "n.", "vận đơn"]
+    ]
+  },
+  {
+    "n": 116,
+    "q": "Neither the port operator's contingency staffing plan _______ the carriers' berth-reallocation schedule proved adequate to clear the post-typhoon backlog.",
+    "options": ["or", "nor", "and", "but"],
+    "answer": "B",
+    "translation": "Cả kế hoạch nhân sự dự phòng của đơn vị khai thác cảng lẫn lịch tái phân bổ cầu bến của các hãng tàu đều không đủ để giải tỏa lượng hàng tồn đọng sau bão.",
+    "explanation": "Cấu trúc tương quan phủ định 'Neither A nor B' bắt buộc ghép với 'nor'. Dùng 'or', 'and' hay 'but' đều sai quy tắc song song của cặp liên từ này.",
+    "vocab": [
+      ["berth", "n.", "cầu bến neo đậu tàu"],
+      ["reallocation", "n.", "sự tái phân bổ"],
+      ["backlog", "n.", "lượng công việc/hàng hóa tồn đọng"]
+    ]
+  },
+  {
+    "n": 117,
+    "q": "To accelerate equipment _______ across three legacy plants, the automation vendor deployed digital twins capable of simulating line failures beforehand.",
+    "options": ["obsolete", "obsolescence", "commissioning", "commissioned"],
+    "answer": "C",
+    "translation": "Để đẩy nhanh việc đưa thiết bị vào vận hành nghiệm thu tại ba nhà máy cũ, nhà cung cấp giải pháp tự động hóa đã triển khai bản sao số có khả năng mô phỏng lỗi dây chuyền trước.",
+    "explanation": "Sau danh từ 'equipment' cần một danh từ ghép tạo thành cụm danh từ hợp nghĩa với động từ 'accelerate' và phần giải thích 'simulating line failures beforehand'. 'commissioning' (quá trình lắp đặt, chạy thử và đưa vào vận hành) phù hợp hoàn toàn; 'obsolescence' (sự lỗi thời) ngược nghĩa mong muốn đẩy nhanh, 'obsolete' là tính từ, và 'commissioned' là phân từ/quá khứ.",
+    "vocab": [
+      ["commissioning", "n.", "quá trình nghiệm thu đưa vào vận hành"],
+      ["digital twin", "n.", "bản sao kỹ thuật số"],
+      ["legacy", "adj.", "thuộc thế hệ cũ, hiện hữu từ trước"]
+    ]
+  },
+  {
+    "n": 118,
+    "q": "Only after the shareholder proxy statement had been filed with the regulator _______ the board disclose the executive compensation benchmarks.",
+    "options": ["the board did", "did", "had", "was"],
+    "answer": "B",
+    "translation": "Chỉ sau khi bản tuyên bố ủy quyền cổ đông được nộp lên cơ quan quản lý, hội đồng quản trị mới công bố các chuẩn đối chiếu thù lao ban điều hành.",
+    "explanation": "Khi cụm 'Only after + mệnh đề trạng ngữ' đứng đầu câu, mệnh đề chính đứng sau phải đảo trợ động từ lên trước chủ ngữ ('the board'). Động từ chính 'disclose' ở dạng nguyên mẫu và vế trước dùng quá khứ hoàn thành 'had been filed', nên trợ động từ quá khứ đơn đúng là 'did'. 'the board did' không đảo ngữ; 'had' và 'was' không đi với nguyên mẫu 'disclose'.",
+    "vocab": [
+      ["proxy statement", "n.", "bản tuyên bố ủy quyền cổ đông"],
+      ["disclose", "v.", "công bố, tiết lộ"],
+      ["compensation", "n.", "thù lao, đãi ngộ"]
+    ]
+  },
+  {
+    "n": 119,
+    "q": "Maritime freight rates on the East Asia–Europe corridor softened markedly in Q2, _______ air-charter yields remained elevated amid capacity constraints.",
+    "options": ["whereas", "despite", "moreover", "therefore"],
+    "answer": "A",
+    "translation": "Giá cước vận tải biển trên hành lang Đông Á–Châu Âu giảm rõ rệt trong quý II, trong khi lợi suất thuê bao chuyến hàng không vẫn ở mức cao giữa lúc thiếu hụt tải cung.",
+    "explanation": "Cần một liên từ nối hai mệnh đề có quan hệ đối lập trực tiếp ('softened markedly' vs 'remained elevated'). 'whereas' (trong khi) nối trực tiếp hai mệnh đề tương phản. 'despite' là giới từ không nối được mệnh đề hoàn chỉnh, còn 'moreover' (hơn nữa) và 'therefore' (do đó) sai quan hệ logic và là trạng từ liên kết không nối hai mệnh đề độc lập chỉ bằng dấu phẩy.",
+    "vocab": [
+      ["soften", "v.", "giảm nhẹ, dịu xuống"],
+      ["yield", "n.", "lợi suất, doanh thu trên đơn vị tải"],
+      ["capacity constraint", "n.", "sự hạn chế về công suất/tải trọng"]
+    ]
+  },
+  {
+    "n": 120,
+    "q": "The brokerage's market bulletin attributes rising suburban industrial rents _______ to e-commerce fulfillment demand rather than speculative warehouse construction.",
+    "options": ["disproportionately", "disproportionate", "disproportion", "disproportioned"],
+    "answer": "A",
+    "translation": "Bản tin thị trường của công ty môi giới quy việc giá thuê bất động sản công nghiệp ngoại ô tăng lên chủ yếu một cách vượt trội cho nhu cầu hoàn tất đơn hàng thương mại điện tử hơn là xây dựng kho đầu cơ.",
+    "explanation": "Cần một trạng từ để bổ nghĩa cho cụm giới từ 'to e-commerce fulfillment demand' đứng sau động từ 'attributes'. 'disproportionately' (một cách vượt trội/không tương xứng) là trạng từ duy nhất đúng; 'disproportionate' là tính từ, 'disproportion' là danh từ, và 'disproportioned' là dạng không chuẩn.",
+    "vocab": [
+      ["fulfillment", "n.", "hoạt động xử lý và hoàn tất đơn hàng"],
+      ["speculative", "adj.", "mang tính đầu cơ, xây sẵn chờ thuê"],
+      ["disproportionately", "adv.", "với tỷ lệ vượt trội, không cân xứng"]
+    ]
+  },
+  {
+    "n": 121,
+    "q": "Provided that all certificates of origin _______ the bilateral treaty's regional value threshold, shipments qualify for duty-free entry upon arrival.",
+    "options": ["meet", "will meet", "met", "meeting"],
+    "answer": "A",
+    "translation": "Với điều kiện tất cả giấy chứng nhận xuất xứ đáp ứng ngưỡng hàm lượng giá trị khu vực của hiệp định song phương, các lô hàng đủ điều kiện nhập khẩu miễn thuế khi cập bến.",
+    "explanation": "Sau liên từ điều kiện 'Provided that' diễn tả quy tắc hiện hành và kết quả ở hiện tại đơn ('qualify'), động từ ở mệnh đề điều kiện chia hiện tại đơn phù hợp với chủ ngữ số nhiều 'all certificates of origin', tức 'meet'. Không dùng 'will meet' trong mệnh đề điều kiện chuẩn, 'met' sai thì, và 'meeting' thiếu động từ chia thì.",
+    "vocab": [
+      ["certificate of origin", "n.", "giấy chứng nhận xuất xứ"],
+      ["bilateral treaty", "n.", "hiệp định song phương"],
+      ["duty-free", "adj.", "miễn thuế nhập khẩu"]
+    ]
+  },
+  {
+    "n": 122,
+    "q": "_______ across four automated assembly lines, the predictive maintenance software detects spindle wear hours before a mechanical stoppage occurs.",
+    "options": ["Deploying", "Deployed", "Having deployed", "To deploy"],
+    "answer": "B",
+    "translation": "Được triển khai trên bốn dây chuyền lắp ráp tự động, phần mềm bảo trì dự đoán phát hiện độ mòn trục quay nhiều giờ trước khi xảy ra sự cố dừng máy cơ học.",
+    "explanation": "Chủ ngữ của mệnh đề chính là 'the predictive maintenance software' — đối tượng được triển khai chứ không tự triển khai, nên cần cụm phân từ quá khứ rút gọn mang nghĩa bị động là 'Deployed'. 'Deploying' và 'Having deployed' mang nghĩa chủ động, còn 'To deploy' chỉ mục đích không khớp cấu trúc.",
+    "vocab": [
+      ["predictive maintenance", "n.", "bảo trì dự đoán"],
+      ["spindle", "n.", "trục quay máy công cụ"],
+      ["stoppage", "n.", "sự ngừng hoạt động"]
+    ]
+  },
+  {
+    "n": 123,
+    "q": "Investor confidence hinges largely on whether the carrier's fleet-modernization program can _______ measurable fuel savings within two fiscal years.",
+    "options": ["yield", "concede", "curtail", "waive"],
+    "answer": "A",
+    "translation": "Niềm tin của nhà đầu tư phụ thuộc phần lớn vào việc liệu chương trình hiện đại hóa đội bay của hãng hàng không có thể mang lại mức tiết kiệm nhiên liệu đo lường được trong vòng hai năm tài chính hay không.",
+    "explanation": "Động từ 'yield' trong ngữ cảnh tài chính và vận hành có nghĩa là 'mang lại, sinh ra (lợi ích, kết quả, tiết kiệm)'. 'concede' (nhượng bộ), 'curtail' (cắt giảm) và 'waive' (miễn trừ) không hợp nghĩa với 'measurable fuel savings'.",
+    "vocab": [
+      ["hinge on", "phr. v.", "phụ thuộc hoàn toàn vào"],
+      ["fleet modernization", "n.", "hiện đại hóa đội bay/đội xe"],
+      ["yield", "v.", "mang lại, tạo ra kết quả"]
+    ]
+  },
+  {
+    "n": 124,
+    "q": "The chief financial officer emphasized the need for _______ disclosure of contingent lease liabilities in the footnotes to the annual report.",
+    "options": ["expeditious", "expedite", "expedition", "expeditiously"],
+    "answer": "A",
+    "translation": "Giám đốc tài chính nhấn mạnh sự cần thiết phải công bố nhanh chóng và kịp thời các nghĩa vụ thuê tài sản tiềm tàng trong phần thuyết minh của báo cáo thường niên.",
+    "explanation": "Trước danh từ 'disclosure' cần một tính từ bổ nghĩa. 'expeditious' (nhanh chóng, khẩn trương và hiệu quả) là tính từ duy nhất; 'expedite' là động từ, 'expedition' là danh từ (chuyến thám hiểm/tốc độ), và 'expeditiously' là trạng từ.",
+    "vocab": [
+      ["contingent liability", "n.", "nghĩa vụ nợ tiềm tàng"],
+      ["footnote", "n.", "chú thích, thuyết minh báo cáo"],
+      ["expeditious", "adj.", "nhanh chóng, kịp thời"]
+    ]
+  },
+  {
+    "n": 125,
+    "q": "Subsea cable disruptions and port congestion have proven equally _______ to just-in-time semiconductor supply chains across the Pacific Rim.",
+    "options": ["conducive", "detrimental", "inherent", "compliant"],
+    "answer": "B",
+    "translation": "Sự cố đứt cáp quang biển và tình trạng tắc nghẽn cảng biển đã chứng tỏ đều gây tổn hại ngang nhau đối với các chuỗi cung ứng bán dẫn kịp thời dọc vành đai Thái Bình Dương.",
+    "explanation": "Tính từ 'detrimental to' (gây hại cho) phù hợp với chủ ngữ tiêu cực 'disruptions and port congestion'. 'conducive to' (có lợi cho) trái nghĩa hoàn toàn, 'inherent' thường đi với 'in' (vốn có), và 'compliant' đi với 'with' (tuân thủ).",
+    "vocab": [
+      ["congestion", "n.", "sự tắc nghẽn"],
+      ["just-in-time", "adj.", "sản xuất/cung ứng đúng thời điểm"],
+      ["detrimental", "adj.", "gây hại, bất lợi"]
+    ]
+  },
+  {
+    "n": 126,
+    "q": "The zoning board approved the logistics park variance on condition that heavy-duty trucks _______ restricted to designated arterial corridors after midnight.",
+    "options": ["are", "were", "be", "would be"],
+    "answer": "C",
+    "translation": "Hội đồng quy hoạch đã phê duyệt ngoại lệ phân khu cho khu công viên logistics với điều kiện xe tải hạng nặng phải bị giới hạn di chuyển trên các tuyến trục chính chỉ định sau nửa đêm.",
+    "explanation": "Cụm liên từ điều kiện mang tính quy định pháp lý 'on condition that' trong văn phong trang trọng thường kích hoạt thức giả định với động từ nguyên mẫu không 'to', do đó 'be' (be restricted) là lựa chọn chuẩn C1–C2. 'were' sai thì so với quyết định điều kiện hiện hành, 'would be' không dùng trong mệnh đề điều kiện quy định, còn 'are' kém chuẩn hơn 'be' trong văn bản điều lệ/quy hoạch chính thức.",
+    "vocab": [
+      ["variance", "n.", "ngoại lệ quy hoạch phân khu"],
+      ["arterial corridor", "n.", "tuyến đường trục huyết mạch"],
+      ["designated", "adj.", "được chỉ định"]
+    ]
+  },
+  {
+    "n": 127,
+    "q": "Given that customs inspectors flagged discrepancies in weight manifests, the freight forwarder opted _______ rather than contest the inspection fee.",
+    "options": ["reweighing the pallets", "to reweigh the pallets", "reweighed the pallets", "for reweighing the pallets"],
+    "answer": "B",
+    "translation": "Xét thấy thanh tra hải quan đã đánh dấu những sai lệch trong bản kê trọng lượng, công ty giao nhận vận tải đã chọn cân lại các kiện hàng thay vì khiếu nại phí kiểm tra.",
+    "explanation": "Động từ 'opt' (lựa chọn làm gì) đi với cấu trúc nguyên mẫu có 'to' ('opt to V') và đồng thời song song với nguyên mẫu 'contest' đứng sau 'rather than'. Do đó 'to reweigh the pallets' là chính xác; ba phương án còn lại sai cấu trúc bổ ngữ của 'opt'.",
+    "vocab": [
+      ["manifest", "n.", "bản kê khai hàng hóa"],
+      ["freight forwarder", "n.", "công ty giao nhận vận tải"],
+      ["contest", "v.", "khiếu nại, tranh chấp"]
+    ]
+  },
+  {
+    "n": 128,
+    "q": "The media-relations director strongly cautioned senior executives against making forward-looking margin projections, _______ analysts interpret preliminary figures as binding guidance.",
+    "options": ["lest", "even if", "unless", "whereas"],
+    "answer": "A",
+    "translation": "Giám đốc quan hệ truyền thông đã cảnh báo gay gắt các lãnh đạo cấp cao không đưa ra dự báo biên lợi nhuận hướng tới tương lai, phòng trường hợp các nhà phân tích diễn giải số liệu sơ bộ thành cam kết định hướng bắt buộc.",
+    "explanation": "Liên từ 'lest' (phòng khi, kẻo mà) đi kèm động từ nguyên mẫu giả định ('interpret') diễn tả điều tiêu cực muốn tránh xảy ra. 'even if' (ngay cả khi), 'unless' (trừ phi) và 'whereas' (trong khi) đều sai nghĩa và không kích hoạt thức giả định ở vế sau.",
+    "vocab": [
+      ["forward-looking", "adj.", "hướng về tương lai, dự báo"],
+      ["binding", "adj.", "có tính ràng buộc"],
+      ["lest", "conj.", "kẻo mà, phòng khi"]
+    ]
+  },
+  {
+    "n": 129,
+    "q": "Having restructured its debt obligations ahead of the rate hike, the commercial REIT enjoys greater flexibility in _______ distressed retail assets.",
+    "options": ["acquire", "acquiring", "acquired", "acquisition"],
+    "answer": "B",
+    "translation": "Sau khi tái cơ cấu các nghĩa vụ nợ trước đợt tăng lãi suất, quỹ tín thác bất động sản thương mại có sự linh hoạt cao hơn trong việc thâu tóm các tài sản bán lẻ đang gặp khó khăn.",
+    "explanation": "Sau giới từ 'in' đứng trước cụm tân ngữ trực tiếp 'distressed retail assets', cần một danh động từ là 'acquiring'. 'acquire' và 'acquired' sai dạng từ sau giới từ, còn danh từ 'acquisition' sẽ đòi hỏi giới từ 'of' trước tân ngữ.",
+    "vocab": [
+      ["REIT", "n.", "quỹ tín thác đầu tư bất động sản"],
+      ["distressed asset", "n.", "tài sản suy yếu/gặp khó khăn tài chính"],
+      ["restructure", "v.", "tái cơ cấu"]
+    ]
+  },
+  {
+    "n": 130,
+    "q": "So complex _______ the dual-use export licensing rules that even seasoned compliance officers routinely seek external legal opinions.",
+    "options": ["have become", "did become", "are", "becoming"],
+    "answer": "C",
+    "translation": "Các quy định cấp phép xuất khẩu mặt hàng lưỡng dụng phức tạp đến mức ngay cả những chuyên viên tuân thủ dày dạn kinh nghiệm cũng thường xuyên phải xin ý kiến pháp lý bên ngoài.",
+    "explanation": "Cấu trúc đảo ngữ nhấn mạnh 'So + Adj + V + S + that...': cụm tính từ 'So complex' đứng đầu, theo sau là động từ liên kết 'are' trước chủ ngữ số nhiều 'the dual-use export licensing rules'. 'have become' thiếu chủ ngữ đứng giữa hay sai trật tự nếu không tách trợ động từ 'have', 'did become' không đi kèm tính từ kiểu này trong đảo ngữ 'So + adj', và 'becoming' thiếu động từ chia thì.",
+    "vocab": [
+      ["dual-use", "adj.", "lưỡng dụng (dân sự và quân sự)"],
+      ["seasoned", "adj.", "dày dạn kinh nghiệm"],
+      ["compliance officer", "n.", "chuyên viên tuân thủ"]
+    ]
+  }
+]

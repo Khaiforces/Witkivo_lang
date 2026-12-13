@@ -1,0 +1,584 @@
+[
+  {
+    "passageTitle": "Questions 147-148 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">INTERNAL E-MAIL</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Fleet Scheduling &amp; Charter Desk<br>From: Nadia Kowalski, Director of Cargo Network Planning<br>Re: Transpacific wide-body capacity shortfall</p><p class=\"mt-2\">With two of our Boeing 777 freighters entering scheduled C-check heavy maintenance in Singapore earlier than projected, westbound lift capacity out of Anchorage will dip by roughly fourteen percent over the next five weeks. Rather than relinquishing high-yield electronics contracts to rival carriers, we should exercise our standby ACMI wet-lease option with Nordic Aero Cargo—provided their crew availability covers Tuesday and Friday night departures.</p><p class=\"mt-2\">Please confirm whether Nordic's rate card still includes fuel-burn pass-throughs, as spot jet fuel prices have climbed steeply since October. If the margin on lower-tier consolidated freight turns negative under wet-lease terms, reroute those pallets onto our partner rail-sea intermodal corridor via Tacoma instead.</p></div>",
+    "questions": [
+      {
+        "n": 147,
+        "q": "What is the primary purpose of Ms. Kowalski's e-mail?",
+        "options": [
+          "To cancel low-margin electronics contracts departing from Singapore",
+          "To propose a tiered contingency plan for a temporary air-freight capacity deficit",
+          "To announce permanent replacement of wide-body aircraft with rail-sea routes",
+          "To dispute recent fuel-burn surcharges billed by Nordic Aero Cargo"
+        ],
+        "answer": "B",
+        "translation": "Mục đích chính trong e-mail của bà Kowalski là đề xuất phương án dự phòng phân tầng cho tình trạng thiếu hụt tải vận tải hàng không tạm thời.",
+        "explanation": "Bà Kowalski nêu tình trạng giảm 14% năng lực chuyên chở trong năm tuần do hai máy bay bảo dưỡng định kỳ, đồng thời đề xuất giữ hợp đồng điện tử lợi suất cao bằng phương án thuê ướt ACMI dự phòng và chuyển hàng biên lợi nhuận thấp sang tuyến đường sắt-đường biển nếu lỗ. Các lựa chọn về hủy hợp đồng điện tử, thay thế vĩnh viễn đội bay hay khiếu nại hóa đơn đã xuất đều sai chi tiết trong thư.",
+        "vocab": [
+          ["wet-lease", "n.", "hợp đồng thuê máy bay kèm phi hành đoàn và bảo dưỡng"],
+          ["relinquish", "v.", "từ bỏ, nhường lại"],
+          ["pass-through", "n.", "cơ chế chuyển tiếp chi phí sang khách hàng"]
+        ]
+      },
+      {
+        "n": 148,
+        "q": "What is implied about consolidated freight routed via Tacoma?",
+        "options": [
+          "It is less time-sensitive or lower-yielding than the electronics shipments.",
+          "It requires specialized ACMI crews certified for Singapore maintenance checks.",
+          "It has consistently outperformed wide-body freighters in profit margin.",
+          "It will operate exclusively on Tuesday and Friday nights."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được ngụ ý về hàng ghép lẻ chuyển qua tuyến Tacoma? — Loại hàng này ít nhạy cảm về thời gian hoặc có lợi suất thấp hơn so với các lô hàng điện tử.",
+        "explanation": "Thư phân biệt rõ việc giữ bằng mọi giá 'high-yield electronics contracts' trên máy bay thuê ướt, còn 'lower-tier consolidated freight' sẽ chuyển sang tuyến đa phương thức đường sắt-biển qua Tacoma nếu biên lợi nhuận bị âm dưới chi phí thuê ướt. Ba phương án còn lại gán nhầm đặc điểm của phi hành đoàn ACMI hoặc đảo ngược logic lợi nhuận.",
+        "vocab": [
+          ["consolidated freight", "n.", "hàng hóa gom ghép chung lô"],
+          ["high-yield", "adj.", "mang lại lợi suất/biên lợi nhuận cao"],
+          ["reroute", "v.", "chuyển hướng tuyến vận chuyển"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 149-151 refer to the following lease addendum:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">COMMERCIAL LEASE ADDENDUM — CO-TENANCY PROVISION</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Section 14.2 (Ongoing Co-Tenancy): Landlord covenants that throughout the Lease Term, at least seventy-five percent (75%) of the leasable retail floor area within Westgate Concourse—excluding Tenant's premises—shall remain open and operating under bona fide retail leases, including at least two designated Anchor Tenants occupying no less than 18,000 square feet each.</p><p class=\"mt-2\">Should occupancy fall below either threshold for more than ninety (90) consecutive days due to reasons not attributable to Tenant's default or force majeure, Tenant may elect to pay Substitute Rent equal to four percent (4%) of monthly gross receipts in lieu of Minimum Base Rent until compliance is restored. If such shortfall persists beyond twelve (12) consecutive months, Tenant shall retain the unilateral right to terminate this Lease upon sixty (60) days' written notice without penalty.</p></div>",
+    "questions": [
+      {
+        "n": 149,
+        "q": "Under what condition is the Tenant entitled to pay Substitute Rent?",
+        "options": [
+          "Whenever monthly gross receipts drop by more than four percent",
+          "When overall occupancy or anchor presence fails to meet specified minimums for over three months",
+          "Immediately upon any Anchor Tenant announcing plans to vacate at lease expiration",
+          "During any period of force majeure affecting the Westgate Concourse"
+        ],
+        "answer": "B",
+        "translation": "Trong điều kiện nào Bên thuê có quyền trả Tiền thuê thay thế? — Khi tỷ lệ lấp đầy chung hoặc sự hiện diện của khách thuê chủ chốt không đạt mức tối thiểu quy định trong hơn ba tháng.",
+        "explanation": "Điều khoản quy định nếu tỷ lệ lấp đầy rơi xuống dưới một trong hai ngưỡng (75% diện tích còn lại hoặc ít nhất 2 Anchor Tenant từ 18.000 feet vuông) liên tục quá 90 ngày (hơn ba tháng) mà không phải do lỗi bên thuê hay bất khả kháng, bên thuê được trả Substitute Rent. Các lựa chọn về doanh thu giảm 4%, hiệu lực ngay khi có thông báo chuyển đi hay trường hợp bất khả kháng đều trái điều văn.",
+        "vocab": [
+          ["co-tenancy", "n.", "điều khoản đồng hiện diện khách thuê"],
+          ["bona fide", "adj.", "thực chất, hợp pháp và thiện chí"],
+          ["unilateral", "adj.", "đơn phương"]
+        ]
+      },
+      {
+        "n": 150,
+        "q": "In paragraph 2, the word 'shortfall' is closest in meaning to:",
+        "options": [
+          "deficit",
+          "dispute",
+          "overcharge",
+          "renovation"
+        ],
+        "answer": "A",
+        "translation": "Trong đoạn 2, từ 'shortfall' gần nghĩa nhất với từ 'deficit' (sự thiếu hụt).",
+        "explanation": "'such shortfall' quy chiếu trực tiếp về việc tỷ lệ lấp đầy hoặc số lượng khách thuê chủ chốt không đạt ngưỡng yêu cầu ('fall below either threshold'), tức là sự thiếu hụt ('deficit'). 'dispute' (tranh chấp), 'overcharge' (thu quá mức) và 'renovation' (cải tạo) không hợp ngữ cảnh.",
+        "vocab": [
+          ["shortfall", "n.", "sự thiếu hụt so với mức quy định"],
+          ["in lieu of", "prep.", "thay thế cho"],
+          ["terminate", "v.", "chấm dứt hợp đồng"]
+        ]
+      },
+      {
+        "n": 151,
+        "q": "What can be inferred about Tenant's options if co-tenancy noncompliance lasts 14 months?",
+        "options": [
+          "Tenant must forfeit its security deposit to exercise early exit rights.",
+          "Tenant may exit the lease penalty-free after providing proper advance notice.",
+          "Landlord is automatically required to reduce Minimum Base Rent permanently by 25 percent.",
+          "Tenant must continue paying Minimum Base Rent until an Anchor Tenant signs a new lease."
+        ],
+        "answer": "B",
+        "translation": "Có thể suy ra điều gì về quyền lựa chọn của Bên thuê nếu tình trạng không đáp ứng điều khoản đồng hiện diện kéo dài 14 tháng? — Bên thuê có thể rút khỏi hợp đồng không bị phạt sau khi gửi thông báo trước đúng hạn.",
+        "explanation": "Văn bản nêu nếu sự thiếu hụt kéo dài quá 12 tháng liên tục ('beyond twelve consecutive months'), mốc 14 tháng đã vượt ngưỡng này nên Bên thuê có quyền đơn phương chấm dứt hợp đồng không bị phạt với thông báo bằng văn bản trước 60 ngày. Các lựa chọn về mất tiền cọc, giảm 25% tiền thuê vĩnh viễn hay tiếp tục trả tiền thuê tối thiểu đều không có căn cứ.",
+        "vocab": [
+          ["noncompliance", "n.", "việc không tuân thủ/không đáp ứng điều khoản"],
+          ["persist", "v.", "kéo dài dai dẳng"],
+          ["attribute to", "v. phr.", "quy cho, xuất phát từ"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 152-154 refer to the following press release:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">PRESS RELEASE — SEMICONDUCTOR METROLOGY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">HSINCHU — Aetherion Instruments today unveiled the VeraScan X9, an automated extreme-ultraviolet (EUV) pellicle inspection platform engineered for sub-3-nanometer logic foundries. As chipmakers push patterning densities further, even sub-micron contamination on a photomask pellicle can propagate fatal defects across thousands of finished dies.</p><p class=\"mt-2\">Unlike legacy optical scanners that require manual cassette loading outside the vacuum chamber, the VeraScan X9 integrates directly with overhead track robotics and completes full-surface defect mapping in under four minutes. Early pilot deployments at two East Asian foundries demonstrated a nineteen-percent reduction in unplanned scanner downtime. Commercial deliveries are slated to commence in the second quarter, with priority allocation reserved for customers holding multi-tool service agreements.</p></div>",
+    "questions": [
+      {
+        "n": 152,
+        "q": "What competitive advantage of the VeraScan X9 is emphasized in the release?",
+        "options": [
+          "It eliminates the need for photomasks in sub-3-nanometer fabrication.",
+          "It automates defect inspection within the workflow without manual external loading.",
+          "It lowers foundry electricity consumption by nineteen percent during pilot runs.",
+          "It allows legacy optical scanners to operate without vacuum chambers."
+        ],
+        "answer": "B",
+        "translation": "Lợi thế cạnh tranh nào của VeraScan X9 được nhấn mạnh trong thông cáo? — Thiết bị tự động hóa việc kiểm tra lỗi ngay trong quy trình mà không cần nạp khay thủ công bên ngoài.",
+        "explanation": "Đoạn 2 đối chiếu rằng không giống máy quét quang học cũ phải nạp cassette thủ công ngoài buồng chân không, VeraScan X9 kết nối trực tiếp với robot đường ray trên cao và hoàn tất lập bản đồ lỗi dưới bốn phút. Các lựa chọn khác đánh tráo số 19% (thực chất là giảm thời gian dừng máy ngoài kế hoạch) hoặc bịa đặt việc bỏ mặt nạ quang học.",
+        "vocab": [
+          ["pellicle", "n.", "màng bảo vệ mặt nạ quang khắc"],
+          ["propagate", "v.", "lan truyền, nhân rộng"],
+          ["vacuum chamber", "n.", "buồng chân không"]
+        ]
+      },
+      {
+        "n": 153,
+        "q": "What is implied about foundries that have NOT signed multi-tool service agreements?",
+        "options": [
+          "They are prohibited from purchasing the VeraScan X9 altogether.",
+          "They may face longer wait times for initial second-quarter deliveries.",
+          "They must conduct four-minute manual calibrations prior to shipment.",
+          "They will receive discounted pricing on legacy optical scanners instead."
+        ],
+        "answer": "B",
+        "translation": "Điều gì được ngụ ý về các nhà máy bán dẫn CHƯA ký hợp đồng dịch vụ đa thiết bị? — Họ có thể phải chờ lâu hơn đối với các đợt giao hàng ban đầu trong quý II.",
+        "explanation": "Câu cuối nêu quyền phân bổ ưu tiên ('priority allocation') được dành cho khách hàng nắm giữ hợp đồng dịch vụ đa thiết bị, do đó các đơn vị chưa ký hợp đồng này sẽ xếp sau và chờ giao hàng lâu hơn chứ không bị cấm mua hoàn toàn.",
+        "vocab": [
+          ["unveil", "v.", "ra mắt, công bố sản phẩm mới"],
+          ["slated to", "adj. phr.", "được lên lịch dự kiến"],
+          ["allocation", "n.", "sự phân bổ"]
+        ]
+      },
+      {
+        "n": 154,
+        "q": "Why does the release mention 'thousands of finished dies' in paragraph 1?",
+        "options": [
+          "To illustrate the scale of downstream financial loss caused by minor mask contamination",
+          "To report the hourly output capacity of the two East Asian pilot foundries",
+          "To compare EUV lithography speeds against conventional immersion scanners",
+          "To quantify the number of sensors embedded inside the VeraScan X9"
+        ],
+        "answer": "A",
+        "translation": "Vì sao thông cáo nhắc đến 'thousands of finished dies' ở đoạn 1? — Để minh họa quy mô thiệt hại ở công đoạn sau do nhiễm bẩn cực nhỏ trên mặt nạ gây ra.",
+        "explanation": "Cụm từ nằm trong câu giải thích rằng ngay cả hạt nhiễm bẩn dưới mức micrômét trên màng bảo vệ cũng có thể nhân rộng thành lỗi chết trên hàng nghìn con chip hoàn thiện, qua đó nhấn mạnh tầm quan trọng của việc kiểm tra lỗi chính xác.",
+        "vocab": [
+          ["contamination", "n.", "sự nhiễm bẩn"],
+          ["fatal defect", "n.", "lỗi nghiêm trọng gây hỏng sản phẩm"],
+          ["pilot deployment", "n.", "triển khai thử nghiệm"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 155-157 refer to the following customs advisory:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">TRADE COMPLIANCE ADVISORY — CUSTOMS RULING 26-084</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">The Directorate of Border Revenue has issued a binding scope clarification affecting extruded aluminum heat-sink profiles imported under HTS heading 7604. Effective on entries filed on or after 1 June, anodized profiles shipped alongside mounting brackets—even when invoiced as a single unassembled kit—remain subject to the 18.5 percent countervailing duty unless the importer holds an advance exclusion letter.</p><p class=\"mt-2\">Merely repackaging components in a third-country free-trade zone does not confer new origin where no substantial transformation occurs. Goods already laden aboard vessels prior to 1 June remain eligible for the former duty rate, provided importers lodge certified marine bills of lading within fifteen business days of arrival.</p></div>",
+    "questions": [
+      {
+        "n": 155,
+        "q": "What is the main point of Customs Ruling 26-084?",
+        "options": [
+          "Importers can avoid countervailing duties by shipping heat sinks unassembled with brackets.",
+          "Inclusion of mounting hardware and basic third-country repackaging will not bypass the 18.5% duty.",
+          "All aluminum products shipped after 1 June are barred from entering free-trade zones.",
+          "The countervailing duty on HTS heading 7604 has been permanently repealed."
+        ],
+        "answer": "B",
+        "translation": "Điểm chính của Phán quyết Hải quan 26-084 là gì? — Việc kèm theo giá đỡ lắp đặt và đóng gói lại đơn thuần tại nước thứ ba sẽ không giúp né được mức thuế chống trợ cấp 18,5%.",
+        "explanation": "Thông báo khẳng định rõ hồ sơ nhôm thanh tản nhiệt dù gửi kèm giá đỡ dưới dạng bộ chưa lắp ráp vẫn chịu thuế 18,5% (trừ khi có thư miễn trừ trước), và việc đóng gói lại tại khu thương mại tự do nước thứ ba không tạo ra xuất xứ mới nếu không có gia công chuyển đổi thực chất.",
+        "vocab": [
+          ["countervailing duty", "n.", "thuế chống trợ cấp"],
+          ["substantial transformation", "n.", "sự chuyển đổi cơ bản tạo xuất xứ"],
+          ["laden", "adj.", "đã được xếp lên tàu"]
+        ]
+      },
+      {
+        "n": 156,
+        "q": "Who can still qualify for the previous duty rate after 1 June?",
+        "options": [
+          "Shipments repackaged in a third-country free-trade zone before 15 June",
+          "Importers whose cargo was already loaded onto ships before 1 June and who file timely proof",
+          "Suppliers who invoice mounting brackets separately from aluminum profiles",
+          "Any manufacturer entering goods without a marine bill of lading"
+        ],
+        "answer": "B",
+        "translation": "Ai vẫn đủ điều kiện hưởng mức thuế suất cũ sau ngày 1 tháng 6? — Các nhà nhập khẩu có hàng đã được xếp lên tàu trước ngày 1 tháng 6 và nộp chứng từ đúng hạn.",
+        "explanation": "Câu cuối quy định hàng hóa đã xếp lên tàu trước ngày 1 tháng 6 ('already laden aboard vessels prior to 1 June') vẫn hưởng mức thuế cũ, với điều kiện nhà nhập khẩu nộp vận đơn đường biển có xác nhận trong vòng 15 ngày làm việc kể từ khi hàng đến.",
+        "vocab": [
+          ["lodge", "v.", "nộp hồ sơ/chứng từ chính thức"],
+          ["exclusion letter", "n.", "văn bản chấp thuận miễn trừ"],
+          ["extruded", "adj.", "được đùn ép định hình"]
+        ]
+      },
+      {
+        "n": 157,
+        "q": "What does the advisory suggest about a manufacturer that only relabels aluminum profiles in a free-trade zone?",
+        "options": [
+          "Its shipments will retain their original country-of-origin status for tariff purposes.",
+          "It automatically qualifies for an advance exclusion letter within fifteen days.",
+          "Its goods are exempt from presenting certified marine bills of lading.",
+          "It faces a higher tariff than the 18.5 percent countervailing rate."
+        ],
+        "answer": "A",
+        "translation": "Khuyến cáo ngụ ý điều gì về nhà sản xuất chỉ dán nhãn lại các thanh nhôm trong khu thương mại tự do? — Lô hàng của họ vẫn giữ nguyên xuất xứ quốc gia ban đầu cho mục đích tính thuế quan.",
+        "explanation": "Vì văn bản nêu việc chỉ đóng gói lại ('Merely repackaging') tại khu thương mại tự do nước thứ ba không tạo ra xuất xứ mới ('does not confer new origin') khi thiếu chuyển đổi thực chất, nên hoạt động dán nhãn/đóng gói đơn thuần sẽ khiến hàng giữ nguyên xuất xứ ban đầu để tính thuế.",
+        "vocab": [
+          ["confer", "v.", "trao cho, tạo ra (quyền/tư cách)"],
+          ["binding", "adj.", "có hiệu lực ràng buộc pháp lý"],
+          ["unassembled", "adj.", "chưa lắp ráp"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 158-160 refer to the following proxy statement excerpt:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">SHAREHOLDER PROXY STATEMENT — ITEM 3 ADVISORY VOTE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Following last year's narrow 56 percent approval on our advisory say-on-pay resolution, the Compensation Committee conducted formal outreach with institutional investors representing 62 percent of outstanding shares. In direct response to feedback criticizing discretionary cash bonuses, the Committee eliminated ad hoc retention awards for executive officers and raised the performance-vesting share of long-term equity grants from 50 percent to 75 percent.</p><p class=\"mt-2\">Furthermore, payout thresholds tied to return on invested capital (ROIC) are now disclosed prospectively rather than retrospectively. Although this advisory vote is non-binding under corporate bylaws, the Board views broad shareholder alignment as indispensable to executive accountability.</p></div>",
+    "questions": [
+      {
+        "n": 158,
+        "q": "Why did the Compensation Committee overhaul its executive pay structure?",
+        "options": [
+          "A corporate bylaw mandated capping long-term equity grants at 50 percent.",
+          "Shareholders voiced dissatisfaction during post-vote consultations over discretionary awards.",
+          "Institutional ownership declined to 56 percent of outstanding shares.",
+          "The previous year's advisory resolution failed to achieve a simple majority."
+        ],
+        "answer": "B",
+        "translation": "Vì sao Ủy ban Thù lao cải tổ cơ cấu trả thưởng ban điều hành? — Các cổ đông đã bày tỏ sự không hài lòng trong các buổi tham vấn sau biểu quyết đối với các khoản thưởng tùy ý.",
+        "explanation": "Sau tỷ lệ ủng hộ sát nút 56% (tức vẫn đạt đa số quá bán nên nhận định thất bại đa số đơn giản là sai), Ủy ban đã tham vấn các nhà đầu tư tổ chức nắm 62% cổ phần và phản hồi trực tiếp trước chỉ trích về thưởng tiền mặt tùy ý ('discretionary cash bonuses') bằng cách bỏ thưởng giữ chân đột xuất và tăng tỷ trọng cổ phiếu gắn hiệu suất.",
+        "vocab": [
+          ["say-on-pay", "n.", "quyền biểu quyết của cổ đông về thù lao lãnh đạo"],
+          ["discretionary", "adj.", "tùy nghi quyết định, không theo công thức cố định"],
+          ["outreach", "n.", "hoạt động tiếp xúc, tham vấn"]
+        ]
+      },
+      {
+        "n": 159,
+        "q": "In paragraph 2, the word 'prospectively' implies that ROIC payout thresholds are now:",
+        "options": [
+          "calculated solely at the Board's discretion after fiscal year-end",
+          "published in advance before the performance measurement period concludes",
+          "excluded from proxy statements to protect competitive sensitivity",
+          "adjusted downward if share prices fall below historical averages"
+        ],
+        "answer": "B",
+        "translation": "Trong đoạn 2, từ 'prospectively' ngụ ý rằng các ngưỡng chi trả gắn với ROIC hiện nay được công bố trước khi kỳ đo lường hiệu suất kết thúc.",
+        "explanation": "Văn bản đối lập 'prospectively rather than retrospectively' (công bố hướng về phía trước thay vì hồi tố sau khi đã xong), tức công khai các ngưỡng chỉ tiêu trước khi kỳ đánh giá kết thúc thay vì công bố sau đó.",
+        "vocab": [
+          ["prospectively", "adv.", "trước thời hạn, hướng về tương lai"],
+          ["retrospectively", "adv.", "hồi tố, nhìn lại sau khi kết thúc"],
+          ["indispensable", "adj.", "không thể thiếu"]
+        ]
+      },
+      {
+        "n": 160,
+        "q": "What is indicated about the upcoming Item 3 vote?",
+        "options": [
+          "Its outcome does not legally compel the Board to alter pay contracts, yet the Board treats it seriously.",
+          "It requires a 62 percent supermajority under amended corporate bylaws.",
+          "It only permits institutional investors to cast ballots electronically.",
+          "It restores ad hoc retention bonuses for newly appointed executives."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được nêu về cuộc biểu quyết Mục 3 sắp tới? — Kết quả không buộc Hội đồng quản trị về mặt pháp lý phải sửa hợp đồng thù lao, nhưng Hội đồng vẫn coi trọng nó.",
+        "explanation": "Câu cuối nêu cuộc biểu quyết có tính khuyến nghị không ràng buộc theo điều lệ công ty ('non-binding under corporate bylaws'), song Hội đồng coi sự đồng thuận rộng rãi của cổ đông là điều không thể thiếu đối với trách nhiệm giải trình.",
+        "vocab": [
+          ["non-binding", "adj.", "không mang tính ràng buộc pháp lý"],
+          ["alignment", "n.", "sự đồng thuận, thống nhất định hướng"],
+          ["accountability", "n.", "trách nhiệm giải trình"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 161-163 refer to the following logistics bulletin:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">INTERMODAL TERMINAL BULLETIN — GATE &amp; CHASSIS POLICY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Beginning 1 August, Pacific Gateway Intermodal Rail Yard will adjust its free-storage allowance for import containers transferred from air-cargo feeders and marine terminals. Standard containers will receive 48 hours of complimentary ramp dwell time starting at first availability notification, excluding federal holidays but now including Saturdays.</p><p class=\"mt-2\">Units remaining on terminal beyond the grace window will incur tiered detention fees of $165 per day for days three and four, escalating to $290 daily thereafter. To alleviate afternoon chassis bottlenecks, drayage carriers booking gate appointments between 22:00 and 04:00 will receive a $45 per-container rebate credited automatically on monthly statements.</p></div>",
+    "questions": [
+      {
+        "n": 161,
+        "q": "What change takes effect on 1 August regarding complimentary ramp dwell time?",
+        "options": [
+          "The free-storage window expands from 48 hours to 72 hours for air-cargo feeders.",
+          "Saturdays will now count toward the 48-hour free-storage period.",
+          "Federal holidays are no longer excluded from detention calculations.",
+          "Containers will incur a flat $290 daily fee immediately upon arrival."
+        ],
+        "answer": "B",
+        "translation": "Thay đổi nào có hiệu lực từ ngày 1 tháng 8 liên quan đến thời gian lưu bãi miễn phí? — Ngày thứ Bảy từ nay sẽ được tính vào khoảng thời gian lưu miễn phí 48 giờ.",
+        "explanation": "Bản tin nêu thời gian miễn phí 48 giờ loại trừ ngày lễ liên bang nhưng 'now including Saturdays' (nay bao gồm cả thứ Bảy), làm thời gian miễn phí thực tế chặt hơn cho hàng về cuối tuần. Các lựa chọn khác đều sai số liệu.",
+        "vocab": [
+          ["detention fee", "n.", "phí lưu container/bãi quá hạn"],
+          ["grace window", "n.", "khoảng thời gian ân hạn miễn phí"],
+          ["chassis", "n.", "rơ-moóc khung gầm chở container"]
+        ]
+      },
+      {
+        "n": 162,
+        "q": "How does the terminal encourage drayage carriers to shift pickup schedules?",
+        "options": [
+          "By waiving detention fees completely for containers picked up on weekends",
+          "By offering an automatic billing credit for overnight gate appointments",
+          "By banning daytime gate entries for air-cargo feeder containers",
+          "By assigning dedicated chassis exclusively to monthly contract holders"
+        ],
+        "answer": "B",
+        "translation": "Ga trung chuyển khuyến khích các hãng xe đầu kéo chuyển lịch nhận hàng bằng cách nào? — Bằng cách khấu trừ tự động trên hóa đơn đối với các lịch hẹn cổng vào ban đêm.",
+        "explanation": "Câu cuối nêu các hãng vận tải chặng ngắn đặt lịch hẹn cổng từ 22:00 đến 04:00 sẽ được hoàn $45 mỗi container khấu trừ tự động trên bảng kê hằng tháng nhằm giảm tắc nghẽn rơ-moóc buổi chiều.",
+        "vocab": [
+          ["rebate", "n.", "khoản hoàn lại, giảm trừ"],
+          ["alleviate", "v.", "giảm nhẹ, làm dịu bớt"],
+          ["escalate", "v.", "tăng vọt, leo thang"]
+        ]
+      },
+      {
+        "n": 163,
+        "q": "Which of the following is NOT true according to the bulletin?",
+        "options": [
+          "The 48-hour grace period starts when the container is first reported available.",
+          "Daily detention charges increase starting on the fifth day beyond arrival.",
+          "Rebates for off-peak pickups are issued as immediate cash payouts at the gate.",
+          "Both marine and air-cargo feeder imports are covered by the revised rule."
+        ],
+        "answer": "C",
+        "translation": "Điều nào sau đây KHÔNG đúng theo bản tin? — Khoản hoàn tiền cho lượt lấy hàng ngoài giờ cao điểm được chi trả tiền mặt ngay tại cổng.",
+        "explanation": "Khoản hoàn $45 được ghi có tự động vào bảng kê hằng tháng ('credited automatically on monthly statements'), không phải chi trả tiền mặt trực tiếp tại cổng. Ba phát biểu còn lại đều khớp với nội dung văn bản (lưu ý ngày 1–2 miễn phí, ngày 3–4 mức $165, từ ngày 5 mức $290).",
+        "vocab": [
+          ["off-peak", "adj.", "ngoài giờ cao điểm"],
+          ["statement", "n.", "bảng kê đối soát hằng tháng"],
+          ["tiered", "adj.", "phân theo bậc lũy tiến"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 164-166 refer to the following building operations memo:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">PROPERTY MANAGEMENT MEMORANDUM</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Commercial Portfolio Asset Directors<br>From: Sustainability &amp; Engineering Desk<br>Re: HVAC Chiller Retrofit at Harborview Tower</p><p class=\"mt-2\">Following our energy audit last autumn, the board approved replacing Harborview Tower's two 25-year-old centrifugal chillers with variable-speed magnetic-bearing units. Although the $1.4 million capital outlay exceeds original maintenance budgets, projected kWh savings and municipal green-building rebates yield an estimated 3.8-year simple payback. More critically, existing tenants occupying floors 12 through 18 recently incorporated strict Scope 2 emissions covenants into their lease renewal terms.</p><p class=\"mt-2\">Installation will occur in phases over six consecutive weekends to avoid daytime disruption to trading-floor occupants. Tenant sub-metering calibrations will be verified once commissioning wraps up in mid-November.</p></div>",
+    "questions": [
+      {
+        "n": 164,
+        "q": "What strategic reason beyond direct utility savings prompted the chiller replacement?",
+        "options": [
+          "City inspectors threatened to revoke the tower's occupancy permit within six weeks.",
+          "Major renewal tenants required contractual commitments to reduce indirect energy emissions.",
+          "The trading-floor occupants agreed to finance the entire $1.4 million capital outlay.",
+          "Sub-metering equipment on floors 12 through 18 suffered catastrophic mechanical failure."
+        ],
+        "answer": "B",
+        "translation": "Lý do chiến lược nào ngoài việc tiết kiệm điện trực tiếp đã thúc đẩy việc thay máy làm lạnh? — Các khách thuê lớn gia hạn hợp đồng đã đưa ra cam kết bắt buộc về cắt giảm phát thải năng lượng gián tiếp.",
+        "explanation": "Bản ghi nhớ nêu 'More critically' rằng các khách thuê hiện hữu từ tầng 12 đến 18 gần đây đã đưa điều khoản ràng buộc chặt chẽ về phát thải Scope 2 (phát thải gián tiếp từ điện năng tiêu thụ) vào điều kiện gia hạn hợp đồng thuê.",
+        "vocab": [
+          ["covenant", "n.", "điều khoản cam kết ràng buộc trong hợp đồng"],
+          ["payback", "n.", "thời gian hoàn vốn"],
+          ["capital outlay", "n.", "khoản chi đầu tư tài sản cố định"]
+        ]
+      },
+      {
+        "n": 165,
+        "q": "Why is the installation scheduled over six consecutive weekends?",
+        "options": [
+          "To satisfy municipal green-building rebate deadlines",
+          "To prevent operational interference for tenants working normal business hours",
+          "To allow magnetic bearings to cool between engineering shifts",
+          "To comply with noise ordinances that apply exclusively on Saturdays"
+        ],
+        "answer": "B",
+        "translation": "Vì sao việc lắp đặt được xếp lịch trong sáu cuối tuần liên tiếp? — Để tránh gây gián đoạn hoạt động ban ngày cho các khách thuê làm việc giờ hành chính.",
+        "explanation": "Văn bản nêu rõ việc thi công theo giai đoạn vào các dịp cuối tuần nhằm tránh làm gián đoạn ban ngày đối với khách thuê sàn giao dịch ('avoid daytime disruption to trading-floor occupants').",
+        "vocab": [
+          ["retrofitting / retrofit", "n.", "việc cải tạo nâng cấp hệ thống hiện hữu"],
+          ["consecutive", "adj.", "liên tiếp"],
+          ["sub-metering", "n.", "đo đếm công tơ phụ theo từng khu vực"]
+        ]
+      },
+      {
+        "n": 166,
+        "q": "What can be inferred about the old centrifugal chillers?",
+        "options": [
+          "They lacked the efficiency needed to meet tenants' updated environmental clauses.",
+          "They were installed less than four years ago by the municipal utility.",
+          "They already included variable-speed magnetic-bearing compressors.",
+          "They operated exclusively on floors 12 through 18."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì về các máy làm lạnh ly tâm cũ? — Chúng không đạt hiệu suất cần thiết để đáp ứng các điều khoản môi trường mới của khách thuê.",
+        "explanation": "Hệ thống cũ đã 25 năm tuổi ('25-year-old') và việc nâng cấp sang máy biến tần đệm từ mới được thực hiện để tiết kiệm kWh và đáp ứng cam kết phát thải Scope 2 của khách thuê, suy ra máy cũ không đủ hiệu quả đáp ứng yêu cầu mới.",
+        "vocab": [
+          ["centrifugal", "adj.", "ly tâm"],
+          ["variable-speed", "adj.", "có biến tần điều chỉnh tốc độ"],
+          ["wrap up", "phr. v.", "hoàn tất, khép lại"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 167-169 refer to the following meeting minutes:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">AUTOMATION RELIABILITY REVIEW — EXCERPT OF MINUTES</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Date: 19 September | Location: Fab 2 Conference Room C<br>Chair: Dr. Kenji Watanabe, Head of Factory Automation</p><p class=\"mt-2\">1. Fleet Utilization: Automated material-handling robots logged 99.1% uptime in August, slightly below the 99.5% target due to premature lithium-titanate battery degradation on 11 units operating near high-temperature diffusion furnaces.</p><p class=\"mt-2\">2. Corrective Action: Rather than rotating the entire 120-unit fleet across thermal zones—which would complicate contamination tracking—Maintenance will fit heat-shield shrouds on the 18 robots assigned to Sector D and shorten their charging intervals from six hours to four.</p><p class=\"mt-2\">3. Next Steps: Vendor warranty claims for the 11 degraded battery packs must be documented with thermal logs by 30 September.</p></div>",
+    "questions": [
+      {
+        "n": 167,
+        "q": "Why did the automation fleet miss its August uptime target?",
+        "options": [
+          "Software updates disabled 18 robots assigned to Sector D.",
+          "Battery packs on certain units deteriorated early from proximity to heat sources.",
+          "Diffusion furnaces shut down unexpectedly during shift handovers.",
+          "Contamination protocols forced maintenance crews to halt all 120 units."
+        ],
+        "answer": "B",
+        "translation": "Vì sao đội robot tự động không đạt mục tiêu thời gian hoạt động tháng Tám? — Các bộ pin trên một số robot bị suy giảm sớm do hoạt động gần nguồn nhiệt cao.",
+        "explanation": "Mục 1 nêu tỷ lệ vận hành đạt 99,1% thay vì 99,5% do sự suy giảm sớm của pin lithium-titanate trên 11 robot hoạt động gần các lò khuếch tán nhiệt độ cao.",
+        "vocab": [
+          ["uptime", "n.", "thời gian hệ thống hoạt động ổn định"],
+          ["premature", "adj.", "sớm hơn tuổi thọ dự kiến"],
+          ["diffusion furnace", "n.", "lò khuếch tán nhiệt (bán dẫn)"]
+        ]
+      },
+      {
+        "n": 168,
+        "q": "Why did Maintenance decide against rotating all 120 robots across zones?",
+        "options": [
+          "Heat-shield shrouds are incompatible with robots outside Sector D.",
+          "Doing so would make monitoring cleanroom contamination harder.",
+          "Charging stations outside Sector D lack six-hour fast-charging capability.",
+          "Warranty terms prohibit moving robots away from diffusion furnaces."
+        ],
+        "answer": "B",
+        "translation": "Vì sao bộ phận Bảo trì quyết định không luân chuyển toàn bộ 120 robot giữa các khu vực? — Làm vậy sẽ khiến việc theo dõi nhiễm bẩn trong phòng sạch trở nên phức tạp hơn.",
+        "explanation": "Mục 2 ghi rõ: việc luân chuyển toàn bộ 120 robot qua các vùng nhiệt bị loại bỏ vì sẽ làm phức tạp việc truy vết nhiễm bẩn ('complicate contamination tracking').",
+        "vocab": [
+          ["shroud", "n.", "vỏ bọc che chắn bảo vệ"],
+          ["contamination tracking", "n.", "truy vết nguồn gây nhiễm bẩn"],
+          ["warranty claim", "n.", "yêu cầu bồi thường bảo hành"]
+        ]
+      },
+      {
+        "n": 169,
+        "q": "What can be inferred about Sector D?",
+        "options": [
+          "It houses the high-temperature diffusion furnaces mentioned in item 1.",
+          "It operates entirely without automated material-handling robots.",
+          "It experienced zero battery replacements over the past twelve months.",
+          "It is exempt from the 30 September thermal-log documentation deadline."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì về Khu D (Sector D)? — Đây là nơi đặt các lò khuếch tán nhiệt độ cao được nhắc đến ở mục 1.",
+        "explanation": "Vì giải pháp bảo vệ nhiệt (lắp vỏ chắn nhiệt và rút ngắn chu kỳ sạc) được áp dụng riêng cho 18 robot phụ trách Sector D để giải quyết lỗi pin do lò khuếch tán nhiệt cao ở mục 1, có thể suy ra Sector D chính là khu vực chứa các lò nhiệt cao đó.",
+        "vocab": [
+          ["interval", "n.", "khoảng thời gian giữa hai lần thực hiện"],
+          ["corrective action", "n.", "biện pháp khắc phục"],
+          ["thermal log", "n.", "nhật ký dữ liệu nhiệt độ"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 170-172 refer to the following audit notification:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">NOTICE OF PREFERENTIAL ORIGIN VERIFICATION</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Compliance Director, Veloce Precision Drivetrain Ltd.<br>From: Office of Tariff &amp; Origin Enforcement<br>Reference: Case OR-2026-914</p><p class=\"mt-2\">Pursuant to Article 19 of the Bilateral Comprehensive Trade Accord, our office has selected twelve entries of industrial gearboxes cleared under preferential zero-tariff status during Q1 for post-importation origin verification. Preliminary document checks indicate that while your supplier certifications assert 64 percent regional value content, underlying sub-tier alloy forging invoices were omitted from the archival packet.</p><p class=\"mt-2\">Please upload complete supplier cost-build sheets and foundry melt certificates within thirty calendar days. Failure to substantiate regional origin will result in retroactive assessment of the standard 7.5 percent most-favored-nation duty plus accrued statutory interest.</p></div>",
+    "questions": [
+      {
+        "n": 170,
+        "q": "What triggered the request for supplementary documentation?",
+        "options": [
+          "The importer declared an incorrect HTS tariff classification for all twelve entries.",
+          "Supporting invoices for upstream metal inputs were missing from the submitted origin file.",
+          "The Bilateral Comprehensive Trade Accord expired at the end of Q1.",
+          "Preferential zero-tariff status applies only to shipments exceeding 75 percent regional content."
+        ],
+        "answer": "B",
+        "translation": "Điều gì đã dẫn đến yêu cầu bổ sung tài liệu? — Các hóa đơn chứng minh cho nguyên liệu kim loại đầu vào ở công đoạn trước bị thiếu trong hồ sơ xuất xứ lưu trữ.",
+        "explanation": "Thông báo nêu dù chứng nhận nhà cung cấp khai đạt 64% hàm lượng giá trị khu vực, các hóa đơn rèn hợp kim của nhà cung cấp cấp dưới ('underlying sub-tier alloy forging invoices') đã bị thiếu trong bộ hồ sơ lưu trữ.",
+        "vocab": [
+          ["preferential origin", "n.", "xuất xứ hưởng ưu đãi thuế quan"],
+          ["retroactive", "adj.", "hồi tố (áp dụng ngược thời gian)"],
+          ["accrued", "adj.", "tích lũy, phát sinh dồn"]
+        ]
+      },
+      {
+        "n": 171,
+        "q": "What financial consequence could Veloce Precision Drivetrain face if it fails to respond adequately?",
+        "options": [
+          "Permanent revocation of its import license across all product categories",
+          "Backdated collection of regular 7.5 percent customs duties along with statutory interest",
+          "Immediate confiscation of twelve industrial gearbox shipments at the port",
+          "A penalty equal to 64 percent of the regional value content"
+        ],
+        "answer": "B",
+        "translation": "Hậu quả tài chính nào Veloce Precision Drivetrain có thể đối mặt nếu không chứng minh đầy đủ? — Bị truy thu hồi tố mức thuế tối huệ quốc thông thường 7,5% cùng tiền lãi theo luật định.",
+        "explanation": "Đoạn cuối cảnh báo nếu không chứng minh được xuất xứ khu vực sẽ dẫn đến việc tính truy thu hồi tố ('retroactive assessment') mức thuế MFN thông thường 7,5% cộng với lãi suất theo quy định.",
+        "vocab": [
+          ["most-favored-nation duty", "n.", "thuế suất tối huệ quốc thông thường"],
+          ["statutory interest", "n.", "lãi suất theo luật định"],
+          ["pursuant to", "prep.", "chiếu theo, căn cứ theo"]
+        ]
+      },
+      {
+        "n": 172,
+        "q": "What is implied about the twelve gearbox entries?",
+        "options": [
+          "They have already been released from customs custody prior to this audit.",
+          "They were manufactured entirely from recycled domestic scrap alloy.",
+          "They have not yet been cleared for entry into the importing country.",
+          "They were rejected automatically during first-quarter customs screening."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được ngụ ý về mười hai lô hộp số đó? — Chúng đã được thông quan và giải phóng khỏi sự kiểm soát của hải quan trước cuộc kiểm tra này.",
+        "explanation": "Cụm từ 'cleared under preferential zero-tariff status during Q1 for post-importation origin verification' cho thấy hàng đã được thông quan trong quý I và đây là cuộc kiểm tra sau thông quan (post-importation).",
+        "vocab": [
+          ["post-importation", "adj.", "sau khi nhập khẩu / sau thông quan"],
+          ["cost-build sheet", "n.", "bảng bóc tách cấu thành chi phí"],
+          ["assert", "v.", "khẳng định, tuyên bố"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 173-175 refer to the following earnings call excerpt:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Q4 EARNINGS CALL TRANSCRIPT — ANALYST Q&amp;A EXCERPT</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\"><strong>Analyst (Merrill-Vance Capital):</strong> Gross margin compressed by 180 basis points sequentially despite flat resin prices. Should we interpret that as pricing concession to defend market share, or merely temporary under-absorption at your newly commissioned Phoenix plant?</p><p class=\"mt-2\"><strong>CFO (Elena Morales):</strong> Good question, David. Roughly two-thirds of the compression reflects fixed-overhead absorption lag as Phoenix ramps from 45 percent to 80 percent utilization—a transient headwind that reverses once line two stabilizes in April. The remaining 60 basis points stem from an intentional mix shift toward long-term municipal infrastructure contracts, which carry lower initial margins but lock in multi-year recurring aftermarket service revenue.</p></div>",
+    "questions": [
+      {
+        "n": 173,
+        "q": "According to Ms. Morales, what caused the majority of the sequential gross margin decline?",
+        "options": [
+          "Sharp increases in raw resin procurement costs",
+          "Unabsorbed fixed overhead while a new factory operates below full utilization",
+          "Aggressive across-the-board price cuts to retain retail customers",
+          "Unplanned equipment downtime at line two in April"
+        ],
+        "answer": "B",
+        "translation": "Theo bà Morales, nguyên nhân nào gây ra phần lớn mức sụt giảm biên lợi nhuận gộp theo quý? — Chi phí cố định chưa được phân bổ hết trong khi nhà máy mới vận hành dưới công suất tối ưu.",
+        "explanation": "Bà Morales giải thích khoảng hai phần ba mức giảm 180 điểm cơ bản (tức 120 điểm cơ bản) xuất phát từ độ trễ phân bổ chi phí sản xuất chung cố định ('fixed-overhead absorption lag') khi nhà máy Phoenix mới chạy từ 45% lên 80% công suất.",
+        "vocab": [
+          ["basis point", "n.", "điểm cơ bản (0,01%)"],
+          ["absorption lag", "n.", "độ trễ phân bổ chi phí cố định vào giá thành"],
+          ["transient", "adj.", "tạm thời, ngắn hạn"]
+        ]
+      },
+      {
+        "n": 174,
+        "q": "Why does Ms. Morales view the 60-basis-point mix shift favorably?",
+        "options": [
+          "Municipal contracts eliminate the need for aftermarket maintenance staff.",
+          "Lower upfront product margins are offset by predictable, multi-year service income.",
+          "It allows the Phoenix plant to remain permanently at 45 percent capacity.",
+          "It qualifies the company for immediate municipal tax exemptions."
+        ],
+        "answer": "B",
+        "translation": "Vì sao bà Morales đánh giá tích cực sự dịch chuyển cơ cấu gây giảm 60 điểm cơ bản? — Biên lợi nhuận ban đầu thấp hơn được bù đắp bằng nguồn thu dịch vụ hậu mãi ổn định nhiều năm.",
+        "explanation": "Bà nhấn mạnh 60 điểm cơ bản còn lại đến từ sự dịch chuyển có chủ đích sang hợp đồng hạ tầng đô thị dài hạn — dù biên lợi nhuận ban đầu thấp hơn nhưng giúp khóa chặt doanh thu dịch vụ hậu mãi định kỳ nhiều năm ('lock in multi-year recurring aftermarket service revenue').",
+        "vocab": [
+          ["mix shift", "n.", "sự thay đổi cơ cấu sản phẩm/hợp đồng"],
+          ["aftermarket", "n.", "dịch vụ, phụ tùng hậu mãi sau bán hàng"],
+          ["headwind", "n.", "yếu tố cản trở, bất lợi"]
+        ]
+      },
+      {
+        "n": 175,
+        "q": "In Ms. Morales's reply, the tone regarding Phoenix plant margins is best described as:",
+        "options": [
+          "alarmed and defensive",
+          "measured and reassuring",
+          "skeptical of analyst projections",
+          "dismissive of recurring revenue"
+        ],
+        "answer": "B",
+        "translation": "Giọng điệu của bà Morales khi nói về biên lợi nhuận nhà máy Phoenix được mô tả chính xác nhất là điềm tĩnh, chừng mực và mang tính trấn an.",
+        "explanation": "Bà bóc tách rõ ràng tỷ trọng nguyên nhân (2/3 vs 60 bps), gọi vấn đề nhà máy Phoenix là trở ngại tạm thời ('transient headwind') sẽ đảo chiều khi dây chuyền hai ổn định vào tháng Tư, và giải thích chiến lược dài hạn — thể hiện thái độ bình tĩnh, phân tích rõ ràng và trấn an nhà đầu tư.",
+        "vocab": [
+          ["sequentially", "adv.", "so với quý liền trước"],
+          ["measured", "adj.", "chừng mực, điềm tĩnh"],
+          ["stabilize", "v.", "đi vào ổn định"]
+        ]
+      }
+    ]
+  }
+]

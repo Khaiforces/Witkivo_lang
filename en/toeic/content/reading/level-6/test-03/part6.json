@@ -1,0 +1,254 @@
+[
+  {
+    "passageTitle": "Questions 131-134 refer to the following memorandum:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">MEMORANDUM</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Global Syndicated Lending Desk<br>From: Counterparty Credit Risk Committee<br>Re: Revised Collateral Valuation Protocol</p><p class=\"mt-2\">Effective 15 May, all institutional desks underwriting leveraged corporate facilities must <strong>[131]</strong> the updated collateral valuation protocol, which mandates daily mark-to-market reconciliations for non-investment-grade debt pledges. <strong>[132]</strong> Specifically, credit officers may no longer rely on quarterly borrower self-certifications when calculating loan-to-value ratios for syndicated revolvers. Although this heightened cadence will require additional quantitative analyst capacity during the initial onboarding phase, the committee believes it will substantially <strong>[133]</strong> tail-risk losses during acute liquidity dislocations. <strong>[134]</strong> these transitional staffing demands, the bank expects risk-weighted asset charges on its corporate loan book to decline once automated clearinghouse feeds go live. Should any desk encounter feed latency that prevents timely recalculation, a formal waiver request must be escalated within four business hours.</p></div>",
+    "questions": [
+      {
+        "n": 131,
+        "q": "Select the best answer to complete blank [131].",
+        "options": ["preside over", "dispense with", "abide by", "attest to"],
+        "answer": "C",
+        "translation": "Kể từ ngày 15 tháng 5, tất cả các bộ phận định chế bảo lãnh phát hành khoản vay doanh nghiệp đòn bẩy cao phải tuân thủ quy trình định giá tài sản bảo đảm đã cập nhật, vốn yêu cầu đối chiếu theo giá thị trường hằng ngày đối với các tài sản thế chấp nợ dưới chuẩn đầu tư.",
+        "explanation": "Cụm động từ 'abide by' mang nghĩa tuân thủ nghiêm ngặt quy định hoặc quy trình ('the updated collateral valuation protocol'). 'dispense with' (bỏ qua, không cần đến), 'preside over' (chủ tọa) và 'attest to' (chứng thực) đều không hợp nghĩa bắt buộc tuân theo quy trình.",
+        "vocab": [
+          ["abide by", "phr. v.", "tuân thủ theo"],
+          ["mark-to-market", "adj.", "định giá lại theo giá thị trường"],
+          ["collateral", "n.", "tài sản thế chấp bảo đảm"]
+        ]
+      },
+      {
+        "n": 132,
+        "q": "Select the sentence that best completes blank [132].",
+        "options": [
+          "Consequently, non-investment-grade borrowers will be exempt from collateral reporting during the first two quarters.",
+          "Regional relationship managers may nonetheless waive margin calls without consulting credit officers.",
+          "This daily discipline replaces the legacy practice of accepting unverified interim asset schedules.",
+          "Because syndicated revolvers carry fixed maturities, collateral ratios need only be reviewed upon renewal."
+        ],
+        "answer": "C",
+        "translation": "Kỷ luật hằng ngày này thay thế thông lệ cũ vốn chấp nhận các bảng kê tài sản tạm thời chưa được kiểm chứng.",
+        "explanation": "Câu trước đề cập yêu cầu mới về đối chiếu hằng ngày ('daily mark-to-market reconciliations'), còn câu sau triển khai cụ thể ('Specifically, credit officers may no longer rely on quarterly borrower self-certifications...'). Câu 'This daily discipline replaces...' nối trực tiếp 'daily' với 'daily discipline' và mở đường cho câu sau giải thích sự chấm dứt tự chứng nhận hằng quý. Ba lựa chọn còn lại đều mâu thuẫn với quy trình siết chặt giám sát của đoạn văn.",
+        "vocab": [
+          ["discipline", "n.", "kỷ luật, quy tắc thực hành"],
+          ["interim", "adj.", "tạm thời, giữa kỳ"],
+          ["self-certification", "n.", "sự tự xác nhận, tự khai báo"]
+        ]
+      },
+      {
+        "n": 133,
+        "q": "Select the best answer to complete blank [133].",
+        "options": ["amplify", "curtail", "defer", "incur"],
+        "answer": "B",
+        "translation": "Mặc dù tần suất tăng cao này sẽ đòi hỏi thêm năng lực chuyên viên phân tích định lượng trong giai đoạn triển khai ban đầu, ủy ban tin rằng nó sẽ cắt giảm đáng kể tổn thất rủi ro đuôi trong các đợt rối loạn thanh khoản nghiêm trọng.",
+        "explanation": "Động từ 'curtail' có nghĩa là cắt giảm, hạn chế quy mô tổn thất ('tail-risk losses'). 'amplify' (khuếch đại) và 'incur' (gánh chịu) đi ngược lại mục tiêu quản trị rủi ro, còn 'defer' (trì hoãn) không hợp lý với tổn thất thực tế khi khủng hoảng thanh khoản xảy ra.",
+        "vocab": [
+          ["curtail", "v.", "cắt giảm, thu hẹp"],
+          ["tail-risk", "n.", "rủi ro cực đoan xác suất thấp nhưng thiệt hại lớn"],
+          ["dislocation", "n.", "sự rối loạn, đứt gãy (thị trường)"]
+        ]
+      },
+      {
+        "n": 134,
+        "q": "Select the best answer to complete blank [134].",
+        "options": ["Whereas", "Provided that", "Lest", "Notwithstanding"],
+        "answer": "D",
+        "translation": "Bất chấp những nhu cầu nhân sự chuyển tiếp này, ngân hàng kỳ vọng chi phí vốn theo tài sản có rủi ro trên danh mục cho vay doanh nghiệp sẽ giảm xuống khi dữ liệu từ các trung tâm thanh toán bù trừ tự động đi vào hoạt động.",
+        "explanation": "Sau chỗ trống là cụm danh từ ('these transitional staffing demands') chứ không phải mệnh đề, và ý nghĩa mang tính nhượng bộ với vế kỳ vọng giảm chi phí vốn phía sau, do đó giới từ 'Notwithstanding' (bất chấp) là lựa chọn chính xác duy nhất. Ba từ còn lại đều là liên từ đòi hỏi mệnh đề.",
+        "vocab": [
+          ["transitional", "adj.", "mang tính chuyển tiếp"],
+          ["risk-weighted", "adj.", "được điều chỉnh trọng số theo rủi ro"],
+          ["clearinghouse", "n.", "trung tâm thanh toán bù trừ"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 135-138 refer to the following operational bulletin:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">OPERATIONAL COMPLIANCE BULLETIN</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Biomanufacturing &amp; Quality Assurance Leads<br>From: Regulatory Operations Office<br>Re: Electronic Batch Record Transition</p><p class=\"mt-2\">Following last quarter's procedural inspection by European regulators, the biologics development division will transition all Phase II and Phase III clinical supply lines from paper-based logs to a validated electronic batch record platform. Under the revised standard operating procedure, no sterile fill-finish run may commence <strong>[135]</strong> dual-signature verification of upstream bioreactor calibration has been logged in the system. <strong>[136]</strong> The compliance architecture also embeds automated audit trails that flag any out-of-specification temperature excursion in real time. Had the legacy paper binders been retained, cross-referencing analytical certificates across multi-site stability studies <strong>[137]</strong> prohibitively labor-intensive. Quality leads are therefore urged to complete all user-acceptance testing modules ahead of the 30 June cutover, <strong>[138]</strong> unresolved validation defects delay scheduled toxicology lot releases.</p></div>",
+    "questions": [
+      {
+        "n": 135,
+        "q": "Select the best answer to complete blank [135].",
+        "options": ["albeit", "since", "whereas", "unless"],
+        "answer": "D",
+        "translation": "Theo quy trình vận hành chuẩn sửa đổi, không đợt chiết rót vô trùng nào được phép bắt đầu trừ khi xác nhận chữ ký kép về hiệu chuẩn lò phản ứng sinh học đầu nguồn đã được ghi nhận vào hệ thống.",
+        "explanation": "Vế trước mang phủ định ('no sterile fill-finish run may commence'), nên cần liên từ điều kiện phủ định 'unless' (trừ khi) để đặt điều kiện tiên quyết phải xác nhận chữ ký kép trước khi vận hành.",
+        "vocab": [
+          ["commence", "v.", "bắt đầu, khởi sự"],
+          ["upstream", "adj.", "đầu nguồn, công đoạn trước"],
+          ["biologics", "n.", "sinh phẩm dược phẩm"]
+        ]
+      },
+      {
+        "n": 136,
+        "q": "Select the sentence that best completes blank [136].",
+        "options": [
+          "This digital safeguard eliminates retrospective manual transcription errors before sterile vials enter stability testing.",
+          "Paper logs will nevertheless remain the legally binding archive for all European clinical lots.",
+          "Operators may bypass calibration checks during weekend shifts if supervisory staff are unavailable.",
+          "Consequently, Phase I discovery laboratories will be exempt from electronic recordkeeping indefinitely."
+        ],
+        "answer": "A",
+        "translation": "Cơ chế bảo vệ kỹ thuật số này loại bỏ các sai sót sao chép thủ công hồi cứu trước khi các lọ vô trùng bước vào thử nghiệm độ ổn định.",
+        "explanation": "Câu trước giới thiệu cơ chế kiểm soát trên nền tảng điện tử ('dual-signature verification... has been logged in the system'), và câu sau mở rộng thêm một tính năng tuân thủ nữa ('The compliance architecture also embeds...'). Câu 'This digital safeguard...' liên kết mạch lạc giữa lớp kiểm soát chữ ký kép vừa nêu và các tính năng nhật ký kiểm toán tiếp theo. Các phương án còn lại đều mâu thuẫn với mục tiêu chuyển đổi số và chuẩn GMP của thông báo.",
+        "vocab": [
+          ["safeguard", "n.", "biện pháp bảo vệ, chốt chặn an toàn"],
+          ["retrospective", "adj.", "hồi cứu, xem lại quá khứ"],
+          ["transcription", "n.", "sự sao chép dữ liệu"]
+        ]
+      },
+      {
+        "n": 137,
+        "q": "Select the best answer to complete blank [137].",
+        "options": ["will remain", "has remained", "was remaining", "would have remained"],
+        "answer": "D",
+        "translation": "Nếu các tập hồ sơ giấy cũ được giữ lại, việc đối chiếu chéo các chứng nhận phân tích qua nhiều nghiên cứu độ ổn định đa cơ sở hẳn đã vẫn cực kỳ tốn nhân công.",
+        "explanation": "Đầu câu sử dụng đảo ngữ câu điều kiện loại 3 ('Had the legacy paper binders been retained' = If they had been retained), do đó mệnh đề chính diễn tả kết quả giả định trong quá khứ phải dùng cấu trúc 'would have + V3/ed', tức 'would have remained'.",
+        "vocab": [
+          ["retain", "v.", "giữ lại, duy trì"],
+          ["cross-reference", "v.", "đối chiếu chéo"],
+          ["prohibitively", "adv.", "ở mức cản trở, quá mức chịu đựng"]
+        ]
+      },
+      {
+        "n": 138,
+        "q": "Select the best answer to complete blank [138].",
+        "options": ["provided", "despite", "inasmuch as", "lest"],
+        "answer": "D",
+        "translation": "Do đó, các trưởng bộ phận chất lượng được khuyến nghị hoàn tất toàn bộ mô-đun kiểm thử chấp nhận người dùng trước mốc chuyển đổi 30 tháng 6, phòng trường hợp các lỗi xác thực chưa xử lý làm chậm việc xuất xưởng các lô độc tính theo lịch trình.",
+        "explanation": "Liên từ trang trọng 'lest' mang nghĩa 'để phòng trường hợp / kẻo mà' và theo sau là động từ nguyên mẫu giả định ('delay' đi với chủ ngữ số nhiều 'defects' nhưng cũng đúng dạng giả định cách). Các từ còn lại không mang sắc thái cảnh báo phòng ngừa rủi ro chậm tiến độ.",
+        "vocab": [
+          ["cutover", "n.", "mốc chuyển đổi sang hệ thống mới"],
+          ["defect", "n.", "lỗi, khiếm khuyết"],
+          ["lot release", "n. phr.", "việc phê duyệt xuất xưởng lô sản xuất"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 139-142 refer to the following advisory:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">ENTERPRISE INFRASTRUCTURE ADVISORY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Cloud Engineering &amp; Site Reliability Teams<br>From: Office of the Chief Information Security Officer<br>Re: Zero-Trust Mesh Enforcement</p><p class=\"mt-2\">As part of our multi-region resilience initiative, all production workloads hosted on our sovereign cloud clusters must migrate to the encrypted zero-trust service mesh by 1 August. Legacy perimeter firewalls, <strong>[139]</strong> were once deemed sufficient for isolating internal financial APIs, can no longer mitigate credential-stuffing or lateral privilege escalation within containerized environments. <strong>[140]</strong> During the six-week transition window, platform teams must audit service-to-service certificates and decommission any unauthenticated internal endpoints. Engineering leads should note that legacy tokens failing mutual TLS handshake checks will be automatically <strong>[141]</strong> once strict enforcement mode activates. Accordingly, requests for temporary compatibility waivers must be accompanied by compensating-control documentation <strong>[142]</strong> by the security architecture board no later than 15 July.</p></div>",
+    "questions": [
+      {
+        "n": 139,
+        "q": "Select the best answer to complete blank [139].",
+        "options": ["that", "which", "what", "whose"],
+        "answer": "B",
+        "translation": "Các tường lửa vành đai kiểu cũ, vốn từng được xem là đủ để cô lập các giao diện lập trình tài chính nội bộ, không còn có thể giảm thiểu nguy cơ nhồi thông tin đăng nhập hay leo thang đặc quyền ngang trong các môi trường container.",
+        "explanation": "Đây là mệnh đề quan hệ không xác định đứng giữa hai dấu phẩy, bổ nghĩa cho danh từ chỉ vật 'Legacy perimeter firewalls'. Trong mệnh đề quan hệ không xác định, chỉ dùng 'which' (không dùng 'that').",
+        "vocab": [
+          ["perimeter", "n.", "vành đai, chu vi (hệ thống mạng)"],
+          ["mitigate", "v.", "giảm nhẹ, giảm thiểu"],
+          ["privilege escalation", "n. phr.", "leo thang đặc quyền"]
+        ]
+      },
+      {
+        "n": 140,
+        "q": "Select the sentence that best completes blank [140].",
+        "options": [
+          "Consequently, every microservice will soon be required to verify cryptographic identity continuously rather than relying on network location.",
+          "Perimeter firewalls will therefore be expanded to cover all external customer portals without altering internal routing.",
+          "Containerized workloads have historically proven immune to lateral movement across shared clusters.",
+          "Platform teams may retain unauthenticated endpoints indefinitely if they reside inside a private subnet."
+        ],
+        "answer": "A",
+        "translation": "Do đó, mọi vi dịch vụ sẽ sớm phải xác minh danh tính mật mã liên tục thay vì dựa vào vị trí mạng.",
+        "explanation": "Câu trước giải thích lý do tường lửa vành đai kiểu cũ không còn đủ an toàn trong môi trường container, còn câu sau nêu công việc chuẩn bị chứng thư giữa các dịch vụ ('audit service-to-service certificates'). Câu bắt đầu bằng 'Consequently...' chuyển tiếp tự nhiên từ hạn chế của mô hình cũ sang yêu cầu xác minh danh tính mật mã liên tục của kiến trúc zero-trust. Ba lựa chọn còn lại đều trái ngược thông điệp bảo mật của văn bản.",
+        "vocab": [
+          ["microservice", "n.", "vi dịch vụ"],
+          ["cryptographic", "adj.", "thuộc mật mã học"],
+          ["decommission", "v.", "ngừng vận hành, tháo bỏ khỏi hệ thống"]
+        ]
+      },
+      {
+        "n": 141,
+        "q": "Select the best answer to complete blank [141].",
+        "options": ["bestowed", "revoked", "elicited", "disbursed"],
+        "answer": "B",
+        "translation": "Các trưởng nhóm kỹ thuật cần lưu ý rằng những mã thông báo cũ không vượt qua kiểm tra bắt tay TLS hai chiều sẽ tự động bị thu hồi ngay khi chế độ thực thi nghiêm ngặt được kích hoạt.",
+        "explanation": "Động từ 'revoked' mang nghĩa thu hồi, hủy hiệu lực của chứng chỉ hoặc mã thông báo bảo mật ('legacy tokens'). 'bestowed' (ban tặng), 'elicited' (khơi gợi ra) và 'disbursed' (giải ngân) đều sai ngữ cảnh kỹ thuật bảo mật.",
+        "vocab": [
+          ["revoke", "v.", "thu hồi, hủy bỏ hiệu lực"],
+          ["handshake", "n.", "quá trình bắt tay thiết lập kết nối"],
+          ["enforcement", "n.", "sự thực thi bắt buộc"]
+        ]
+      },
+      {
+        "n": 142,
+        "q": "Select the best answer to complete blank [142].",
+        "options": ["vetted", "to vet", "vetting", "vet"],
+        "answer": "A",
+        "translation": "Theo đó, các đề nghị miễn trừ tương thích tạm thời phải kèm theo tài liệu kiểm soát bù đắp đã được hội đồng kiến trúc bảo mật thẩm định chậm nhất vào ngày 15 tháng 7.",
+        "explanation": "Sau cụm danh từ 'compensating-control documentation' và trước tác nhân 'by the security architecture board', ta cần rút gọn mệnh đề quan hệ mang nghĩa bị động (which has been vetted by...), nên chọn quá khứ phân từ 'vetted'.",
+        "vocab": [
+          ["waiver", "n.", "sự miễn trừ tạm thời"],
+          ["compensating control", "n. phr.", "biện pháp kiểm soát bù đắp"],
+          ["vet", "v.", "thẩm định, rà soát kỹ lưỡng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 143-146 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">BOARD COMPENSATION NOTICE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Executive Vice Presidents &amp; Managing Directors<br>From: Remuneration &amp; Governance Committee<br>Re: Amended Long-Term Incentive Framework</p><p class=\"mt-2\">Following an independent benchmarking study conducted by our external strategy advisors, the board has approved targeted revisions to the executive long-term incentive plan for the upcoming fiscal cycle. Under the amended framework, performance share units will vest strictly in proportion to three-year cumulative return on invested capital, <strong>[143]</strong> to discretionary annual revenue targets. <strong>[144]</strong> In addition, the board has expanded its malus and clawback provisions to cover material risk-governance failures, even where financial restatements are not triggered. <strong>[145]</strong> the revised payout curve introduces greater downside sensitivity in underperforming quarters, it offers substantially higher upside leverage for sustained outperformance relative to our global peer group. Any officer <strong>[146]</strong> to modify tax withholding elections must notify the executive compensation secretariat prior to 1 October.</p></div>",
+    "questions": [
+      {
+        "n": 143,
+        "q": "Select the best answer to complete blank [143].",
+        "options": ["instead", "as opposed", "unlike", "rather"],
+        "answer": "B",
+        "translation": "Theo khung sửa đổi, các đơn vị cổ phiếu theo hiệu suất sẽ được trao quyền hoàn toàn tương ứng với tỷ suất sinh lời tích lũy trên vốn đầu tư trong ba năm, thay vì dựa vào các chỉ tiêu doanh thu thường niên tùy nghi.",
+        "explanation": "Phía sau chỗ trống có sẵn giới từ 'to' ('...to discretionary annual revenue targets'). Cụm giới từ 'as opposed to' mang nghĩa đối lập 'thay vì' khớp cả về nghĩa lẫn kết cấu. 'instead' đi với 'of', 'rather' đi với 'than', còn 'unlike' đi trực tiếp với danh từ không qua 'to'.",
+        "vocab": [
+          ["vest", "v.", "được trao quyền sở hữu chính thức (cổ phiếu)"],
+          ["discretionary", "adj.", "tùy nghi, theo quyết định chủ quan"],
+          ["in proportion to", "phrase", "tương ứng theo tỷ lệ với"]
+        ]
+      },
+      {
+        "n": 144,
+        "q": "Select the sentence that best completes blank [144].",
+        "options": [
+          "External strategy advisors recommended eliminating multi-year performance metrics across all senior divisions.",
+          "Consequently, short-term quarterly sales volume will now account for eighty percent of executive equity grants.",
+          "This recalibration ensures that senior leadership rewards remain tightly coupled to disciplined capital efficiency.",
+          "Executives may nonetheless opt out of return-on-capital thresholds without affecting their share vesting."
+        ],
+        "answer": "C",
+        "translation": "Sự điều chỉnh lại này bảo đảm rằng phần thưởng của ban lãnh đạo cấp cao vẫn gắn chặt với hiệu quả sử dụng vốn có kỷ luật.",
+        "explanation": "Câu trước trình bày sự chuyển dịch sang đo lường theo tỷ suất sinh lời trên vốn đầu tư ba năm ('return on invested capital'). Câu 'This recalibration ensures...' tóm lược ý nghĩa của sự điều chỉnh đó trước khi câu kế tiếp dùng 'In addition' để bổ sung quy định thu hồi thưởng. Các phương án còn lại đều mâu thuẫn với nội dung vừa nêu.",
+        "vocab": [
+          ["recalibration", "n.", "sự hiệu chỉnh, cân đối lại"],
+          ["coupled to", "adj. phr.", "gắn chặt với"],
+          ["capital efficiency", "n. phr.", "hiệu quả sử dụng vốn"]
+        ]
+      },
+      {
+        "n": 145,
+        "q": "Select the best answer to complete blank [145].",
+        "options": ["While", "Despite", "Notwithstanding", "Albeit"],
+        "answer": "A",
+        "translation": "Mặc dù đường cong chi trả sửa đổi tạo ra độ nhạy giảm giá lớn hơn trong các quý hoạt động kém hiệu quả, nó lại mang đến đòn bẩy tăng trưởng cao hơn đáng kể cho thành tích vượt trội bền vững so với nhóm đối chứng toàn cầu.",
+        "explanation": "Chỗ trống đứng đầu câu và theo sau là cả một mệnh đề hoàn chỉnh ('the revised payout curve introduces...'), diễn tả quan hệ tương phản/nhượng bộ với vế sau. Liên từ 'While' phù hợp cấu trúc này; 'Despite' và 'Notwithstanding' là giới từ không đi trước mệnh đề, còn 'Albeit' không đứng đầu câu để nối hai mệnh đề chính đầy đủ.",
+        "vocab": [
+          ["downside sensitivity", "n. phr.", "mức độ nhạy khi kết quả đi xuống"],
+          ["upside leverage", "n. phr.", "đòn bẩy gia tăng lợi ích khi vượt chỉ tiêu"],
+          ["outperformance", "n.", "thành tích vượt trội hơn chuẩn"]
+        ]
+      },
+      {
+        "n": 146,
+        "q": "Select the best answer to complete blank [146].",
+        "options": ["intends", "intended", "intending", "intention"],
+        "answer": "C",
+        "translation": "Bất kỳ giám đốc điều hành nào có ý định điều chỉnh lựa chọn khấu trừ thuế phải thông báo cho ban thư ký đãi ngộ điều hành trước ngày 1 tháng 10.",
+        "explanation": "Chủ ngữ 'Any officer' đã có động từ chính phía sau là 'must notify'. Do đó phần xen giữa cần rút gọn mệnh đề quan hệ chủ động (who intends to modify...) thành hiện tại phân từ 'intending'.",
+        "vocab": [
+          ["withholding", "n.", "khoản khấu trừ tại nguồn (thuế)"],
+          ["election", "n.", "sự lựa chọn phương án (tài chính/thuế)"],
+          ["secretariat", "n.", "ban thư ký điều hành"]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "passageTitle": "Questions 176-180 refer to the following e-mail and freight rate table:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: E-mail</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Tomas Novak, Supply Chain Lead, Kronos Medical Optics<br>To: Account Desk, Baltic-Pacific Cargo Solutions<br>Subject: Shipment KMO-884 — Frankfurt to Seattle</p><p class=\"mt-2\">Dear Ms. Alverez,</p><p class=\"mt-2\">We need to dispatch 1,200 kg of temperature-sensitive laser assemblies from our Frankfurt cleanroom to our Seattle assembly hub next week. The cargo is packed into three reinforced wooden crates measuring 120 × 100 × 110 cm each, and must arrive in Seattle within four calendar days of pickup. Because customs clearance in Chicago previously delayed an urgent medical batch, we require direct main-deck airlift into Seattle-Tacoma Airport without intermediate hub transshipment.</p><p class=\"mt-2\">However, our finance team has requested that total freight charges remain under $9,500 if feasible. Please review your current tariff tiers and advise whether our shipment qualifies for the corporate volume discount under master contract BP-2025, or whether we should split the crates across two departures.</p><p class=\"mt-2\">Best regards,<br>Tomas Novak</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Freight Service &amp; Tariff Schedule (Frankfurt – Seattle)</p><hr class=\"my-2 border-neutral-300\"><table class=\"mt-2 w-full text-left\"><tr><th>Service Tier</th><th>Routing</th><th>Transit Time</th><th>Rate (&gt;1,000 kg)</th><th>Temp Control</th></tr><tr><td>AeroDirect Prime</td><td>Nonstop Freighter (FRA–SEA)</td><td>2–3 days</td><td>$8.10 / kg</td><td>Included (15–25°C)</td></tr><tr><td>TransAtlantic Flex</td><td>Air via Chicago + Rail</td><td>5–7 days</td><td>$4.85 / kg</td><td>+$0.60 / kg</td></tr><tr><td>Sea-Air Hybrid</td><td>Air FRA–YVR + Truck</td><td>4–5 days</td><td>$6.20 / kg</td><td>Included (15–25°C)</td></tr><tr><td>Charter Express</td><td>Dedicated Main-Deck</td><td>1–2 days</td><td>$11.40 / kg</td><td>Included (2–8°C)</td></tr></table><p class=\"mt-2\">Notes: Chargeable weight is calculated as the greater of actual gross weight or volumetric weight (L × W × H in cm ÷ 6,000). Master contract BP-2025 grants a 12% base-rate discount exclusively on AeroDirect Prime and Sea-Air Hybrid shipments billed over 1,000 kg.</p></div>",
+    "questions": [
+      {
+        "n": 176,
+        "q": "What is the primary goal of Mr. Novak's e-mail?",
+        "options": [
+          "To file a formal claim regarding customs delays encountered in Chicago",
+          "To identify a compliant shipping option within budget and transit constraints",
+          "To cancel master contract BP-2025 in favor of dedicated charter flights",
+          "To request cold-chain packaging specifications for wooden crates"
+        ],
+        "answer": "B",
+        "translation": "Mục tiêu chính trong e-mail của ông Novak là tìm kiếm phương án vận chuyển đáp ứng quy định kỹ thuật trong giới hạn ngân sách và thời gian giao hàng.",
+        "explanation": "Ông Novak nêu rõ các ràng buộc: 1.200 kg hàng nhạy cảm nhiệt độ, giao trong vòng 4 ngày, bay thẳng tới Seattle không qua trung chuyển như Chicago, và tổng cước dưới $9.500 (hỏi xem có áp dụng chiết khấu hợp đồng BP-2025 hay tách lô).",
+        "vocab": [
+          ["transshipment", "n.", "sự chuyển tải qua trạm trung gian"],
+          ["chargeable weight", "n.", "trọng lượng tính cước"],
+          ["main-deck", "adj.", "khoang hàng chính trên máy bay chở hàng"]
+        ]
+      },
+      {
+        "n": 177,
+        "q": "Which service tier satisfies ALL of Mr. Novak's operational requirements for routing and transit speed?",
+        "options": [
+          "AeroDirect Prime",
+          "TransAtlantic Flex",
+          "Sea-Air Hybrid",
+          "Both AeroDirect Prime and Sea-Air Hybrid"
+        ],
+        "answer": "A",
+        "translation": "Gói dịch vụ nào đáp ứng TẤT CẢ yêu cầu vận hành của ông Novak về lộ trình và tốc độ vận chuyển? — AeroDirect Prime.",
+        "explanation": "Đối chiếu Document 1 và bảng ở Document 2: hàng cần giao trong 4 ngày, có kiểm soát nhiệt độ và bay thẳng trực tiếp tới sân bay Seattle-Tacoma ('direct main-deck airlift into Seattle-Tacoma Airport without intermediate hub transshipment'). TransAtlantic Flex quá chậm (5–7 ngày) và qua Chicago; Sea-Air Hybrid trung chuyển qua Vancouver (YVR) và xe tải, lại có thể lên 5 ngày; Charter Express đắt gấp nhiều lần và lạnh 2–8°C; chỉ có AeroDirect Prime bay thẳng FRA–SEA trong 2–3 ngày.",
+        "vocab": [
+          ["nonstop", "adj.", "bay thẳng không dừng chặng"],
+          ["tariff tier", "n.", "bậc biểu giá cước"],
+          ["feasible", "adj.", "khả thi"]
+        ]
+      },
+      {
+        "n": 178,
+        "q": "Based on both documents, how much will Kronos Medical Optics pay for AeroDirect Prime after applying the contract discount?",
+        "options": [
+          "$8,553.60",
+          "$9,720.00",
+          "$7,527.17",
+          "$6,547.20"
+        ],
+        "answer": "A",
+        "translation": "Dựa trên cả hai tài liệu, Kronos Medical Optics sẽ trả bao nhiêu cho gói AeroDirect Prime sau khi áp dụng chiết khấu hợp đồng? — $8,553.60.",
+        "explanation": "Tính trọng lượng thể tích 3 kiện: 3 × (120 × 100 × 110) ÷ 6.000 = 3 × 220 = 660 kg, nhỏ hơn trọng lượng thực tế 1.200 kg nên trọng lượng tính cước là 1.200 kg. Giá gốc AeroDirect Prime = 1.200 × $8,10 = $9.720,00. Áp dụng giảm giá 12% theo hợp đồng BP-2025 ($9.720 × 0,88) cho kết quả $8.553,60 — hoàn toàn nằm dưới trần ngân sách $9.500.",
+        "vocab": [
+          ["volumetric weight", "n.", "trọng lượng quy đổi theo thể tích"],
+          ["gross weight", "n.", "trọng lượng thực tế cả bao bì"],
+          ["base-rate discount", "n.", "chiết khấu trên giá cước cơ bản"]
+        ]
+      },
+      {
+        "n": 179,
+        "q": "Why does Mr. Novak reject the TransAtlantic Flex option implicitly?",
+        "options": [
+          "It exceeds the four-day deadline and routes through a hub with prior delay issues.",
+          "It is excluded from corporate billing for shipments under 2,000 kilograms.",
+          "It lacks any temperature-control capability even with a surcharge.",
+          "It requires shipping wooden crates via Vancouver sea terminals."
+        ],
+        "answer": "A",
+        "translation": "Vì sao ông Novak gián tiếp bác bỏ lựa chọn TransAtlantic Flex? — Tuyến này vượt quá hạn bốn ngày và đi qua trạm trung chuyển từng gặp sự cố chậm trễ.",
+        "explanation": "Document 1 yêu cầu thời gian tối đa 4 ngày và tránh thông quan/trung chuyển qua Chicago vì từng làm chậm lô thiết bị y tế khẩn, khớp chính xác với nhược điểm của TransAtlantic Flex trong bảng (5–7 ngày, qua Chicago + đường sắt).",
+        "vocab": [
+          ["implicit / implicitly", "adv.", "một cách gián tiếp, ngầm hiểu"],
+          ["customs clearance", "n.", "thủ tục thông quan hải quan"],
+          ["batch", "n.", "lô hàng sản xuất"]
+        ]
+      },
+      {
+        "n": 180,
+        "q": "What can be inferred about splitting the shipment across two AeroDirect Prime departures?",
+        "options": [
+          "It would disqualify each half from both the >1,000 kg rate and the BP-2025 discount.",
+          "It would reduce total volumetric weight by half.",
+          "It would automatically qualify the shipment for Charter Express pricing.",
+          "It is required whenever wooden crates exceed 100 centimeters in width."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì nếu tách lô hàng thành hai chuyến AeroDirect Prime? — Việc tách đôi sẽ khiến mỗi chuyến không đủ điều kiện hưởng cả mức giá >1.000 kg lẫn chiết khấu BP-2025.",
+        "explanation": "Tổng trọng lượng là 1.200 kg (3 kiện × 400 kg/kiện). Nếu tách làm hai chuyến (ví dụ 800 kg và 400 kg), không chuyến nào đạt mốc trên 1.000 kg ('Rate (>1,000 kg)' và 'billed over 1,000 kg' cho chiết khấu 12% của BP-2025), khiến lô hàng mất quyền hưởng chiết khấu hợp đồng.",
+        "vocab": [
+          ["disqualify", "v.", "làm mất tư cách hưởng ưu đãi"],
+          ["departure", "n.", "chuyến khởi hành"],
+          ["exclusively", "adv.", "duy nhất, dành riêng cho"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 181-185 refer to the following leasing brochure and e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Commercial Leasing Brochure — Oakridge Tech Campus</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Strategically positioned adjacent to the Route 19 freight corridor, Oakridge Tech Campus offers Class-A flexible commercial suites engineered for R&amp;D laboratories and corporate headquarters. All leases are structured on a triple-net (NNN) basis, with estimated operating expenses (taxes, insurance, and CAM) projected at $11.50 per rentable square foot (RSF) annually.</p><table class=\"mt-2 w-full text-left\"><tr><th>Suite</th><th>Size (RSF)</th><th>Base Rent / RSF / Yr</th><th>Min. Term</th><th>TI Allowance</th><th>Available</th></tr><tr><td>North 210</td><td>8,400</td><td>$38.00</td><td>5 years</td><td>$45 / RSF</td><td>Immediate</td></tr><tr><td>East 105</td><td>14,200</td><td>$35.50</td><td>7 years</td><td>$60 / RSF</td><td>1 July</td></tr><tr><td>West 300</td><td>22,000</td><td>$33.00</td><td>10 years</td><td>$75 / RSF</td><td>1 September</td></tr><tr><td>South 120</td><td>11,500</td><td>$36.00</td><td>5 years</td><td>$50 / RSF</td><td>Immediate</td></tr></table><p class=\"mt-2\">Note: Tenant Improvement (TI) allowances are disbursed upon completion of certified contractor invoices. Tenants executing a minimum 7-year lease prior to 31 May qualify for four months of base-rent abatement (applicable only to Base Rent, not NNN operating expenses).</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: E-mail</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Claire Sato, VP of Corporate Real Estate, Veridian Photonics<br>To: Marcus Vance, Senior Leasing Broker, Oakridge Properties<br>Date: 12 May<br>Subject: Lab &amp; Office Relocation Inquiry</p><p class=\"mt-2\">Dear Marcus,</p><p class=\"mt-2\">Our board has authorized relocating our optics testing division before our current downtown lease expires on 15 August. We require at least 11,000 RSF capable of supporting heavy vibration-isolated optical benches, plus approximately $550,000 in custom electrical and clean-air fit-out. Because our CFO prefers capping upfront capital outlay, maximizing the landlord's TI allowance is a top priority—provided we can take possession no later than mid-July to finish fit-out ahead of August move-in.</p><p class=\"mt-2\">Could you prepare a pro-forma cost schedule for the suite that best matches these criteria, assuming we sign by 28 May?</p><p class=\"mt-2\">Best regards,<br>Claire Sato</p></div>",
+    "questions": [
+      {
+        "n": 181,
+        "q": "Which suite in Document 1 best fits ALL of Veridian Photonics' spatial and timeline requirements?",
+        "options": [
+          "North 210",
+          "East 105",
+          "West 300",
+          "South 120"
+        ],
+        "answer": "B",
+        "translation": "Mặt bằng nào trong Tài liệu 1 phù hợp nhất với TẤT CẢ yêu cầu về diện tích và thời gian của Veridian Photonics? — East 105.",
+        "explanation": "Veridian cần ít nhất 11.000 RSF (loại North 210 chỉ có 8.400 RSF), bàn giao chậm nhất giữa tháng 7 (loại West 300 đến 1/9 mới trống). Còn lại East 105 (14.200 RSF, trống 1/7) và South 120 (11.500 RSF, trống ngay). Tuy nhiên công ty ưu tiên tối đa hóa gói hỗ trợ TI ($60/RSF × 14.200 = $852.000 > $550.000, trong khi South 120 chỉ cấp $50 × 11.500 = $575.000 và chỉ có kỳ hạn tối thiểu 5 năm nếu không kéo dài thì không được miễn 4 tháng tiền thuê cơ bản). Như vậy East 105 tối ưu nhất cả về TI lẫn ưu đãi hợp đồng 7 năm.",
+        "vocab": [
+          ["triple-net (NNN)", "n.", "hợp đồng thuê mà bên thuê trả thêm thuế, bảo hiểm và phí vận hành"],
+          ["abatement", "n.", "sự miễn giảm tiền thuê trong giai đoạn đầu"],
+          ["rentable square foot", "n.", "diện tích tính tiền thuê"]
+        ]
+      },
+      {
+        "n": 182,
+        "q": "Assuming Veridian Photonics leases East 105 and signs on 28 May, what is its total Tenant Improvement allowance?",
+        "options": [
+          "$575,000",
+          "$639,000",
+          "$852,000",
+          "$1,650,000"
+        ],
+        "answer": "C",
+        "translation": "Giả sử Veridian Photonics thuê East 105 và ký hợp đồng vào ngày 28 tháng 5, tổng khoản hỗ trợ cải tạo mặt bằng (TI allowance) là bao nhiêu? — $852,000.",
+        "explanation": "East 105 có diện tích 14.200 RSF và mức hỗ trợ TI là $60 / RSF: 14.200 × $60 = $852.000 — dư sức chi trả gói thi công $550.000 mà công ty dự kiến.",
+        "vocab": [
+          ["disburse", "v.", "giải ngân, chi trả"],
+          ["pro-forma", "adj.", "dự phóng theo kịch bản giả định"],
+          ["take possession", "v. phr.", "nhận bàn giao mặt bằng"]
+        ]
+      },
+      {
+        "n": 183,
+        "q": "Which of the following expenses must Veridian Photonics still pay during the four-month abatement period if it signs a seven-year lease on 28 May?",
+        "options": [
+          "The $35.50 per RSF Base Rent",
+          "The $11.50 per RSF NNN operating expenses",
+          "Contractor invoices up to $550,000 with no reimbursement",
+          "Holdover penalties on West 300"
+        ],
+        "answer": "B",
+        "translation": "Khoản chi nào Veridian Photonics vẫn phải thanh toán trong thời gian 4 tháng miễn giảm nếu ký hợp đồng 7 năm vào ngày 28 tháng 5? — Chi phí vận hành NNN $11.50 mỗi RSF.",
+        "explanation": "Ghi chú ở Document 1 nêu rõ việc ký hợp đồng tối thiểu 7 năm trước 31/5 (ngày 28/5 thỏa mãn) được miễn 4 tháng tiền thuê cơ bản, nhưng chỉ áp dụng cho Base Rent chứ không áp dụng cho chi phí vận hành NNN ($11.50/RSF/năm).",
+        "vocab": [
+          ["operating expenses", "n.", "chi phí vận hành tòa nhà"],
+          ["applicable to", "adj. phr.", "áp dụng đối với"],
+          ["execute a lease", "v. phr.", "ký kết hợp đồng thuê"]
+        ]
+      },
+      {
+        "n": 184,
+        "q": "Why does Ms. Sato rule out waiting until 1 September for possession?",
+        "options": [
+          "The landlord's TI disbursement program expires permanently in August.",
+          "Veridian's existing downtown lease ends in mid-August, leaving no overlap for build-out.",
+          "Optics testing equipment cannot be calibrated during autumn humidity.",
+          "West 300 lacks triple-net lease eligibility."
+        ],
+        "answer": "B",
+        "translation": "Vì sao bà Sato loại trừ phương án chờ đến ngày 1 tháng 9 mới nhận mặt bằng? — Hợp đồng thuê hiện tại ở trung tâm hết hạn vào giữa tháng Tám, không kịp thời gian thi công hoàn thiện trước khi chuyển đến.",
+        "explanation": "Bà Sato nêu hợp đồng hiện tại ở trung tâm hết hạn ngày 15 tháng 8 và họ cần nhận bàn giao chậm nhất giữa tháng 7 để kịp thi công điện và phòng sạch trước khi dọn sang vào tháng 8.",
+        "vocab": [
+          ["rule out", "phr. v.", "loại trừ khả năng"],
+          ["overlap", "n.", "khoảng thời gian gối đầu"],
+          ["authorize", "v.", "phê duyệt, cho phép"]
+        ]
+      },
+      {
+        "n": 185,
+        "q": "What is implied about South 120 relative to East 105?",
+        "options": [
+          "South 120 has a higher annual base rent per square foot and a smaller TI allowance per square foot.",
+          "South 120 is unsuitable because it is unavailable until after 15 August.",
+          "South 120 automatically includes four months of base-rent abatement under its minimum term.",
+          "South 120 offers more total TI funding than East 105."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được ngụ ý về South 120 so với East 105? — South 120 có giá thuê cơ bản hằng năm trên mỗi foot vuông cao hơn và mức hỗ trợ TI trên mỗi foot vuông thấp hơn.",
+        "explanation": "Bảng cho thấy South 120 có Base Rent $36.00/RSF (cao hơn $35.50 của East 105) và TI $50/RSF (thấp hơn $60 của East 105); ngoài ra kỳ hạn tối thiểu 5 năm của South 120 chưa đủ điều kiện hưởng ưu đãi miễn 4 tháng nếu không nâng lên 7 năm.",
+        "vocab": [
+          ["relative to", "prep.", "so với"],
+          ["base rent", "n.", "tiền thuê cơ bản (chưa gồm phí vận hành)"],
+          ["vibration-isolated", "adj.", "chống rung cô lập"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 186-190 refer to the following quotation, e-mail, and memo:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Vendor Quotation — Kiyoshi Robotics Corp.</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Prepared for: Helios Wafer Technologies | Quote #KRC-5509 | Valid until 30 June</p><table class=\"mt-2 w-full text-left\"><tr><th>Item</th><th>Model / Description</th><th>Unit Price</th><th>Lead Time</th></tr><tr><td>A</td><td>KR-400 Dual-Arm Wafer Handler (300 mm)</td><td>$285,000</td><td>14 weeks</td></tr><tr><td>B</td><td>CleanTrack Overhead Rail Kit (per 50 m span)</td><td>$92,000</td><td>8 weeks</td></tr><tr><td>C</td><td>SECS/GEM Telemetry Integration License</td><td>$48,000</td><td>2 weeks</td></tr><tr><td>D</td><td>On-site Commissioning &amp; Operator Training</td><td>$36,000</td><td>2 weeks (post-delivery)</td></tr></table><p class=\"mt-2\">Terms: 10% volume discount applies on Item A when ordering 4 or more handlers in a single purchase order. Expedited air-freight delivery (reduces Item A lead time from 14 to 9 weeks) adds $18,500 per handler.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: E-mail</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Dr. Mei-Ling Zhou, Fab 3 Automation Lead<br>To: Capital Procurement Committee<br>Date: 14 June<br>Subject: Bay 7 Expansion — Equipment Order Recommendation</p><p class=\"mt-2\">Colleagues,</p><p class=\"mt-2\">Our Bay 7 lithography expansion requires 4 units of the KR-400 wafer handler, 100 meters of CleanTrack overhead rail, and one site-wide SECS/GEM license. Although we already have certified in-house integration engineers who can handle operator training internally, Kiyoshi's warranty requires vendor-executed on-site commissioning (Item D) to validate cleanroom compliance.</p><p class=\"mt-2\">Because Bay 7 customer qualification starts in exactly 13 weeks, we cannot afford standard 14-week ocean transit on the handlers—especially since commissioning takes two additional weeks after arrival.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 3: Capital Procurement Approval Memo</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Dr. Mei-Ling Zhou | From: VP of Finance | Date: 18 June</p><p class=\"mt-2\">The Committee has approved Quote #KRC-5509 for Bay 7, including expedited air freight on all four KR-400 handlers. Note that Kiyoshi agreed to waive half of Item D's fee ($18,000 instead of $36,000) because our internal staff will handle operator training, leaving only commissioning to Kiyoshi engineers. Please issue the purchase order by 25 June to lock in the June pricing.</p></div>",
+    "questions": [
+      {
+        "n": 186,
+        "q": "Why must Helios Wafer Technologies pay for expedited air freight on the KR-400 handlers?",
+        "options": [
+          "Kiyoshi Robotics refuses to ship 300 mm wafer handlers via ocean containers.",
+          "Standard 14-week delivery plus 2 weeks of commissioning would miss the 13-week qualification deadline.",
+          "The 10 percent volume discount is available only on air-freighted orders.",
+          "CleanTrack overhead rail kits require simultaneous air shipment with handlers."
+        ],
+        "answer": "B",
+        "translation": "Vì sao Helios Wafer Technologies phải trả phí vận tải hàng không hỏa tốc cho các tay máy xử lý tấm bán dẫn KR-400? — Thời gian giao hàng tiêu chuẩn 14 tuần cộng 2 tuần chạy thử nghiệm thu sẽ bị trễ hạn kiểm định chất lượng 13 tuần.",
+        "explanation": "Document 2 cho biết đợt đánh giá khách hàng bắt đầu đúng 13 tuần nữa, trong khi giao hàng chuẩn mất 14 tuần cộng 2 tuần nghiệm thu (tổng 16 tuần). Vận chuyển hàng không rút xuống 9 tuần + 2 tuần nghiệm thu = 11 tuần, kịp mốc 13 tuần.",
+        "vocab": [
+          ["lead time", "n.", "thời gian từ lúc đặt hàng đến lúc nhận hàng"],
+          ["expedited", "adj.", "được đẩy nhanh, hỏa tốc"],
+          ["qualification", "n.", "quá trình kiểm định đạt chuẩn khách hàng"]
+        ]
+      },
+      {
+        "n": 187,
+        "q": "Why could Helios NOT eliminate Item D entirely despite having certified internal staff?",
+        "options": [
+          "Internal engineers are not permitted to purchase SECS/GEM licenses separately.",
+          "Vendor-performed commissioning is mandatory to keep the equipment warranty valid.",
+          "CleanTrack overhead rails cannot be installed without operator training.",
+          "Kiyoshi requires full Item D payment before unlocking the 10% volume discount."
+        ],
+        "answer": "B",
+        "translation": "Vì sao Helios KHÔNG thể bỏ hoàn toàn Hạng mục D dù đã có nhân sự nội bộ được chứng nhận? — Việc nghiệm thu do nhà cung cấp trực tiếp thực hiện là bắt buộc để giữ hiệu lực bảo hành thiết bị.",
+        "explanation": "Document 2 nêu rõ dù kỹ sư nội bộ có thể tự đào tạo vận hành, điều khoản bảo hành của Kiyoshi bắt buộc phải có bước nghiệm thu tại chỗ do chính nhà cung cấp thực hiện để xác nhận đạt chuẩn phòng sạch.",
+        "vocab": [
+          ["in-house", "adj.", "nội bộ trong công ty"],
+          ["validate", "v.", "xác nhận hợp lệ, phê chuẩn"],
+          ["span", "n.", "đoạn chiều dài tuyến đường ray"]
+        ]
+      },
+      {
+        "n": 188,
+        "q": "Based on all three documents, what is the final approved purchase order total?",
+        "options": [
+          "$1,350,000",
+          "$1,266,000",
+          "$1,368,000",
+          "$1,314,000"
+        ],
+        "answer": "A",
+        "translation": "Dựa trên cả ba tài liệu, tổng giá trị đơn đặt hàng cuối cùng được phê duyệt là bao nhiêu? — $1,350,000.",
+        "explanation": "Tính từng hạng mục: (1) 4 máy KR-400: 4 × $285.000 = $1.140.000, giảm 10% đơn từ 4 máy còn $1.026.000; (2) Phí hàng không hỏa tốc: 4 × $18.500 = $74.000; (3) 100 m ray CleanTrack = 2 gói 50 m × $92.000 = $184.000; (4) 1 giấy phép SECS/GEM = $48.000; (5) Hạng mục D được giảm một nửa còn $18.000. Tổng cộng: $1.026.000 + $74.000 + $184.000 + $48.000 + $18.000 = $1.350.000.",
+        "vocab": [
+          ["purchase order", "n.", "đơn đặt hàng chính thức"],
+          ["lock in", "phr. v.", "chốt giữ cố định (mức giá/lãi suất)"],
+          ["site-wide", "adj.", "áp dụng cho toàn bộ cơ sở/nhà máy"]
+        ]
+      },
+      {
+        "n": 189,
+        "q": "In Document 3, what is implied by the phrase 'to lock in the June pricing'?",
+        "options": [
+          "Quote #KRC-5509 is scheduled to expire at the end of the month.",
+          "Prices for Item A will automatically drop another 10 percent in July.",
+          "Kiyoshi will waive air-freight charges if payment clears after 30 June.",
+          "The SECS/GEM license requires annual renewal every 25 June."
+        ],
+        "answer": "A",
+        "translation": "Trong Tài liệu 3, cụm từ 'to lock in the June pricing' ngụ ý điều gì? — Báo giá #KRC-5509 dự kiến sẽ hết hiệu lực vào cuối tháng.",
+        "explanation": "Đối chiếu Document 1 cho thấy báo giá chỉ có hiệu lực đến 30 tháng 6 ('Valid until 30 June'), nên bộ phận tài chính nhắc phát hành PO trước 25 tháng 6 để kịp giữ bảng giá tháng 6 trước khi báo giá hết hạn.",
+        "vocab": [
+          ["valid until", "adj. phr.", "có hiệu lực đến hết ngày"],
+          ["waive", "v.", "miễn giảm, bỏ qua khoản thu"],
+          ["committee", "n.", "ủy ban, hội đồng phê duyệt"]
+        ]
+      },
+      {
+        "n": 190,
+        "q": "When will Bay 7 most likely finish commissioning if the purchase order is issued on 25 June?",
+        "options": [
+          "In 2 weeks",
+          "In 9 weeks",
+          "In 11 weeks",
+          "In 16 weeks"
+        ],
+        "answer": "C",
+        "translation": "Khu Bay 7 nhiều khả năng sẽ hoàn tất việc chạy thử nghiệm thu vào lúc nào nếu đơn hàng được phát hành ngày 25 tháng 6? — Sau 11 tuần.",
+        "explanation": "Đơn hàng dùng vận tải hàng không hỏa tốc rút thời gian giao KR-400 xuống 9 tuần (trong khi ray CleanTrack 8 tuần và phần mềm 2 tuần đã đến sớm hơn), sau đó cộng thêm 2 tuần nghiệm thu tại chỗ sau giao hàng ('2 weeks post-delivery'), tổng cộng 11 tuần.",
+        "vocab": [
+          ["simultaneous", "adj.", "đồng thời"],
+          ["telemetry", "n.", "dữ liệu giám sát từ xa"],
+          ["status", "n.", "tiến độ, trạng thái"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 191-195 refer to the following tariff notice, shipment manifest, and e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Customs Tariff Amendment Notice (Effective 1 October)</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Under Ministerial Decree 2026-44, imported industrial components entering under the following Harmonized System (HS) subheadings are subject to revised ad valorem customs duties unless accompanied by a valid Regional Free Trade Certificate of Origin (Form RFT):</p><table class=\"mt-2 w-full text-left\"><tr><th>HS Code</th><th>Product Description</th><th>Standard MFN Rate</th><th>Form RFT Rate</th></tr><tr><td>8483.40</td><td>Precision Planetary Gearboxes</td><td>8.0%</td><td>0.0%</td></tr><tr><td>8501.52</td><td>AC Servo Motors (&gt;750 W)</td><td>6.5%</td><td>1.5%</td></tr><tr><td>9032.89</td><td>Programmable Logic Controllers</td><td>4.0%</td><td>0.0%</td></tr></table><p class=\"mt-2\">Note: Shipments missing valid Form RFT certificates at entry are assessed at the Standard MFN Rate, though importers may file a post-entry refund claim within 90 days of liquidation.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Commercial Invoice &amp; Manifest — Consignment #ATL-903</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Importer: Northstar Automation Systems | Arrival Date: 14 October<br>Origin: Osaka, Japan (Form RFT attached for HS 8483.40 and HS 9032.89 only; HS 8501.52 sourced from non-treaty subcontractor in Taiwan — Form RFT NOT applicable)</p><table class=\"mt-2 w-full text-left\"><tr><th>HS Code</th><th>Item</th><th>Customs Value (CIF)</th></tr><tr><td>8483.40</td><td>Planetary Gearboxes (50 units)</td><td>$120,000</td></tr><tr><td>8501.52</td><td>AC Servo Motors, 1.5 kW (40 units)</td><td>$80,000</td></tr><tr><td>9032.89</td><td>PLC Control Modules (25 units)</td><td>$50,000</td></tr></table><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 3: E-mail</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Priya Nair, Trade Compliance Counsel<br>To: Accounting &amp; Customs Desk, Northstar Automation<br>Date: 16 October<br>Subject: Duty Assessment &amp; Sourcing Review — Consignment #ATL-903</p><p class=\"mt-2\">Team,</p><p class=\"mt-2\">Our customs broker informed me that the port system mistakenly billed Consignment #ATL-903 at Standard MFN rates across all three line items because the Form RFT barcode failed to scan at initial entry. Please pay the provisional invoice to release the freight immediately for our Cleveland assembly line, then prepare a post-entry refund petition with certified Form RFT copies for the eligible items.</p><p class=\"mt-2\">Additionally, Procurement is evaluating shifting the 1.5 kW servo motor orders to a qualified Japanese vendor next quarter so that all future shipments qualify for preferential treatment.</p></div>",
+    "questions": [
+      {
+        "n": 191,
+        "q": "Why was Consignment #ATL-903 initially assessed Standard MFN duties on all three items?",
+        "options": [
+          "The shipment arrived before Ministerial Decree 2026-44 took effect on 1 October.",
+          "The automated port terminal could not read the Form RFT barcode during entry processing.",
+          "All three components were manufactured by a non-treaty subcontractor.",
+          "Northstar Automation missed the 90-day deadline for post-entry claims."
+        ],
+        "answer": "B",
+        "translation": "Vì sao lô hàng #ATL-903 ban đầu bị áp thuế MFN thông thường cho cả ba mặt hàng? — Hệ thống cảng tự động không đọc được mã vạch của Chứng nhận xuất xứ Form RFT khi làm thủ tục nhập cảnh.",
+        "explanation": "Document 3 nêu rõ môi giới hải quan báo hệ thống cảng đã tính nhầm thuế MFN cho cả ba dòng hàng do mã vạch Form RFT không quét được lúc khai nhập ban đầu ('failed to scan at initial entry').",
+        "vocab": [
+          ["ad valorem duty", "n.", "thuế tính theo tỷ lệ phần trăm giá trị hàng hóa"],
+          ["liquidation", "n.", "thủ tục quyết toán chốt sổ thuế hải quan"],
+          ["provisional", "adj.", "tạm thời, tạm tính"]
+        ]
+      },
+      {
+        "n": 192,
+        "q": "How much customs duty should Northstar Automation legally owe on Consignment #ATL-903 after its post-entry refund is approved?",
+        "options": [
+          "$1,200",
+          "$5,200",
+          "$16,800",
+          "$11,600"
+        ],
+        "answer": "B",
+        "translation": "Northstar Automation thực chất chỉ phải nộp bao nhiêu tiền thuế hải quan cho lô hàng #ATL-903 sau khi đơn xin hoàn thuế được duyệt? — $5,200.",
+        "explanation": "Đối chiếu cả 3 tài liệu: (1) HS 8483.40 ($120.000) có Form RFT nên thuế đúng là 0,0% = $0; (2) HS 9032.89 ($50.000) có Form RFT nên thuế đúng là 0,0% = $0; (3) HS 8501.52 ($80.000) sản xuất bởi nhà thầu phụ ngoài hiệp định nên KHÔNG được hưởng Form RFT, phải chịu thuế MFN 6,5%: $80.000 × 6,5% = $5.200. Tổng thuế đúng là $5.200.",
+        "vocab": [
+          ["subcontractor", "n.", "nhà thầu phụ"],
+          ["petition", "n.", "đơn kiến nghị, yêu cầu hoàn thuế"],
+          ["preferential treatment", "n.", "đối xử ưu đãi thuế quan"]
+        ]
+      },
+      {
+        "n": 193,
+        "q": "How much total overpayment is Northstar Automation entitled to reclaim for Consignment #ATL-903?",
+        "options": [
+          "$11,600",
+          "$9,600",
+          "$15,600",
+          "$4,000"
+        ],
+        "answer": "A",
+        "translation": "Northstar Automation có quyền đòi hoàn lại tổng cộng bao nhiêu tiền thuế đã nộp dư cho lô hàng #ATL-903? — $11,600.",
+        "explanation": "Số tiền tạm nộp theo MFN cả 3 mặt hàng: ($120.000 × 8,0% = $9.600) + ($80.000 × 6,5% = $5.200) + ($50.000 × 4,0% = $2.000) = $16.800. Trừ đi số thuế thực tế phải nộp là $5.200 (chỉ riêng HS 8501.52), phần nộp dư được hoàn lại cho hai mã có Form RFT là $9.600 + $2.000 = $11.600.",
+        "vocab": [
+          ["overpayment", "n.", "khoản tiền nộp thừa"],
+          ["reclaim", "v.", "đòi hoàn lại"],
+          ["eligible", "adj.", "đủ điều kiện"]
+        ]
+      },
+      {
+        "n": 194,
+        "q": "Why did Ms. Nair advise paying the provisional MFN invoice instead of disputing the bill before release?",
+        "options": [
+          "To prevent production disruptions at the Cleveland assembly facility",
+          "Because Form RFT refunds are prohibited once cargo leaves the port",
+          "To qualify for a 1.5 percent discount on HS 8501.52 servo motors",
+          "Because Osaka customs officials requested advance MFN settlement"
+        ],
+        "answer": "A",
+        "translation": "Vì sao bà Nair khuyên đóng hóa đơn tạm tính theo mức MFN thay vì khiếu nại trước khi giải phóng hàng? — Để tránh làm gián đoạn sản xuất tại dây chuyền lắp ráp Cleveland.",
+        "explanation": "Bà Nair hướng dẫn thanh toán hóa đơn tạm tính để giải phóng hàng ngay lập tức cho dây chuyền lắp ráp ở Cleveland ('to release the freight immediately for our Cleveland assembly line'), rồi mới nộp hồ sơ hoàn thuế sau trong hạn 90 ngày.",
+        "vocab": [
+          ["assembly line", "n.", "dây chuyền lắp ráp"],
+          ["release freight", "v. phr.", "giải phóng hàng hóa khỏi cảng"],
+          ["subheading", "n.", "phân nhóm mã hàng hóa hải quan"]
+        ]
+      },
+      {
+        "n": 195,
+        "q": "If Northstar shifts its 1.5 kW servo motor sourcing to a qualified Japanese supplier next quarter, what tariff rate will apply to a $80,000 order with valid Form RFT?",
+        "options": [
+          "0.0%, saving $5,200 per shipment",
+          "1.5%, reducing duty on an $80,000 batch to $1,200",
+          "4.0%, matching Programmable Logic Controllers",
+          "6.5%, because motors over 750 W are excluded from Form RFT"
+        ],
+        "answer": "B",
+        "translation": "Nếu Northstar chuyển nguồn cung động cơ servo 1,5 kW sang nhà cung cấp Nhật Bản đạt chuẩn vào quý tới, mức thuế suất nào sẽ áp dụng cho đơn hàng $80,000 có Form RFT hợp lệ? — 1,5%, giúp giảm tiền thuế của lô $80,000 xuống còn $1,200.",
+        "explanation": "Động cơ 1,5 kW (tức 1.500 W > 750 W) thuộc mã HS 8501.52. Theo bảng ở Document 1, mức thuế ưu đãi Form RFT của mã này không phải 0% mà là 1,5% ($80.000 × 1,5% = $1.200), giảm đáng kể so với mức $5.200 hiện tại.",
+        "vocab": [
+          ["sourcing", "n.", "việc tìm kiếm và lựa chọn nguồn cung ứng"],
+          ["applicable", "adj.", "có thể áp dụng"],
+          ["decree", "n.", "nghị định, sắc lệnh"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 196-200 refer to the following meeting notice, capital allocation summary, and e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Notice of Annual General Meeting — Solara Industrial Corp.</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Notice is hereby given that the Annual General Meeting (AGM) of Solara Industrial Corp. will convene on Thursday, 22 May at 10:00 A.M. EDT at the Meridian Exchange Auditorium and via live webcast. Shareholders of record as of 10 April are entitled to vote on three resolutions: (1) Election of nine directors; (2) Ratification of Grant &amp; Sterling LLP as independent auditors; and (3) Approval of the FY2026 Capital Allocation &amp; Special Dividend Framework.</p><p class=\"mt-2\">Proxy ballots submitted electronically must be received no later than 11:59 P.M. EDT on 20 May. Institutional custodians holding shares in omnibus accounts must submit split-voting instructions separately for each underlying beneficiary.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Resolution 3 Summary — Capital Allocation Framework</p><hr class=\"my-2 border-neutral-300\"><table class=\"mt-2 w-full text-left\"><tr><th>Allocation Bucket</th><th>Proposed Amount</th><th>Condition / Trigger</th></tr><tr><td>Semiconductor Fab Automation CapEx</td><td>$140 million</td><td>Unconditional baseline investment</td></tr><tr><td>Senior Debt Prepayment</td><td>$85 million</td><td>Reduces net leverage below 1.5× EBITDA</td></tr><tr><td>Special Cash Dividend ($0.45 / share)</td><td>$54 million</td><td>Payable 18 June if Q1 free cash flow &ge; $90M</td></tr><tr><td>Open-Market Share Buyback</td><td>Up to $75 million</td><td>Triggered only if stock trades below $42.00</td></tr></table><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 3: E-mail</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Arthur Pendelton, Portfolio Manager, Crestview Institutional Partners<br>To: Investor Relations, Solara Industrial Corp.<br>Date: 15 May<br>Subject: Resolution 3 Clarification Ahead of Proxy Submission</p><p class=\"mt-2\">Dear Ms. Lin,</p><p class=\"mt-2\">Crestview holds 4.8 million shares on behalf of three pension fund beneficiaries and plans to cast all proxies prior to the electronic cutoff. Before finalizing our vote on Resolution 3, could you confirm two points? First, given that Solara reported Q1 free cash flow of $94.2 million in last week's earnings release, does management confirm that the special dividend condition has been met? Second, if Solara's share price remains around its current level of $46.50 throughout Q2, will the $75 million buyback authorization be redirected automatically toward additional debt retirement or retained in cash reserves?</p><p class=\"mt-2\">Best regards,<br>Arthur Pendelton</p></div>",
+    "questions": [
+      {
+        "n": 196,
+        "q": "By what deadline must Crestview Institutional Partners submit its electronic proxy ballots?",
+        "options": [
+          "10 April",
+          "15 May",
+          "20 May at 11:59 P.M. EDT",
+          "22 May at 10:00 A.M. EDT"
+        ],
+        "answer": "C",
+        "translation": "Crestview Institutional Partners phải nộp phiếu ủy quyền điện tử trước thời hạn nào? — 11:59 tối giờ EDT ngày 20 tháng 5.",
+        "explanation": "Document 1 nêu rõ phiếu ủy quyền nộp điện tử phải được nhận chậm nhất vào lúc 11:59 P.M. EDT ngày 20 tháng 5 ('no later than 11:59 P.M. EDT on 20 May'), trước hai ngày so với phiên họp chính thức ngày 22 tháng 5.",
+        "vocab": [
+          ["shareholder of record", "n.", "cổ đông có tên trên sổ đăng ký tại ngày chốt quyền"],
+          ["ratification", "n.", "sự phê chuẩn, thông qua chính thức"],
+          ["proxy ballot", "n.", "phiếu biểu quyết ủy quyền"]
+        ]
+      },
+      {
+        "n": 197,
+        "q": "Based on Documents 2 and 3, how much will Crestview's beneficiaries receive in total from the Special Cash Dividend if Resolution 3 passes?",
+        "options": [
+          "$1,440,000",
+          "$2,160,000",
+          "$4,800,000",
+          "$24,300,000"
+        ],
+        "answer": "B",
+        "translation": "Dựa trên Tài liệu 2 và 3, các quỹ thụ hưởng của Crestview sẽ nhận tổng cộng bao nhiêu từ Cổ tức tiền mặt đặc biệt nếu Nghị quyết 3 được thông qua? — $2,160,000.",
+        "explanation": "Theo Document 3, dòng tiền tự do quý I đạt $94,2 triệu — vượt ngưỡng kích hoạt $90 triệu ở Document 2 nên cổ tức đặc biệt $0,45/cổ phiếu được kích hoạt chi trả. Crestview nắm giữ 4,8 triệu cổ phiếu: 4.800.000 × $0,45 = $2.160.000.",
+        "vocab": [
+          ["free cash flow", "n.", "dòng tiền tự do"],
+          ["beneficiary", "n.", "bên thụ hưởng"],
+          ["authorization", "n.", "quyền phê duyệt hạn mức"]
+        ]
+      },
+      {
+        "n": 198,
+        "q": "What can be inferred about Solara's $75 million share buyback program under current market conditions?",
+        "options": [
+          "It is currently inactive because the stock trades above the $42.00 trigger price.",
+          "It will be executed immediately on 18 June regardless of share price.",
+          "It requires reducing net leverage below 1.5× EBITDA before any shares are purchased.",
+          "It replaces the $140 million Fab Automation CapEx allocation."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì về chương trình mua lại cổ phiếu $75 triệu của Solara trong điều kiện thị trường hiện tại? — Chương trình hiện chưa được kích hoạt vì cổ phiếu đang giao dịch cao hơn mức giá kích hoạt $42.00.",
+        "explanation": "Document 2 quy định mua lại cổ phiếu chỉ kích hoạt khi giá cổ phiếu giao dịch dưới $42,00 ('Triggered only if stock trades below $42.00'), trong khi Document 3 nêu giá hiện tại đang quanh mức $46,50.",
+        "vocab": [
+          ["share buyback", "n.", "chương trình mua lại cổ phiếu quỹ"],
+          ["net leverage", "n.", "hệ số đòn bẩy nợ ròng"],
+          ["redirect", "v.", "chuyển hướng phân bổ"]
+        ]
+      },
+      {
+        "n": 199,
+        "q": "What procedural requirement applies specifically to Crestview because it manages shares for three pension funds?",
+        "options": [
+          "It must attend the Meridian Exchange Auditorium in person rather than via webcast.",
+          "If it holds shares in an omnibus account, it must file separate voting instructions per pension beneficiary.",
+          "It cannot vote on Resolution 2 regarding independent auditors.",
+          "It must acquire additional shares before 18 June to receive the $0.45 dividend."
+        ],
+        "answer": "B",
+        "translation": "Yêu cầu thủ tục nào áp dụng riêng cho Crestview vì đơn vị này quản lý cổ phần cho ba quỹ hưu trí? — Nếu nắm cổ phiếu trong tài khoản tổng hợp, họ phải gửi chỉ thị biểu quyết tách riêng cho từng quỹ thụ hưởng.",
+        "explanation": "Document 1 quy định các tổ chức lưu ký nắm cổ phiếu trong tài khoản tổng hợp ('omnibus accounts') phải nộp chỉ thị chia phiếu biểu quyết riêng cho từng bên thụ hưởng bên dưới ('submit split-voting instructions separately for each underlying beneficiary'). Crestview nắm 4,8 triệu cổ phiếu đại diện cho ba quỹ hưu trí.",
+        "vocab": [
+          ["omnibus account", "n.", "tài khoản giao dịch tổng hợp đứng tên tổ chức lưu ký"],
+          ["custodian", "n.", "tổ chức lưu ký tài sản"],
+          ["underlying", "adj.", "bên dưới, trực tiếp thụ hưởng"]
+        ]
+      },
+      {
+        "n": 200,
+        "q": "What is implied about the total number of Solara Industrial Corp. shares eligible for the Special Cash Dividend?",
+        "options": [
+          "There are approximately 120 million shares outstanding.",
+          "Only institutional custodians holding at least 4.8 million shares qualify.",
+          "Shareholders who buy stock on 18 June will receive the dividend on 22 May.",
+          "The $54 million payout excludes the three pension fund beneficiaries."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được ngụ ý về tổng số cổ phiếu của Solara Industrial Corp. đủ điều kiện nhận Cổ tức tiền mặt đặc biệt? — Công ty có khoảng 120 triệu cổ phiếu đang lưu hành.",
+        "explanation": "Document 2 cho biết tổng ngân sách cổ tức đặc biệt ở mức $0,45/cổ phiếu là $54 triệu. Lấy $54.000.000 chia cho $0,45 cho thấy có khoảng 120.000.000 cổ phiếu đủ điều kiện nhận cổ tức.",
+        "vocab": [
+          ["outstanding shares", "n.", "số cổ phiếu đang lưu hành"],
+          ["baseline", "n.", "mức nền cơ sở"],
+          ["prepayment", "n.", "việc trả nợ trước hạn"]
+        ]
+      }
+    ]
+  }
+]

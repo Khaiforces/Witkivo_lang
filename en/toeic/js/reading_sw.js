@@ -5,13 +5,14 @@ Object.assign(app, {
         const list = window.DAU_DATA.readingExercises || [];
         const level = this.state.readingLevel || 1;
         const official = (window.DAU_DATA.etsReadingTests || []).filter(t => (t.level || 3) === level);
+        const defaultTotals = { 5: 30, 6: 16, 7: 54 };
         return Array.from({ length: 10 }, (_, index) => {
             const meta = official[index];
             const id = meta ? meta.id : `reading-lv${level}-test-${index + 1}`;
             const parts = [5, 6, 7].map(partNumber => {
                 const items = list.filter(item => item.etsTestId === id && item.partNumber === partNumber);
-                const total = items.length;
-                return { partNumber, total, done: total ? this.countReadingDone(id, partNumber) : 0 };
+                const total = items.length ? items.length : (meta ? (defaultTotals[partNumber] || 0) : 0);
+                return { partNumber, total, done: items.length ? this.countReadingDone(id, partNumber) : 0 };
             });
             return { number: index + 1, id, meta, parts, total: parts.reduce((sum, p) => sum + p.total, 0), done: parts.reduce((sum, p) => sum + p.done, 0) };
         });
@@ -69,8 +70,19 @@ Object.assign(app, {
         window.scrollTo({ top: 0, behavior: "smooth" });
     },
 
-    selectReadingTestPart(testId, partNumber, historyMode = "push") {
+    async selectReadingTestPart(testId, partNumber, historyMode = "push") {
         if (!this.requireAuthToContinue("tiếp tục luyện đọc")) return;
+        if (typeof this.ensureReadingTestLoaded === "function") {
+            try {
+                if (!(window.DAU_DATA.readingExercises || []).some(item => item.etsTestId === testId)) {
+                    this.showToast("Đang tải dữ liệu bài đọc...");
+                }
+                await this.ensureReadingTestLoaded(testId);
+            } catch (err) {
+                this.showToast(err?.message || "Không thể tải dữ liệu bài đọc.");
+                return;
+            }
+        }
         const list = window.DAU_DATA.readingExercises || [];
         const part = `Part ${partNumber}`;
         const ids = list
@@ -188,7 +200,7 @@ Object.assign(app, {
         const buttons = filtered.map((entry, idx) => {
             const ans = answers[entry.item.id];
             if (ans !== undefined) doneCount++;
-            const status = entry.globalIndex === activeIdx ? "active" : ans === undefined ? "todo" : ans === entry.item.correct ? "ok" : "bad";
+            const status = entry.globalIndex === activeIdx ? "active" : (ans === undefined || !entry.item.correct) ? "todo" : ans === entry.item.correct ? "ok" : "bad";
             const num = entry.item.questionNumber || idx + 1;
             return `<button type="button" onclick="app.selectReadingExercise(${entry.globalIndex})" title="${this.escapeHtml(entry.item.title || `Câu ${num}`)}" aria-label="Câu ${num}" aria-current="${status === "active" ? "true" : "false"}" class="h-8 rounded-lg border text-xs font-extrabold transition ${styles[status]}">${num}</button>`;
         }).join("");
@@ -206,9 +218,26 @@ Object.assign(app, {
 
     renderReadingPractice(container) {
         const list = window.DAU_DATA.readingExercises || [];
-        if (!list.length) {
+        const hasMeta = (window.DAU_DATA.etsReadingTests || []).length > 0;
+        if (!list.length && !hasMeta) {
             this.setListeningImmersive(false);
-            this.renderEmptyState(container, "Chưa có bài đọc nào", "Mục luyện đọc đang trống. Hãy thêm dữ liệu vào <code class=\"rounded bg-slate-100 px-1.5 py-0.5\">reading/test-01.js</code> rồi tải lại trang.");
+            if (!this._r2ManifestLoaded && typeof this.ensureManifestLoaded === "function") {
+                container.innerHTML = `
+                    <div class="max-w-3xl mx-auto px-4 py-20 text-center">
+                        <div class="mx-auto mb-4 h-10 w-10 animate-spin rounded-full border-4 border-slate-200 border-t-brand-600"></div>
+                        <p class="text-sm font-bold text-slate-600">Đang tải danh sách bài đọc...</p>
+                    </div>
+                `;
+                this.ensureManifestLoaded()
+                    .then(() => {
+                        if (this.state.currentView === "reading") this.renderReadingPractice(container);
+                    })
+                    .catch(err => {
+                        this.showToast(err?.message || "Không thể tải danh sách bài đọc.");
+                    });
+                return;
+            }
+            this.renderEmptyState(container, "Chưa có bài đọc nào", "Mục luyện đọc đang trống. Vui lòng kiểm tra kết nối và tải lại trang.");
             return;
         }
         if (!this.state.readingTestId) {
@@ -232,7 +261,8 @@ Object.assign(app, {
         const current = filtered[pos].item;
         const selectedAnswer = this.state.readingPracticeAnswers[current.id];
         const answered = selectedAnswer !== undefined;
-        const isCorrect = selectedAnswer === current.correct;
+        const isChecking = answered && (current._checking || !current.correct);
+        const isCorrect = !isChecking && selectedAnswer === current.correct;
         const vocabList = current.vocab || [];
 
         const testRow = this.getReadingTestRows().find(row => row.id === this.state.readingTestId);
@@ -246,7 +276,9 @@ Object.assign(app, {
             const isSelected = selectedAnswer === opt.key;
             const isRight = opt.key === current.correct;
             const style = answered
-                ? (isRight ? "border-emerald-400 bg-emerald-50 text-emerald-900 font-bold" : isSelected ? "border-rose-400 bg-rose-50 text-rose-900 line-through" : "border-slate-200 bg-white text-slate-500")
+                ? (isChecking
+                    ? (isSelected ? "border-indigo-400 bg-indigo-50 text-indigo-900 font-bold" : "border-slate-200 bg-white text-slate-500")
+                    : (isRight ? "border-emerald-400 bg-emerald-50 text-emerald-900 font-bold" : isSelected ? "border-rose-400 bg-rose-50 text-rose-900 line-through" : "border-slate-200 bg-white text-slate-500"))
                 : "border-slate-200 bg-white text-slate-800 hover:border-indigo-300 hover:bg-indigo-50";
             return `
                 <button type="button" ${answered ? "disabled" : ""} onclick="app.answerReadingExercise('${this.escapeJsString(current.id)}', '${opt.key}')" class="w-full flex items-center gap-3 rounded-xl border-2 ${style} p-3 text-left text-sm transition disabled:cursor-default">
@@ -307,13 +339,17 @@ Object.assign(app, {
                             <h2 class="text-base sm:text-lg font-extrabold text-slate-900 leading-relaxed mb-4">${this.escapeHtml(current.questionText)}</h2>
                             <div class="grid grid-cols-1 gap-2.5">${optionsHtml}</div>
                         </div>
-                        ${answered ? `
+                        ${answered ? (isChecking ? `
+                            <div class="rounded-xl p-4 bg-slate-100 border border-slate-200 text-slate-600 font-bold text-sm">
+                                <i class="fa-solid fa-spinner fa-spin mr-1.5"></i>Đang kiểm tra đáp án...
+                            </div>
+                        ` : `
                             <div class="rounded-xl p-4 ${isCorrect ? "bg-emerald-50 border border-emerald-200 text-emerald-900" : "bg-rose-50 border border-rose-200 text-rose-900"} space-y-2">
                                 <p class="font-extrabold">${isCorrect ? "Chính xác!" : `Chưa chính xác. Đáp án đúng là ${current.correct}.`}</p>
                                 ${current.translation ? `<p class="text-sm text-slate-700"><strong>Dịch nghĩa:</strong> ${this.escapeHtml(current.translation)}</p>` : ""}
                                 ${current.explanation ? `<p class="text-sm text-slate-700"><strong>Giải thích:</strong> ${this.escapeHtml(current.explanation)}</p>` : ""}
                             </div>
-                        ` : ""}
+                        `) : ""}
                         <div class="flex items-center justify-between gap-3 pt-2">
                             <button type="button" ${pos <= 0 ? "disabled" : ""} onclick="app.stepReading(-1)" class="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-700 font-bold text-sm disabled:opacity-40 hover:bg-slate-50"><i class="fa-solid fa-arrow-left mr-2"></i>Câu trước</button>
                             <button type="button" ${pos >= filtered.length - 1 ? "disabled" : ""} onclick="app.stepReading(1)" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm disabled:opacity-40">Câu tiếp theo<i class="fa-solid fa-arrow-right ml-2"></i></button>
@@ -328,10 +364,32 @@ Object.assign(app, {
         `;
     },
 
-    answerReadingExercise(questionId, key) {
+    async answerReadingExercise(questionId, key) {
         if (!questionId || !key) return;
+        const q = (window.DAU_DATA.readingExercises || []).find(item => item.id === questionId);
+        if (!q || q._checking) return;
         this.state.readingPracticeAnswers[questionId] = key;
+        if (q.correct || typeof this.checkQuestionViaRpc !== "function") {
+            this.renderReadingPractice(document.getElementById("app-main"));
+            return;
+        }
+        q._checking = true;
         this.renderReadingPractice(document.getElementById("app-main"));
+        try {
+            const res = await this.checkQuestionViaRpc(q.etsTestId, q.id, key);
+            q.correct = res?.correct || "";
+            q.translation = res?.translation || "";
+            q.explanation = res?.explanation || "";
+            q.vocab = res?.vocab || [];
+        } catch (err) {
+            delete this.state.readingPracticeAnswers[questionId];
+            this.showToast(err?.message || "Không thể kiểm tra đáp án. Vui lòng thử lại.");
+        } finally {
+            q._checking = false;
+            if (this.state.currentView === "reading") {
+                this.renderReadingPractice(document.getElementById("app-main"));
+            }
+        }
     },
 
     selectReadingExercise(globalIdx) {

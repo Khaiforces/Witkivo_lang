@@ -1,0 +1,482 @@
+[
+  {
+    "passageTitle": "Questions 176-180 refer to the following e-mail and port terminal invoice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: E-mail</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Elena Rossi, Maritime Logistics Director, Solis Marine Freight<br>To: Billing &amp; Claims Office, Skagen Container Terminal<br>Subject: Disputed items on Terminal Invoice SK-9042</p><p class=\"mt-2\">Dear Billing Team,</p><p class=\"mt-2\">We received invoice SK-9042 covering the discharge of eighteen refrigerated containers from the MV Meridian Breeze. Before our finance unit authorizes payment, two line items require adjustment.</p><p class=\"mt-2\">First, the invoice bills seven days of quay storage. However, our drayage trucks collected all eighteen units on the sixth calendar day following vessel discharge. Because our terminal service agreement grants three complimentary storage days, only three chargeable storage days accrued. Second, the four-hour gantry crane standby charge stems from Tuesday morning's terminal customs-gate software outage, which prevented our hauliers from entering the yard despite arriving before 07:00.</p><p class=\"mt-2\">We have already approved the handling and reefer power fees and will remit the undisputed balance immediately upon receipt of a revised invoice.</p><p class=\"mt-2\">Regards,<br>Elena Rossi</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Port Terminal Invoice</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">SKAGEN CONTAINER TERMINAL — PORT SERVICES INVOICE<br>Invoice No.: SK-9042 | Vessel: MV Meridian Breeze | Issued: 19 May<br>Bill to: Solis Marine Freight | Terms: Net 15 Days</p><table class=\"mt-2 w-full text-left\"><tr><th>Service Description</th><th>Quantity / Basis</th><th>Unit Rate</th><th>Amount</th></tr><tr><td>Reefer container lift-on / lift-off</td><td>18 FEU</td><td>$210.00</td><td>$3,780.00</td></tr><tr><td>Reefer power connection &amp; monitoring</td><td>18 FEU × 5 days</td><td>$45.00</td><td>$4,050.00</td></tr><tr><td>Quay demurrage storage</td><td>7 days</td><td>$160.00</td><td>$1,120.00</td></tr><tr><td>Gantry crane standby fee</td><td>4 hours</td><td>$450.00</td><td>$1,800.00</td></tr><tr><td>Total Due</td><td></td><td></td><td>$10,750.00</td></tr></table><p class=\"mt-2\">Billing inquiries must be lodged within ten business days of invoice issuance. Undisputed charges remain payable within standard net-15 credit terms.</p></div>",
+    "questions": [
+      {
+        "n": 176,
+        "q": "Why did Ms. Rossi contact Skagen Container Terminal?",
+        "options": [
+          "To contest two specific charges before approving settlement of the invoice",
+          "To request an extension of the net-15 credit payment period",
+          "To report power fluctuations affecting eighteen refrigerated containers",
+          "To dispute the daily monitoring rate for reefer power connections"
+        ],
+        "answer": "A",
+        "translation": "Vì sao bà Rossi liên hệ với Cảng Container Skagen? — Để khiếu nại hai khoản phí cụ thể trước khi phê duyệt thanh toán hóa đơn.",
+        "explanation": "Trong Tài liệu 1, bà Rossi nêu rõ có hai khoản mục cần điều chỉnh (số ngày lưu bãi và phí chờ cần trục) trước khi bộ phận tài chính phê duyệt thanh toán hóa đơn SK-9042.",
+        "vocab": [
+          ["drayage", "n.", "vận chuyển container chặng ngắn từ cảng ra/vào kho"],
+          ["complimentary", "adj.", "miễn phí, ưu đãi"],
+          ["accrue", "v.", "phát sinh, tích lũy thêm"]
+        ]
+      },
+      {
+        "n": 177,
+        "q": "According to Ms. Rossi, what caused the four-hour crane delay?",
+        "options": [
+          "Failure of the MV Meridian Breeze to berth on schedule",
+          "Late arrival of Solis Marine Freight's contracted trucks",
+          "A malfunction in the port's own digital gate-access system",
+          "Incomplete customs declarations filed by the shipping line"
+        ],
+        "answer": "C",
+        "translation": "Theo bà Rossi, nguyên nhân gây ra việc chờ cần trục bốn giờ là gì? — Trục trặc ở hệ thống phần mềm cổng kiểm soát của chính cảng.",
+        "explanation": "Bà Rossi giải thích khoản phí chờ cần trục 4 giờ bắt nguồn từ sự cố phần mềm cổng hải quan của cảng vào sáng thứ Ba khiến xe đầu kéo không thể vào bãi dù đã đến trước 07:00 (\"terminal customs-gate software outage\").",
+        "vocab": [
+          ["standby fee", "n. phr.", "phí chờ đợi (thiết bị/nhân lực)"],
+          ["outage", "n.", "sự cố gián đoạn hệ thống/điện"],
+          ["haulier", "n.", "đơn vị vận tải đường bộ"]
+        ]
+      },
+      {
+        "n": 178,
+        "q": "Based on both documents, how much of Invoice SK-9042 is Solis Marine Freight willing to pay once a corrected invoice is issued?",
+        "options": [
+          "$10,110.00",
+          "$7,830.00",
+          "$8,950.00",
+          "$8,310.00"
+        ],
+        "answer": "D",
+        "translation": "Dựa trên cả hai tài liệu, Solis Marine Freight sẵn sàng thanh toán bao nhiêu trên Hóa đơn SK-9042 sau khi nhận được hóa đơn điều chỉnh? — 8.310,00 đô la.",
+        "explanation": "Hóa đơn gốc là $10,750.00. Tài liệu 1 chỉ chấp nhận 3 ngày lưu bãi tính phí thay vì 7 ngày (giảm 4 ngày × $160 = $640) và bác bỏ toàn bộ phí chờ cần trục ($1,800). Tổng khoản bị trừ là $640 + $1,800 = $2,440; số tiền không tranh chấp còn lại là $10,750 − $2,440 = $8,310.00 (gồm $3,780 + $4,050 + 3 × $160).",
+        "vocab": [
+          ["undisputed", "adj.", "không có tranh chấp"],
+          ["remit", "v.", "chuyển tiền thanh toán"],
+          ["issuance", "n.", "việc phát hành (hóa đơn/chứng từ)"]
+        ]
+      },
+      {
+        "n": 179,
+        "q": "What can be inferred about the billing inquiry deadline for Invoice SK-9042?",
+        "options": [
+          "The terminal waives storage charges if inquiries are filed after ten days.",
+          "Ms. Rossi must submit her claim within ten business days of 19 May.",
+          "Solis Marine Freight has forfeited its right to dispute the reefer connection fee.",
+          "Payment of undisputed fees may be deferred until 19 June."
+        ],
+        "answer": "B",
+        "translation": "Có thể suy ra điều gì về thời hạn khiếu nại hóa đơn SK-9042? — Bà Rossi phải gửi khiếu nại trong vòng mười ngày làm việc kể từ ngày 19 tháng 5.",
+        "explanation": "Đối chiếu Tài liệu 2: hóa đơn phát hành ngày 19 tháng 5 (\"Issued: 19 May\") và ghi chú cuối bảng yêu cầu mọi thắc mắc hóa đơn phải gửi trong vòng 10 ngày làm việc kể từ ngày phát hành.",
+        "vocab": [
+          ["lodge", "v.", "gửi, nộp (khiếu nại)"],
+          ["defer", "v.", "trì hoãn, hoãn lại"],
+          ["credit terms", "n. phr.", "điều khoản thanh toán trả chậm"]
+        ]
+      },
+      {
+        "n": 180,
+        "q": "What is implied about the reefer power connection and lift-on/lift-off charges?",
+        "options": [
+          "They reflect seven full days of terminal electricity usage.",
+          "They were calculated using an unauthorized forty-foot container rate.",
+          "They will be waived if the revised invoice is delayed beyond net-15 terms.",
+          "Solis Marine Freight accepts their accuracy as billed on the invoice."
+        ],
+        "answer": "D",
+        "translation": "Điều gì được ngụ ý về phí kết nối điện container lạnh và phí nâng hạ container? — Solis Marine Freight chấp nhận tính chính xác của chúng như trên hóa đơn.",
+        "explanation": "Cuối Tài liệu 1 viết: \"We have already approved the handling and reefer power fees\", cho thấy công ty đã xác nhận đồng ý hai khoản phí nâng hạ và cấp điện này.",
+        "vocab": [
+          ["handling fee", "n. phr.", "phí bốc xếp/nâng hạ hàng hóa"],
+          ["reefer", "n.", "container lạnh"],
+          ["line item", "n. phr.", "khoản mục trên hóa đơn"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 181-185 refer to the following advisory notice and executive message thread:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Corporate Renewable PPA Advisory</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">CLEANGRID RENEWABLES — CORPORATE POWER PURCHASE STRUCTURES<br>CleanGrid offers three long-term off-site renewable supply structures for industrial buyers.</p><table class=\"mt-2 w-full text-left\"><tr><th>Structure</th><th>Min. Load</th><th>Tenor</th><th>Base Tariff</th><th>Curtailment Risk</th><th>Battery Backup</th></tr><tr><td>Baseload Fixed</td><td>25 MW</td><td>10–15 yrs</td><td>$68 / MWh</td><td>Developer</td><td>Included (4-hr)</td></tr><tr><td>Pay-as-Produced</td><td>10 MW</td><td>7–10 yrs</td><td>$54 / MWh</td><td>Buyer</td><td>Not available</td></tr><tr><td>Hybrid Flex</td><td>15 MW</td><td>10–12 yrs</td><td>$61 / MWh</td><td>Shared (50/50)</td><td>Optional (+$5 / MWh)</td></tr></table><p class=\"mt-2\">Notes: Buyers seeking 24/7 hourly clean-energy matching for green-bond covenants must select a structure with battery backup. Early contract termination incurs a fee equal to twelve months of projected generation volume.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Executive Message Thread</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\"><strong>Tomas Lind (Energy Procurement Lead) [10:14]:</strong> Nadia, I just reviewed CleanGrid's term sheet for our two European packaging plants. Together they draw an average load of 18 MW, so committing to a 25 MW minimum floor would leave us paying for unconsumed capacity.</p><p class=\"mt-2\"><strong>Nadia Patel (Head of Sustainability) [10:18]:</strong> Good catch. Also keep in mind that our green-bond covenant mandates 24/7 hourly clean-energy matching, which rules out any structure lacking battery storage. On curtailment risk, our treasury committee vetoed taking 100% exposure, though they approved a 50/50 split.</p><p class=\"mt-2\"><strong>Tomas Lind [10:21]:</strong> That makes the choice straightforward, provided the all-in tariff stays below our board ceiling of $67 per MWh. Let's propose a ten-year term this afternoon.</p></div>",
+    "questions": [
+      {
+        "n": 181,
+        "q": "Why did Mr. Lind rule out the Baseload Fixed structure?",
+        "options": [
+          "It shifts all grid curtailment losses onto the corporate buyer.",
+          "Its contract tenor is shorter than the ten-year period required by the board.",
+          "Its minimum capacity requirement exceeds the combined electricity demand of both plants.",
+          "It lacks the four-hour battery storage required for green-bond covenants."
+        ],
+        "answer": "C",
+        "translation": "Vì sao ông Lind loại bỏ cấu trúc Baseload Fixed? — Mức công suất tối thiểu của gói này vượt quá nhu cầu điện kết hợp của cả hai nhà máy.",
+        "explanation": "Đối chiếu Tài liệu 1 và 2: Baseload Fixed yêu cầu tải tối thiểu 25 MW, trong khi hai nhà máy của Meridian chỉ tiêu thụ trung bình 18 MW, khiến công ty phải trả tiền cho phần công suất không dùng tới.",
+        "vocab": [
+          ["tenor", "n.", "kỳ hạn hợp đồng"],
+          ["average load", "n. phr.", "phụ tải tiêu thụ trung bình"],
+          ["unconsumed", "adj.", "chưa được tiêu thụ"]
+        ]
+      },
+      {
+        "n": 182,
+        "q": "Based on both documents, what all-in price per MWh will Meridian Packaging pay under the structure that meets all its criteria?",
+        "options": [
+          "$59 / MWh",
+          "$61 / MWh",
+          "$68 / MWh",
+          "$66 / MWh"
+        ],
+        "answer": "D",
+        "translation": "Dựa trên cả hai tài liệu, Meridian Packaging sẽ trả mức giá trọn gói mỗi MWh là bao nhiêu theo cấu trúc đáp ứng mọi tiêu chí của mình? — 66 đô la / MWh.",
+        "explanation": "Gói phù hợp là Hybrid Flex (tối thiểu 15 MW < 18 MW; chia sẻ rủi ro cắt giảm 50/50; kỳ hạn 10–12 năm khớp đề xuất 10 năm). Do điều khoản trái phiếu xanh bắt buộc phải có lưu trữ pin để đối chiếu theo giờ 24/7, công ty phải cộng thêm tùy chọn +$5/MWh vào giá gốc $61/MWh = $66/MWh (vẫn dưới trần $67/MWh).",
+        "vocab": [
+          ["all-in tariff", "n. phr.", "biểu giá trọn gói đã gồm phụ phí"],
+          ["ceiling", "n.", "mức trần tối đa"],
+          ["hourly matching", "n. phr.", "đối chiếu sản lượng điện sạch theo từng giờ"]
+        ]
+      },
+      {
+        "n": 183,
+        "q": "Which of the following is a reason Pay-as-Produced is unsuitable for Meridian Packaging?",
+        "options": [
+          "It prevents industrial buyers from procuring off-site renewable electricity.",
+          "Its 10 MW minimum load is incompatible with a ten-year contract duration.",
+          "Its base tariff exceeds the board's $67 per MWh limit.",
+          "It neither provides battery backup nor shields the buyer from full curtailment risk."
+        ],
+        "answer": "D",
+        "translation": "Lý do nào sau đây khiến gói Pay-as-Produced không phù hợp với Meridian Packaging? — Gói này vừa không có lưu trữ pin dự phòng vừa không bảo vệ bên mua khỏi rủi ro gánh toàn bộ cắt giảm phát điện.",
+        "explanation": "Theo Tài liệu 1, Pay-as-Produced đặt toàn bộ rủi ro cắt giảm lên bên mua (\"Buyer\") và không có lưu trữ pin (\"Not available\"), vi phạm cả hai yêu cầu của Ủy ban Ngân quỹ và điều khoản trái phiếu xanh trong Tài liệu 2.",
+        "vocab": [
+          ["veto", "v.", "phủ quyết, bác bỏ"],
+          ["exposure", "n.", "mức độ phơi nhiễm rủi ro"],
+          ["unsuitable", "adj.", "không phù hợp"]
+        ]
+      },
+      {
+        "n": 184,
+        "q": "What can be inferred about Meridian Packaging's green-bond financing?",
+        "options": [
+          "It waives early termination penalties on CleanGrid power contracts.",
+          "It allows the plants to switch back to conventional fossil power after seven years.",
+          "It imposes strict verification standards on how the company matches power consumption.",
+          "It prohibits signing renewable agreements lasting longer than ten years."
+        ],
+        "answer": "C",
+        "translation": "Có thể suy ra điều gì về nguồn tài trợ trái phiếu xanh của Meridian Packaging? — Nó đặt ra các tiêu chuẩn kiểm chứng nghiêm ngặt đối với cách công ty đối chiếu mức tiêu thụ điện.",
+        "explanation": "Bà Patel nêu điều khoản trái phiếu xanh bắt buộc phải đối chiếu điện sạch theo giờ 24/7 (\"mandates 24/7 hourly clean-energy matching\"), điều mà Tài liệu 1 xác nhận đòi hỏi phải chọn gói có pin dự phòng.",
+        "vocab": [
+          ["covenant", "n.", "cam kết ràng buộc trong hợp đồng tài chính"],
+          ["mandate", "v.", "quy định bắt buộc"],
+          ["verification", "n.", "sự kiểm chứng"]
+        ]
+      },
+      {
+        "n": 185,
+        "q": "What financial consequence would Meridian Packaging face if it exited a CleanGrid agreement before expiration?",
+        "options": [
+          "A penalty equivalent to one full year of expected electricity generation",
+          "Loss of battery backup rights across both European packaging plants",
+          "Retroactive repricing to the $68 per MWh Baseload Fixed tariff",
+          "Forfeiture of 50 percent of its green-bond principal"
+        ],
+        "answer": "A",
+        "translation": "Meridian Packaging sẽ chịu hệ quả tài chính nào nếu chấm dứt hợp đồng với CleanGrid trước thời hạn? — Khoản phạt tương đương một năm đầy đủ sản lượng điện dự kiến.",
+        "explanation": "Ghi chú ở Tài liệu 1 quy định chấm dứt hợp đồng sớm phải chịu khoản phí bằng mười hai tháng sản lượng phát điện dự kiến (\"twelve months of projected generation volume\"), tức tương đương một năm.",
+        "vocab": [
+          ["early termination", "n. phr.", "chấm dứt hợp đồng trước hạn"],
+          ["projected", "adj.", "dự kiến, ước tính"],
+          ["equivalent to", "adj. phr.", "tương đương với"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 186-190 refer to the following due diligence schedule and two e-mails:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Project Aurora — Due Diligence Schedule</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Target: Kestrel Automation (Proposed Enterprise Value: $92.0 million)</p><table class=\"mt-2 w-full text-left\"><tr><th>Workstream</th><th>Lead Advisor</th><th>Target Sign-Off</th><th>Status (20 May)</th></tr><tr><td>Tax &amp; Transfer Pricing</td><td>Grant &amp; Partners</td><td>14 May</td><td>Completed</td></tr><tr><td>Intellectual Property</td><td>Vance Legal LLP</td><td>18 May</td><td>Completed</td></tr><tr><td>Treasury &amp; Debt Audit</td><td>Internal Audit</td><td>21 May</td><td>Pending Clarification</td></tr><tr><td>Environmental Site Review</td><td>EcoMetric Consulting</td><td>25 May</td><td>In Progress</td></tr><tr><td>Antitrust Regulatory Filing</td><td>Vance Legal LLP</td><td>29 May</td><td>Pending Final Valuation</td></tr></table><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: E-mail from Internal Audit</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: David Park, Director of Internal Audit<br>To: M&amp;A Steering Committee<br>Date: 22 May | Subject: Unrecorded obligation at Kestrel Brno facility</p><p class=\"mt-2\">During final fieldwork for our workstream, we identified an unrecorded $3.6 million equipment lease tied to Kestrel's Brno assembly line. Because this obligation was omitted from management's debt schedule, incorporating it onto the consolidated balance sheet would push our post-closing Debt-to-EBITDA ratio above the 3.5x ceiling in our syndicated credit facility unless the seller absorbs or ring-fences the liability.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 3: E-mail from External M&amp;A Counsel</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Sophia Alverez, Partner, Vance Legal LLP<br>To: M&amp;A Steering Committee<br>Date: 23 May | Subject: Escrow resolution and revised filing timeline</p><p class=\"mt-2\">Following yesterday's call, Kestrel's shareholders refused to reduce the $92.0 million headline enterprise value, but consented to place $3.6 million into a twenty-four-month indemnity escrow account dedicated to settling the Brno lease. While EcoMetric confirmed its workstream remains on track for 25 May, we cannot submit our competition filing with an unsettled consideration schedule; accordingly, our filing target moves from 29 May to 5 June.</p></div>",
+    "questions": [
+      {
+        "n": 186,
+        "q": "Which workstream uncovered the financial discrepancy described in Document 2?",
+        "options": [
+          "Treasury & Debt Audit",
+          "Tax & Transfer Pricing",
+          "Environmental Site Review",
+          "Intellectual Property"
+        ],
+        "answer": "A",
+        "translation": "Hạng mục công việc nào đã phát hiện sai lệch tài chính được mô tả trong Tài liệu 2? — Kiểm toán Ngân quỹ & Công nợ (Treasury & Debt Audit).",
+        "explanation": "Tài liệu 2 do David Park, Giám đốc Kiểm toán Nội bộ gửi về công tác thực địa cuối cùng của hạng mục mình phụ trách. Đối chiếu Tài liệu 1, \"Internal Audit\" là đơn vị chủ trì hạng mục \"Treasury & Debt Audit\".",
+        "vocab": [
+          ["fieldwork", "n.", "công tác kiểm toán thực địa"],
+          ["syndicated credit facility", "n. phr.", "hạn mức tín dụng hợp vốn"],
+          ["ring-fence", "v.", "khoanh vùng, tách biệt rủi ro tài chính"]
+        ]
+      },
+      {
+        "n": 187,
+        "q": "What risk did the unrecorded Brno lease pose to the acquiring company?",
+        "options": [
+          "Forcing Grant & Partners to reopen completed tax transfer audits",
+          "Invalidating Kestrel Automation's European intellectual property filings",
+          "Triggering immediate termination of the Environmental Site Review",
+          "Breaching a leverage limit under its existing bank financing agreement"
+        ],
+        "answer": "D",
+        "translation": "Khoản thuê thiết bị chưa ghi nhận tại nhà máy Brno gây ra rủi ro gì cho bên mua? — Vi phạm giới hạn đòn bẩy nợ theo thỏa thuận tín dụng ngân hàng hiện có.",
+        "explanation": "Tài liệu 2 cảnh báo việc gộp khoản nợ thuê 3,6 triệu đô la vào bảng cân đối hợp nhất sẽ đẩy tỷ lệ Nợ/EBITDA vượt trần 3,5 lần trong hạn mức tín dụng hợp vốn (\"push our post-closing Debt-to-EBITDA ratio above the 3.5x ceiling\").",
+        "vocab": [
+          ["leverage limit", "n. phr.", "giới hạn đòn bẩy tài chính"],
+          ["consolidated balance sheet", "n. phr.", "bảng cân đối kế toán hợp nhất"],
+          ["unrecorded", "adj.", "chưa được ghi sổ kế toán"]
+        ]
+      },
+      {
+        "n": 188,
+        "q": "Based on all three documents, how much of the $92.0 million enterprise value will be withheld at closing in the indemnity escrow?",
+        "options": [
+          "$3.6 million",
+          "$4.2 million",
+          "$88.4 million",
+          "$92.0 million"
+        ],
+        "answer": "A",
+        "translation": "Dựa trên cả ba tài liệu, bao nhiêu trong giá trị doanh nghiệp 92,0 triệu đô la sẽ được giữ lại khi hoàn tất giao dịch trong tài khoản ký quỹ bồi hoàn? — 3,6 triệu đô la.",
+        "explanation": "Tài liệu 3 cho biết cổ đông Kestrel từ chối giảm giá trị doanh nghiệp 92,0 triệu đô la nhưng đồng ý trích 3,6 triệu đô la (bằng đúng giá trị hợp đồng thuê thiết bị bị bỏ sót ở Tài liệu 2) vào tài khoản ký quỹ bồi hoàn trong 24 tháng.",
+        "vocab": [
+          ["indemnity escrow", "n. phr.", "tài khoản ký quỹ bảo đảm bồi hoàn"],
+          ["headline value", "n. phr.", "giá trị danh nghĩa công bố"],
+          ["consideration", "n.", "giá trị thanh toán chuyển nhượng"]
+        ]
+      },
+      {
+        "n": 189,
+        "q": "Which advisory firm will see its target deadline shift to 5 June?",
+        "options": [
+          "EcoMetric Consulting",
+          "Vance Legal LLP",
+          "Grant & Partners",
+          "Internal Audit"
+        ],
+        "answer": "B",
+        "translation": "Đơn vị tư vấn nào sẽ có hạn chót mục tiêu bị lùi sang ngày 5 tháng 6? — Vance Legal LLP.",
+        "explanation": "Trong Tài liệu 3, Sophia Alverez (Vance Legal LLP) thông báo mục tiêu nộp hồ sơ cạnh tranh (\"Antitrust Regulatory Filing\") dời từ 29 tháng 5 sang 5 tháng 6. Đối chiếu Tài liệu 1, Vance Legal LLP là đơn vị chủ trì hạng mục này.",
+        "vocab": [
+          ["competition filing", "n. phr.", "hồ sơ thông báo tập trung kinh tế/cạnh tranh"],
+          ["on track", "adj. phr.", "đúng tiến độ"],
+          ["sign-off", "n.", "sự phê duyệt/ký xác nhận hoàn tất"]
+        ]
+      },
+      {
+        "n": 190,
+        "q": "What can be inferred about Kestrel Automation's negotiating stance?",
+        "options": [
+          "It offered to extend the indemnity escrow beyond twenty-four months.",
+          "It denied the existence of any equipment lease at its Brno facility.",
+          "It demanded that EcoMetric suspend environmental testing until June.",
+          "It resisted cutting the headline price while agreeing to ring-fence the lease exposure."
+        ],
+        "answer": "D",
+        "translation": "Có thể suy ra điều gì về lập trường đàm phán của Kestrel Automation? — Bên bán phản đối giảm giá danh nghĩa nhưng chấp thuận khoanh vùng rủi ro khoản thuê thiết bị.",
+        "explanation": "Tài liệu 3 ghi rõ cổ đông Kestrel từ chối giảm mức giá công bố 92 triệu đô la nhưng đồng ý lập tài khoản ký quỹ 3,6 triệu đô la trong 24 tháng để xử lý riêng nghĩa vụ thuê tại Brno — tức chấp nhận phương án khoanh vùng (\"ring-fence\") được nêu ở Tài liệu 2.",
+        "vocab": [
+          ["negotiating stance", "n. phr.", "lập trường đàm phán"],
+          ["lease exposure", "n. phr.", "rủi ro nghĩa vụ thuê tài sản"],
+          ["consent to", "phr. v.", "chấp thuận, đồng ý với"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 191-195 refer to the following fee schedule, license application, and e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: Helix BioMaterials — Patent Portfolio Fee Schedule</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Portfolio Bundle: Patents #881 (Polymer Coating), #904 (Sensor Matrix), #932 (Micro-Valve)</p><table class=\"mt-2 w-full text-left\"><tr><th>Territory Tier</th><th>Upfront Fee</th><th>Running Royalty</th><th>Annual Minimum</th></tr><tr><td>Tier 1: Single Country</td><td>$120,000</td><td>4.0% of net sales</td><td>$60,000</td></tr><tr><td>Tier 2: Regional (EU or North America)</td><td>$280,000</td><td>3.5% of net sales</td><td>$140,000</td></tr><tr><td>Tier 3: Global</td><td>$450,000</td><td>3.0% of net sales</td><td>$225,000</td></tr></table><p class=\"mt-2\">Exclusivity Policy: Field-specific exclusivity adds a 25% surcharge to the Upfront Fee; this surcharge is waived only if the licensee commits to minimum net sales of $10.0 million annually by Year 3. If any patent in the bundle expires mid-term without a designated replacement, the running royalty decreases by 0.5 percentage points.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Patent License Application Form</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Applicant: Verve Diagnostics GmbH | Submitted: 10 April<br>Selected Bundle: Patents #881, #904, #932 (Diagnostic Cartridges)<br>Requested Territory: Tier 2 — European Union<br>Exclusivity Requested: Yes (Diagnostic Cartridges field)<br>Projected Year-3 Annual Net Sales: $7.5 million</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 3: E-mail from Licensing Office</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Henrik Lindqvist, VP of Business Development, Verve Diagnostics<br>From: Rachel Tan, Senior Licensing Officer, Helix BioMaterials<br>Date: 14 April | Subject: Application review &amp; royalty adjustment notice</p><p class=\"mt-2\">Thank you for submitting Verve's application for our EU diagnostic license. Please note two points as we prepare the final contract. First, because your Year-3 sales projection falls below our $10.0 million waiver threshold, the exclusivity surcharge applies to your upfront payment. Second, Patent #881 reaches statutory expiration in January 2028; unless Verve elects to license our next-generation coating patent at that time, your running royalty will adjust automatically in accordance with the published schedule.</p></div>",
+    "questions": [
+      {
+        "n": 191,
+        "q": "Based on all three documents, what total upfront fee must Verve Diagnostics pay for its requested license?",
+        "options": [
+          "$350,000",
+          "$280,000",
+          "$336,000",
+          "$562,500"
+        ],
+        "answer": "A",
+        "translation": "Dựa trên cả ba tài liệu, Verve Diagnostics phải trả tổng phí trả trước bao nhiêu cho giấy phép đã đề nghị? — 350.000 đô la.",
+        "explanation": "Verve chọn Tier 2 (EU) có phí trả trước gốc $280,000 và yêu cầu độc quyền (Exclusivity: Yes), nhưng doanh số dự kiến năm 3 chỉ đạt $7.5M (thấp hơn ngưỡng miễn trừ $10.0M). Do đó phải cộng thêm phụ phí 25%: $280,000 + (25% × $280,000 = $70,000) = $350,000.",
+        "vocab": [
+          ["upfront fee", "n. phr.", "phí trả trước một lần khi ký cấp phép"],
+          ["running royalty", "n. phr.", "tiền bản quyền định kỳ theo doanh số"],
+          ["waiver threshold", "n. phr.", "ngưỡng điều kiện được miễn phí"]
+        ]
+      },
+      {
+        "n": 192,
+        "q": "If Verve Diagnostics declines to add the next-generation coating patent in January 2028, what will its running royalty rate become?",
+        "options": [
+          "4.0% of net sales",
+          "3.5% of net sales",
+          "2.5% of net sales",
+          "3.0% of net sales"
+        ],
+        "answer": "D",
+        "translation": "Nếu Verve Diagnostics từ chối bổ sung bằng sáng chế lớp phủ thế hệ mới vào tháng 1 năm 2028, tỷ lệ tiền bản quyền định kỳ của hãng sẽ trở thành bao nhiêu? — 3,0% doanh thu thuần.",
+        "explanation": "Tier 2 có tỷ lệ bản quyền ban đầu là 3,5% (Tài liệu 1). Khi sáng chế #881 hết hạn vào tháng 1/2028 (Tài liệu 3) mà không được thay thế, tỷ lệ giảm 0,5 điểm phần trăm (\"decreases by 0.5 percentage points\"): 3,5% − 0,5% = 3,0%.",
+        "vocab": [
+          ["statutory expiration", "n. phr.", "thời điểm hết hạn bảo hộ theo luật định"],
+          ["percentage point", "n. phr.", "điểm phần trăm"],
+          ["designated", "adj.", "được chỉ định"]
+        ]
+      },
+      {
+        "n": 193,
+        "q": "Why does Verve Diagnostics fail to qualify for the exclusivity surcharge waiver?",
+        "options": [
+          "It excluded Patent #932 from its diagnostic cartridge application.",
+          "Tier 2 regional licenses are ineligible for field-specific exclusivity.",
+          "Its estimated Year-3 net sales are $2.5 million short of the required benchmark.",
+          "It plans to commercialize products in North America rather than Europe."
+        ],
+        "answer": "C",
+        "translation": "Vì sao Verve Diagnostics không đủ điều kiện được miễn phụ phí độc quyền? — Doanh thu thuần ước tính năm thứ 3 của công ty thấp hơn mức chuẩn yêu cầu 2,5 triệu đô la.",
+        "explanation": "Tài liệu 1 yêu cầu cam kết doanh thu thuần tối thiểu 10,0 triệu đô la/năm vào năm thứ 3 để được miễn phụ phí 25%, nhưng đơn của Verve (Tài liệu 2) chỉ dự kiến 7,5 triệu đô la — thiếu 2,5 triệu đô la.",
+        "vocab": [
+          ["field-specific", "adj.", "giới hạn theo lĩnh vực ứng dụng cụ thể"],
+          ["benchmark", "n.", "mức chuẩn yêu cầu"],
+          ["commercialize", "v.", "thương mại hóa"]
+        ]
+      },
+      {
+        "n": 194,
+        "q": "Under Verve Diagnostics' selected tier, what is the lowest annual royalty payment required regardless of lower initial sales?",
+        "options": [
+          "$225,000",
+          "$60,000",
+          "$140,000",
+          "$280,000"
+        ],
+        "answer": "C",
+        "translation": "Theo gói khu vực mà Verve Diagnostics đã chọn, khoản thanh toán bản quyền tối thiểu hằng năm là bao nhiêu bất kể doanh số ban đầu thấp hơn? — 140.000 đô la.",
+        "explanation": "Đối chiếu Tài liệu 2 (chọn Tier 2 — European Union) với bảng ở Tài liệu 1, cột Annual Minimum của Tier 2 là $140,000.",
+        "vocab": [
+          ["annual minimum", "n. phr.", "mức tối thiểu hằng năm"],
+          ["net sales", "n. phr.", "doanh thu thuần"],
+          ["tier", "n.", "cấp bậc, hạng mức"]
+        ]
+      },
+      {
+        "n": 195,
+        "q": "What can be inferred about Helix BioMaterials' patent strategy from Document 3?",
+        "options": [
+          "It plans to lower Tier 3 global royalty rates below 2.5 percent next year.",
+          "It is actively developing or filing follow-on intellectual property to extend portfolio revenue.",
+          "It intends to revoke Verve's exclusivity if sales remain under $10 million.",
+          "It has already abandoned Patent #904 across European jurisdictions."
+        ],
+        "answer": "B",
+        "translation": "Có thể suy ra điều gì về chiến lược sáng chế của Helix BioMaterials từ Tài liệu 3? — Công ty đang tích cực phát triển hoặc đăng ký tài sản trí tuệ kế tiếp để duy trì nguồn thu danh mục.",
+        "explanation": "Bà Tan đề cập tới \"our next-generation coating patent\" sẽ sẵn sàng vào thời điểm sáng chế #881 hết hạn tháng 1/2028 để thay thế nhằm giữ nguyên mức bản quyền, cho thấy Helix chủ động chuẩn bị sáng chế kế nhiệm để bảo vệ doanh thu bản quyền.",
+        "vocab": [
+          ["follow-on", "adj.", "kế tiếp, nối tiếp"],
+          ["next-generation", "adj.", "thế hệ tiếp theo"],
+          ["accordance", "n.", "sự phù hợp theo (quy định)"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 196-200 refer to the following policy notice, compliance table, and e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">Document 1: 2026 Tier-1 Supplier ESG Verification Policy</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">GLOBAL APPAREL &amp; TEXTILES CORP. — PROCUREMENT MANDATE<br>To maintain \"Approved\" supplier standing for Q3 purchase orders, every Tier-1 supplier must satisfy three criteria by 30 June: (1) at least 40% verified renewable electricity share; (2) a completed third-party ISO 14064 greenhouse-gas audit; and (3) zero open corrective labor findings. Suppliers failing exactly one criterion enter a 90-day remediation window capped at 50% of baseline order volume. Suppliers failing two or more criteria are placed on immediate order suspension.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 2: Q2 Supplier Compliance Status (as of 15 June)</p><hr class=\"my-2 border-neutral-300\"><table class=\"mt-2 w-full text-left\"><tr><th>Supplier</th><th>Renewable Share</th><th>ISO 14064 Audit</th><th>Open Labor Findings</th><th>Annual Spend</th></tr><tr><td>Arden Mills</td><td>46%</td><td>Completed</td><td>0</td><td>$8.2M</td></tr><tr><td>Bosphorus Dyeing</td><td>32%</td><td>Completed</td><td>1</td><td>$6.4M</td></tr><tr><td>Castellon Weaving</td><td>51%</td><td>Pending</td><td>0</td><td>$5.1M</td></tr><tr><td>Delta Yarns</td><td>28%</td><td>Pending</td><td>2</td><td>$4.7M</td></tr></table><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold text-center text-base\">Document 3: E-mail Update</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">From: Marcus Weber, Chief Procurement Officer<br>To: Priya Nair, ESG Audit Lead<br>Date: 29 June | Subject: Pre-deadline compliance updates</p><p class=\"mt-2\">Ahead of tomorrow's cutoff, Bosphorus Dyeing uploaded a verified ten-year solar power purchase agreement raising its renewable share to 48%, along with third-party auditor sign-off closing its sole open labor finding. Conversely, Castellon Weaving notified us that its external verifier postponed its ISO 14064 site visit until 18 July, while Delta Yarns has failed to respond to both our May and June reminders. Please update Q3 allocation limits accordingly.</p></div>",
+    "questions": [
+      {
+        "n": 196,
+        "q": "Which supplier improved its status from facing suspension on 15 June to qualifying as Approved by 30 June?",
+        "options": [
+          "Bosphorus Dyeing",
+          "Castellon Weaving",
+          "Arden Mills",
+          "Delta Yarns"
+        ],
+        "answer": "A",
+        "translation": "Nhà cung cấp nào đã cải thiện trạng thái từ nguy cơ bị đình chỉ vào ngày 15 tháng 6 lên đủ điều kiện Approved vào ngày 30 tháng 6? — Bosphorus Dyeing.",
+        "explanation": "Vào 15/6 (Tài liệu 2), Bosphorus Dyeing trượt 2 tiêu chí (điện tái tạo 32% &lt; 40% và còn 1 tồn đọng lao động), đáng bị đình chỉ ngay theo Tài liệu 1. Tuy nhiên đến 29/6 (Tài liệu 3), họ đã nâng tỷ lệ lên 48% và đóng xong tồn đọng duy nhất, đáp ứng đủ cả 3 tiêu chí.",
+        "vocab": [
+          ["standing", "n.", "vị thế/trạng thái công nhận"],
+          ["corrective finding", "n. phr.", "phát hiện cần khắc phục (trong kiểm toán)"],
+          ["cutoff", "n.", "thời hạn chốt"]
+        ]
+      },
+      {
+        "n": 197,
+        "q": "What Q3 restriction will apply to Castellon Weaving?",
+        "options": [
+          "It will retain unrestricted Approved status because its verifier caused the delay.",
+          "It will face immediate order suspension until its solar power agreement is signed.",
+          "Its purchase orders will be limited to half of its baseline volume during a 90-day remediation period.",
+          "Its annual spend will be reallocated entirely to Delta Yarns."
+        ],
+        "answer": "C",
+        "translation": "Hạn chế nào trong Quý 3 sẽ áp dụng đối với Castellon Weaving? — Đơn đặt hàng của công ty sẽ bị giới hạn tối đa ở mức một nửa sản lượng cơ sở trong giai đoạn khắc phục 90 ngày.",
+        "explanation": "Castellon Weaving đạt 51% điện tái tạo và có 0 tồn đọng lao động, nhưng kiểm toán ISO 14064 bị lùi sang 18/7 (trễ hạn 30/6), nên chỉ trượt đúng 1 tiêu chí. Theo Tài liệu 1, nhà cung cấp trượt đúng 1 tiêu chí bị đưa vào lộ trình khắc phục 90 ngày với trần 50% sản lượng đơn hàng cơ sở.",
+        "vocab": [
+          ["remediation window", "n. phr.", "khoảng thời gian khắc phục"],
+          ["baseline volume", "n. phr.", "sản lượng cơ sở tham chiếu"],
+          ["postpone", "v.", "hoãn lại, dời lịch"]
+        ]
+      },
+      {
+        "n": 198,
+        "q": "How many of the three policy criteria did Delta Yarns fail to meet by the deadline?",
+        "options": [
+          "All three criteria",
+          "Two criteria",
+          "One criterion",
+          "None of the criteria"
+        ],
+        "answer": "A",
+        "translation": "Delta Yarns không đạt bao nhiêu trong ba tiêu chí chính sách tính đến hạn chót? — Cả ba tiêu chí.",
+        "explanation": "Trong Tài liệu 2, Delta Yarns chỉ đạt 28% điện tái tạo (&lt;40%), kiểm toán ISO 14064 đang Pending và có 2 tồn đọng lao động. Tài liệu 3 xác nhận họ không phản hồi cả hai lần nhắc tháng 5 và tháng 6, nên trượt cả ba tiêu chí.",
+        "vocab": [
+          ["order suspension", "n. phr.", "việc đình chỉ/tạm ngừng đặt hàng"],
+          ["allocation limit", "n. phr.", "hạn mức phân bổ đơn hàng"],
+          ["unresponsive", "adj.", "không phản hồi"]
+        ]
+      },
+      {
+        "n": 199,
+        "q": "Based on all three documents, what is the combined annual spend of the suppliers that qualify for unrestricted Approved status on 30 June?",
+        "options": [
+          "$8.2M",
+          "$13.3M",
+          "$19.7M",
+          "$14.6M"
+        ],
+        "answer": "D",
+        "translation": "Dựa trên cả ba tài liệu, tổng chi tiêu hằng năm của các nhà cung cấp đủ điều kiện đạt trạng thái Approved không hạn chế vào ngày 30 tháng 6 là bao nhiêu? — 14,6 triệu đô la.",
+        "explanation": "Hai nhà cung cấp đạt đủ cả ba tiêu chí vào ngày 30/6 là Arden Mills ($8.2M) và Bosphorus Dyeing ($6.4M, sau khi hoàn tất cập nhật ở Tài liệu 3). Tổng chi tiêu hằng năm của hai đơn vị này là $8.2M + $6.4M = $14.6M.",
+        "vocab": [
+          ["annual spend", "n. phr.", "tổng giá trị chi tiêu/mua hàng hằng năm"],
+          ["unrestricted", "adj.", "không bị hạn chế"],
+          ["qualify for", "phr. v.", "đủ điều kiện đạt được"]
+        ]
+      },
+      {
+        "n": 200,
+        "q": "What can be inferred from Mr. Weber's note about Castellon Weaving?",
+        "options": [
+          "Castellon Weaving intends to challenge its open labor finding in July.",
+          "External scheduling delays do not exempt a supplier from the 30 June policy cutoff.",
+          "Priya Nair will conduct Castellon's ISO 14064 audit internally before 18 July.",
+          "Castellon's renewable electricity share fell below 40 percent in late June."
+        ],
+        "answer": "B",
+        "translation": "Có thể suy ra điều gì từ ghi chú của ông Weber về Castellon Weaving? — Sự chậm trễ lịch trình từ bên thứ ba không giúp nhà cung cấp được miễn trừ hạn chót 30 tháng 6.",
+        "explanation": "Dù lý do trễ hạn là đơn vị kiểm chứng bên ngoài dời lịch khảo sát sang 18/7, ông Weber vẫn yêu cầu bà Nair cập nhật hạn mức phân bổ Quý 3 (\"update Q3 allocation limits accordingly\"), ngụ ý quy định hạn chót 30/6 vẫn được áp dụng nghiêm ngặt không ngoại lệ.",
+        "vocab": [
+          ["exempt", "v.", "miễn trừ"],
+          ["site visit", "n. phr.", "chuyến khảo sát/kiểm tra thực địa"],
+          ["accordingly", "adv.", "tương ứng theo đó"]
+        ]
+      }
+    ]
+  }
+]

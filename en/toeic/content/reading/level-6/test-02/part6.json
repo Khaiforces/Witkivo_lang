@@ -1,0 +1,254 @@
+[
+  {
+    "passageTitle": "Questions 131-134 refer to the following memorandum:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">MEMORANDUM</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Subsidiary Managing Directors &amp; Board Secretaries<br>From: Office of Corporate Governance<br>Re: Post-Merger Integration of Audit Charters</p><p class=\"mt-2\">Following the legal completion of our acquisition of Nordhavn Logistics Group, the parent board has initiated a ninety-day program to <strong>[131]</strong> governance and risk-reporting standards across all newly acquired entities. While Nordhavn previously maintained autonomous regional boards, those bodies will now transition into advisory committees accountable to the central Audit and Risk Committee. <strong>[132]</strong> Effective 1 April, the board charter requires that every quarterly internal audit summary <strong>[133]</strong> directly to the group chief audit executive rather than to local commercial directors. <strong>[134]</strong> the administrative adjustments required during this transitional quarter, unified oversight is expected to eliminate duplicate compliance filings and strengthen capital allocation discipline across the combined enterprise.</p></div>",
+    "questions": [
+      {
+        "n": 131,
+        "q": "Select the best answer to complete blank [131].",
+        "options": ["subordinate", "proliferate", "circumvent", "harmonize"],
+        "answer": "D",
+        "translation": "Sau khi hoàn tất pháp lý thương vụ mua lại Tập đoàn Nordhavn Logistics, hội đồng quản trị công ty mẹ đã khởi động chương trình chín mươi ngày nhằm đồng bộ hóa các tiêu chuẩn quản trị và báo cáo rủi ro trên toàn bộ các đơn vị mới sáp nhập.",
+        "explanation": "Động từ \"harmonize\" nghĩa là hài hòa hóa, đồng bộ hóa các tiêu chuẩn giữa công ty mẹ và công ty mới mua lại, khớp với cụm \"unified oversight\" ở cuối đoạn. \"proliferate\" (nhân rộng nhanh), \"circumvent\" (lách quy định) và \"subordinate\" (đặt dưới quyền) không hợp nghĩa chuẩn hóa tiêu chuẩn.",
+        "vocab": [
+          ["harmonize", "v.", "đồng bộ hóa, hài hòa hóa"],
+          ["autonomous", "adj.", "tự chủ, độc lập"],
+          ["subsidiary", "n.", "công ty con"]
+        ]
+      },
+      {
+        "n": 132,
+        "q": "Select the sentence that best completes blank [132].",
+        "options": [
+          "This structural shift ensures that internal control evaluations remain insulated from regional revenue pressures.",
+          "Consequently, Nordhavn's former shareholders voted last month to reject the proposed acquisition terms.",
+          "In addition, regional sales representatives will receive revised commission schedules at the end of the fiscal year.",
+          "Before the merger closed, the parent company had already divested all of its maritime freight subsidiaries."
+        ],
+        "answer": "A",
+        "translation": "Sự thay đổi cơ cấu này đảm bảo rằng các đánh giá kiểm soát nội bộ luôn được tách biệt khỏi áp lực doanh thu tại khu vực.",
+        "explanation": "Câu trước nói các hội đồng khu vực sẽ chuyển thành ủy ban tư vấn trực thuộc Ủy ban Kiểm toán và Rủi ro trung ương; câu sau nêu báo cáo kiểm toán quý phải gửi thẳng cho giám đốc kiểm toán tập đoàn thay vì giám đốc thương mại địa phương. Phương án \"This structural shift ensures that internal control evaluations remain insulated from regional revenue pressures.\" nối trực tiếp hai ý này về tính độc lập của kiểm soát nội bộ.",
+        "vocab": [
+          ["structural shift", "n. phr.", "sự chuyển dịch về cơ cấu"],
+          ["insulated from", "adj. phr.", "được tách biệt/bảo vệ khỏi"],
+          ["internal control", "n. phr.", "kiểm soát nội bộ"]
+        ]
+      },
+      {
+        "n": 133,
+        "q": "Select the best answer to complete blank [133].",
+        "options": ["is transmitted", "transmitting", "was transmitted", "be transmitted"],
+        "answer": "D",
+        "translation": "Có hiệu lực từ ngày 1 tháng 4, điều lệ hội đồng quản trị quy định rằng mọi bản tóm tắt kiểm toán nội bộ hằng quý phải được chuyển trực tiếp tới giám đốc điều hành kiểm toán tập đoàn.",
+        "explanation": "Sau động từ \"requires that\", văn phong quản trị trang trọng sử dụng thức giả định bị động \"be + V3/ed\", tức \"be transmitted\". Các dạng chia thì \"is transmitted\", \"was transmitted\" hay phân từ \"transmitting\" đều sai ngữ pháp.",
+        "vocab": [
+          ["board charter", "n. phr.", "điều lệ hội đồng quản trị"],
+          ["transmit", "v.", "chuyển giao, truyền đạt"],
+          ["accountable to", "adj. phr.", "chịu trách nhiệm giải trình trước"]
+        ]
+      },
+      {
+        "n": 134,
+        "q": "Select the best answer to complete blank [134].",
+        "options": ["Provided that", "Whereas", "Inasmuch as", "Notwithstanding"],
+        "answer": "D",
+        "translation": "Bất chấp những điều chỉnh hành chính cần thiết trong quý chuyển tiếp này, sự giám sát thống nhất được kỳ vọng sẽ loại bỏ các hồ sơ tuân thủ trùng lặp và tăng cường kỷ luật phân bổ vốn trên toàn doanh nghiệp hợp nhất.",
+        "explanation": "Theo sau chỗ trống là cụm danh từ \"the administrative adjustments required...\", nên cần giới từ nhượng bộ \"Notwithstanding\" (bất chấp). \"Provided that\", \"Whereas\" và \"Inasmuch as\" đều là liên từ cần một mệnh đề đầy đủ.",
+        "vocab": [
+          ["transitional", "adj.", "mang tính chuyển tiếp"],
+          ["compliance filing", "n. phr.", "hồ sơ báo cáo tuân thủ"],
+          ["capital allocation", "n. phr.", "phân bổ nguồn vốn"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 135-138 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">PORT OF ANTWERP-ZEEBRUGGE — TERMINAL ADVISORY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Effective 15 May, the Eastern Container Terminal will introduce an automated dynamic berth-allocation system specifically designed to <strong>[135]</strong> vessel anchorage wait times during peak transatlantic container arrivals. Under the revised operating schedule, ocean carriers must electronically transmit confirmed stowage plans and hazardous-cargo manifests at least seventy-two hours prior to pilot boarding. <strong>[136]</strong> Carriers that fail to upload accurate container weights within the mandated submission window will forfeit their priority berthing slot and incur standard quay demurrage charges. <strong>[137]</strong>, vessels delayed solely by verified North Sea gale warnings will remain exempt from penalty fees, <strong>[138]</strong> the vessel master notifies harbor control before entering the outer approach channel. Terminal dispatchers will issue updated berth confirmations twice daily via the Port Community Portal.</p></div>",
+    "questions": [
+      {
+        "n": 135,
+        "q": "Select the best answer to complete blank [135].",
+        "options": ["curtail", "exacerbate", "substantiate", "protract"],
+        "answer": "A",
+        "translation": "Kể từ ngày 15 tháng 5, Bến Container Phía Đông sẽ áp dụng hệ thống phân bổ cầu bến linh hoạt được thiết kế nhằm cắt giảm thời gian tàu phải neo đậu chờ đợi trong các đợt tàu xuyên Đại Tây Dương cập cảng cao điểm.",
+        "explanation": "Động từ \"curtail\" nghĩa là cắt giảm, rút ngắn (thời gian chờ đợi tại khu neo đậu). \"exacerbate\" (làm trầm trọng thêm) và \"protract\" (kéo dài thêm) trái mục tiêu hệ thống, còn \"substantiate\" (chứng minh bằng chứng cứ) sai nghĩa.",
+        "vocab": [
+          ["berth allocation", "n. phr.", "phân bổ cầu bến"],
+          ["anchorage", "n.", "khu vực neo đậu tàu"],
+          ["curtail", "v.", "cắt giảm, rút ngắn"]
+        ]
+      },
+      {
+        "n": 136,
+        "q": "Select the sentence that best completes blank [136].",
+        "options": [
+          "By contrast, bulk grain shipments are still cleared manually at the southern river quay.",
+          "Consequently, tugboat operators have requested a ten-percent increase in nocturnal pilotage tariffs.",
+          "Early submission allows crane planners to sequence unloading bays before the ship reaches the breakwater.",
+          "Once discharged, empty containers are routinely transferred to inland barge depots along the Rhine."
+        ],
+        "answer": "C",
+        "translation": "Việc nộp sớm cho phép nhân viên lập kế hoạch cần trục sắp xếp thứ tự các khoang dỡ hàng trước khi tàu tới đê chắn sóng.",
+        "explanation": "Câu trước yêu cầu các hãng tàu gửi sơ đồ xếp hàng (stowage plans) ít nhất 72 giờ trước khi hoa tiêu lên tàu; câu sau nêu chế tài nếu không tải lên dữ liệu chính xác đúng hạn. Phương án \"Early submission allows crane planners to sequence unloading bays before the ship reaches the breakwater.\" giải thích lý do nghiệp vụ cho yêu cầu nộp sớm ở câu trước.",
+        "vocab": [
+          ["stowage plan", "n. phr.", "sơ đồ xếp hàng trên tàu"],
+          ["breakwater", "n.", "đê chắn sóng"],
+          ["forfeit", "v.", "bị mất quyền, bị tước bỏ"]
+        ]
+      },
+      {
+        "n": 137,
+        "q": "Select the best answer to complete blank [137].",
+        "options": ["Consequently", "Conversely", "Moreover", "Accordingly"],
+        "answer": "B",
+        "translation": "Ngược lại, những tàu bị chậm trễ thuần túy do cảnh báo gió bão đã được xác minh trên Biển Bắc sẽ tiếp tục được miễn phí phạt.",
+        "explanation": "Câu trước nêu trường hợp hãng tàu bị tước quyền ưu tiên cầu bến và chịu phí lưu bãi (demurrage) nếu không nộp đúng hạn; câu này nêu trường hợp ngoại lệ được miễn phí phạt do thời tiết xấu. Trạng từ liên kết chỉ sự đối lập \"Conversely\" (Ngược lại) là phù hợp nhất.",
+        "vocab": [
+          ["demurrage", "n.", "phí lưu tàu/lưu container quá hạn"],
+          ["exempt from", "adj. phr.", "được miễn khỏi"],
+          ["gale warning", "n. phr.", "cảnh báo gió bão cấp mạnh"]
+        ]
+      },
+      {
+        "n": 138,
+        "q": "Select the best answer to complete blank [138].",
+        "options": ["unless", "whereas", "provided that", "even though"],
+        "answer": "C",
+        "translation": "Các tàu đó sẽ tiếp tục được miễn phí phạt, với điều kiện thuyền trưởng thông báo cho trạm kiểm soát cảng trước khi tàu đi vào luồng tiếp cận ngoài.",
+        "explanation": "Mệnh đề sau nêu điều kiện bắt buộc để tàu được hưởng miễn trừ phí phạt do bão, nên liên từ \"provided that\" (với điều kiện là) đúng ngữ nghĩa. \"unless\" đảo ngược điều kiện, \"whereas\" chỉ tương phản và \"even though\" chỉ nhượng bộ.",
+        "vocab": [
+          ["approach channel", "n. phr.", "luồng tiếp cận cảng"],
+          ["penalty fee", "n. phr.", "phí phạt"],
+          ["harbor control", "n. phr.", "trạm kiểm soát giao thông cảng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 139-142 refer to the following excerpt from an annual sustainability report:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">2026 ESG &amp; DECARBONIZATION ASSURANCE SUMMARY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Over the past fiscal year, Meridien Industrial Holdings reduced its direct Scope 1 and Scope 2 operational emissions by 28 percent against the 2021 baseline. This contraction was achieved primarily through two fifteen-year power purchase agreements that now supply 74 percent of our European manufacturing plants with certified wind electricity. <strong>[139]</strong>, total enterprise emissions remained heavily concentrated in upstream Scope 3 raw-material extraction and maritime transport. External auditors <strong>[140]</strong> twenty-four Tier 1 smelters and discovered significant methodological discrepancies in how regional suppliers calculated embodied carbon. Had those facilities adopted unified emissions-accounting software earlier, the group's consolidated inventory <strong>[141]</strong> far fewer restatements this spring. <strong>[142]</strong> In response, the Sustainability Committee has mandated third-party verification for all suppliers representing more than one percent of annual procurement spend.</p></div>",
+    "questions": [
+      {
+        "n": 139,
+        "q": "Select the best answer to complete blank [139].",
+        "options": ["Furthermore", "Similarly", "Consequently", "Nevertheless"],
+        "answer": "D",
+        "translation": "Tuy nhiên, tổng phát thải của toàn doanh nghiệp vẫn tập trung phần lớn ở Phạm vi 3 thượng nguồn từ khai thác nguyên liệu thô và vận tải hàng hải.",
+        "explanation": "Hai câu đầu nêu thành tựu giảm 28% phát thải trực tiếp Phạm vi 1 và 2 nhờ hợp đồng mua điện gió; câu chứa chỗ trống chuyển sang thực tế đáng lo ngại rằng tổng phát thải vẫn dồn nặng ở Phạm vi 3. Do đó cần từ nối tương phản \"Nevertheless\" (Tuy nhiên).",
+        "vocab": [
+          ["power purchase agreement", "n. phr.", "hợp đồng mua bán điện trực tiếp (PPA)"],
+          ["upstream", "adj.", "thuộc khâu thượng nguồn chuỗi cung ứng"],
+          ["baseline", "n.", "mốc cơ sở tham chiếu"]
+        ]
+      },
+      {
+        "n": 140,
+        "q": "Select the best answer to complete blank [140].",
+        "options": ["sampling", "sampled", "had sampled", "were sampled"],
+        "answer": "B",
+        "translation": "Các kiểm toán viên bên ngoài đã lấy mẫu kiểm tra hai mươi bốn nhà máy luyện kim Cấp 1 và phát hiện những sai lệch phương pháp luận đáng kể trong cách các nhà cung cấp khu vực tính toán hàm lượng cacbon tích hợp.",
+        "explanation": "Chủ ngữ \"External auditors\" thực hiện hai hành động song song trong quá khứ được nối bởi \"and\": \"... sampled twenty-four Tier 1 smelters and discovered ...\". Do \"discovered\" chia quá khứ đơn, động từ ở chỗ trống cũng chia quá khứ đơn chủ động là \"sampled\".",
+        "vocab": [
+          ["discrepancy", "n.", "sự sai lệch, không nhất quán"],
+          ["methodological", "adj.", "thuộc về phương pháp luận"],
+          ["embodied carbon", "n. phr.", "hàm lượng cacbon tích hợp trong sản phẩm"]
+        ]
+      },
+      {
+        "n": 141,
+        "q": "Select the best answer to complete blank [141].",
+        "options": ["requires", "will require", "would have required", "had required"],
+        "answer": "C",
+        "translation": "Nếu các cơ sở đó áp dụng phần mềm hạch toán phát thải thống nhất sớm hơn, danh mục kiểm kê hợp nhất của tập đoàn đã cần ít lần điều chỉnh lại số liệu hơn nhiều vào mùa xuân này.",
+        "explanation": "Câu bắt đầu bằng đảo ngữ điều kiện loại 3 \"Had those facilities adopted ... earlier\" (nếu trước đó đã áp dụng), nên mệnh đề chính diễn tả hệ quả giả định trái với thực tế đã diễn ra mùa xuân này cần \"would have required\".",
+        "vocab": [
+          ["consolidated inventory", "n. phr.", "danh mục kiểm kê hợp nhất"],
+          ["restatement", "n.", "việc điều chỉnh/lập lại số liệu báo cáo"],
+          ["emissions-accounting", "n./adj.", "hạch toán phát thải"]
+        ]
+      },
+      {
+        "n": 142,
+        "q": "Select the sentence that best completes blank [142].",
+        "options": [
+          "By contrast, residential rooftop installations exceeded our domestic energy subsidiary's quarterly installation targets.",
+          "Without standardized audit trails, year-over-year comparisons across supply tiers remain statistically unreliable.",
+          "Several European municipalities have also lowered port fees for vessels powered by liquefied natural gas.",
+          "As a result, the chief financial officer declined to renew the group's short-term revolving credit facility."
+        ],
+        "answer": "B",
+        "translation": "Nếu thiếu dấu vết kiểm toán được chuẩn hóa, các phép so sánh qua từng năm giữa các tầng nhà cung cấp vẫn không đáng tin cậy về mặt thống kê.",
+        "explanation": "Câu trước đề cập việc thiếu phần mềm thống nhất gây nhiều lần điều chỉnh lại số liệu; câu sau nêu giải pháp \"In response, the Sustainability Committee has mandated third-party verification...\". Phương án \"Without standardized audit trails, year-over-year comparisons across supply tiers remain statistically unreliable.\" chốt lại hệ quả của vấn đề và dẫn trực tiếp sang quyết định bắt buộc kiểm chứng bên thứ ba.",
+        "vocab": [
+          ["audit trail", "n. phr.", "dấu vết/hồ sơ kiểm toán"],
+          ["supply tier", "n. phr.", "tầng nhà cung cấp"],
+          ["third-party verification", "n. phr.", "sự kiểm chứng bởi bên thứ ba"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 143-146 refer to the following letter:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">LEGAL &amp; LICENSING ADVISORY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Dear Mr. Lindqvist,</p><p class=\"mt-2\">Pursuant to Clause 9.4 of the Cross-Licensing Agreement dated 14 August 2024, our client, Kestrel Photonics Ltd., hereby gives formal notice of its intent to conduct a routine royalty audit of your subsidiary's European sales ledger. Under the agreement, Kestrel is entitled to appoint an independent accounting firm to inspect records once per calendar year, <strong>[143]</strong> the selected examiner executes a standard non-disclosure undertaking prior to accessing proprietary pricing data. <strong>[144]</strong></p><p class=\"mt-2\">Should the inspection reveal an underpayment exceeding five percent of royalties due for any quarter, your company shall <strong>[145]</strong> the shortfall together with accrued statutory interest within thirty days. Furthermore, Clause 9.6 stipulates that the reasonable cost of the audit <strong>[146]</strong> by the licensee whenever such a material discrepancy is substantiated. Please confirm your availability during the week of 18 May so that audit logistics may be finalized.</p><p class=\"mt-2\">Sincerely,<br>Hannah Gallagher, Senior IP Counsel</p></div>",
+    "questions": [
+      {
+        "n": 143,
+        "q": "Select the best answer to complete blank [143].",
+        "options": ["lest", "provided that", "whereas", "notwithstanding"],
+        "answer": "B",
+        "translation": "Theo thỏa thuận, Kestrel có quyền chỉ định một công ty kế toán độc lập kiểm tra sổ sách mỗi năm dương lịch một lần, với điều kiện đơn vị kiểm tra được chọn ký cam kết bảo mật tiêu chuẩn trước khi tiếp cận dữ liệu giá độc quyền.",
+        "explanation": "Mệnh đề sau đặt ra điều kiện tiên quyết (ký cam kết bảo mật) để Kestrel được thực hiện quyền kiểm tra sổ sách, nên dùng liên từ điều kiện \"provided that\". \"lest\" (vì sợ rằng), \"whereas\" (trong khi) và \"notwithstanding\" (giới từ, không nối mệnh đề) đều không đúng.",
+        "vocab": [
+          ["royalty audit", "n. phr.", "kiểm toán tiền bản quyền"],
+          ["non-disclosure undertaking", "n. phr.", "cam kết bảo mật thông tin"],
+          ["pursuant to", "prep. phr.", "căn cứ theo, chiếu theo"]
+        ]
+      },
+      {
+        "n": 144,
+        "q": "Select the sentence that best completes blank [144].",
+        "options": [
+          "To preserve commercial confidentiality, the auditor will deliver only aggregate variance figures to our client rather than customer-level invoices.",
+          "Because the patent portfolio expired last December, no further royalty payments are scheduled for the upcoming fiscal year.",
+          "Meanwhile, Kestrel Photonics plans to relocate its semiconductor fabrication facility from Dublin to Frankfurt next autumn.",
+          "For that reason, both parties agreed to terminate the distribution partnership without seeking external legal counsel."
+        ],
+        "answer": "A",
+        "translation": "Nhằm bảo toàn tính bảo mật thương mại, kiểm toán viên sẽ chỉ chuyển các số liệu chênh lệch tổng hợp cho khách hàng của chúng tôi chứ không gửi hóa đơn chi tiết từng khách hàng.",
+        "explanation": "Câu trước vừa nhắc tới việc đơn vị kiểm toán ký cam kết bảo mật trước khi tiếp cận dữ liệu giá độc quyền. Phương án \"To preserve commercial confidentiality, the auditor will deliver only aggregate variance figures to our client rather than customer-level invoices.\" cụ thể hóa cơ chế bảo mật đó và giữ đúng mạch thư thông báo kiểm toán.",
+        "vocab": [
+          ["commercial confidentiality", "n. phr.", "tính bảo mật thương mại"],
+          ["aggregate", "adj.", "tổng hợp, gộp chung"],
+          ["variance", "n.", "mức chênh lệch, sai biệt"]
+        ]
+      },
+      {
+        "n": 145,
+        "q": "Select the best answer to complete blank [145].",
+        "options": ["remit", "forfeit", "waive", "defer"],
+        "answer": "A",
+        "translation": "Nếu cuộc kiểm tra phát hiện khoản thanh toán thiếu vượt quá năm phần trăm tiền bản quyền phải trả cho bất kỳ quý nào, công ty của ông phải chuyển trả phần thiếu hụt cùng với tiền lãi luật định phát sinh trong vòng ba mươi ngày.",
+        "explanation": "Động từ tài chính - pháp lý \"remit\" mang nghĩa chuyển tiền, thanh toán khoản tiền còn nợ (\"remit the shortfall\"). \"forfeit\" (tịch thu/mất quyền), \"waive\" (miễn trừ) và \"defer\" (trì hoãn) đều trái nghĩa yêu cầu thanh toán trong 30 ngày.",
+        "vocab": [
+          ["underpayment", "n.", "khoản thanh toán thiếu"],
+          ["remit", "v.", "chuyển trả, thanh toán"],
+          ["statutory interest", "n. phr.", "lãi suất theo luật định"]
+        ]
+      },
+      {
+        "n": 146,
+        "q": "Select the best answer to complete blank [146].",
+        "options": ["is borne", "has borne", "be borne", "bearing"],
+        "answer": "C",
+        "translation": "Hơn nữa, Điều khoản 9.6 quy định rằng chi phí hợp lý của cuộc kiểm toán phải do bên được cấp phép chi trả bất cứ khi nào một sai lệch trọng yếu như vậy được chứng minh.",
+        "explanation": "Động từ \"stipulates that\" đòi hỏi mệnh đề phụ ở thức giả định (mandative subjunctive) dạng bị động: \"be borne\" (chi phí được gánh chịu bởi bên được cấp phép). Các lựa chọn chia thì \"is borne\", \"has borne\" và phân từ \"bearing\" đều không đúng chuẩn giả định cách.",
+        "vocab": [
+          ["stipulate", "v.", "quy định rõ trong hợp đồng"],
+          ["licensee", "n.", "bên được cấp phép"],
+          ["material discrepancy", "n. phr.", "sai lệch trọng yếu"]
+        ]
+      }
+    ]
+  }
+]

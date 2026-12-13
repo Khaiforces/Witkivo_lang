@@ -15,3 +15,16 @@ wrangler.jsonc
 .env
 .env.*
 en/toeic/voice-samples.html
+en/toeic/data/mock_tests_data.js
+en/toeic/listening/level-1
+en/toeic/listening/level-2
+en/toeic/listening/level-3
+en/toeic/listening/level-4
+en/toeic/listening/level-5
+en/toeic/listening/level-6
+en/toeic/reading/level-1
+en/toeic/reading/level-2
+en/toeic/reading/level-3
+en/toeic/reading/level-4
+en/toeic/reading/level-5
+en/toeic/reading/level-6

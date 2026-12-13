@@ -1,0 +1,392 @@
+[
+  {
+    "n": 101,
+    "q": "Had the credit committee _______ the counterparty's liquidity covenants earlier, the bank would have averted substantial exposure during the bond sell-off.",
+    "options": ["tightened", "tightening", "tighten", "to tighten"],
+    "answer": "A",
+    "translation": "Nếu ủy ban tín dụng thắt chặt các điều khoản thanh khoản của đối tác sớm hơn, ngân hàng đã có thể tránh được mức độ phơi nhiễm rủi ro lớn trong đợt bán tháo trái phiếu.",
+    "explanation": "Đảo ngữ điều kiện loại 3 có cấu trúc 'Had + S + V3/ed'. Do đó vị trí trống cần quá khứ phân từ 'tightened'. Các dạng phân từ hiện tại, nguyên mẫu hay nguyên mẫu có 'to' đều sai cấu trúc này.",
+    "vocab": [
+      ["covenant", "n.", "điều khoản cam kết (tài chính)"],
+      ["avert", "v.", "ngăn chặn, tránh khỏi"],
+      ["exposure", "n.", "mức độ phơi nhiễm rủi ro"]
+    ]
+  },
+  {
+    "n": 102,
+    "q": "Not only _______ the clinical trial dossier omit two stability tables, but it also failed to document the calibration methodology for the assay.",
+    "options": ["was", "did", "had", "would"],
+    "answer": "B",
+    "translation": "Hồ sơ thử nghiệm lâm sàng không những bỏ sót hai bảng độ ổn định mà còn không ghi chép phương pháp hiệu chuẩn cho phép định lượng.",
+    "explanation": "Khi 'Not only' đứng đầu câu, mệnh đề theo sau đảo trợ động từ lên trước chủ ngữ. Động từ chính 'omit' ở dạng nguyên mẫu và vế sau chia quá khứ đơn 'failed', nên trợ động từ chính xác là 'did'.",
+    "vocab": [
+      ["dossier", "n.", "bộ hồ sơ tài liệu"],
+      ["calibration", "n.", "sự hiệu chuẩn"],
+      ["assay", "n.", "phép thử nghiệm, định lượng"]
+    ]
+  },
+  {
+    "n": 103,
+    "q": "The regulatory affairs director insisted that every batch record from the pilot bioreactor _______ archived in an immutable repository prior to inspection.",
+    "options": ["is", "being", "was", "be"],
+    "answer": "D",
+    "translation": "Giám đốc phụ trách pháp chế quy định kiên quyết rằng mọi hồ sơ lô sản xuất từ lò phản ứng sinh học thử nghiệm phải được lưu trữ trong kho bất biến trước khi thanh tra.",
+    "explanation": "Sau động từ cầu khiến 'insisted that' là cấu trúc giả định cách (mandative subjunctive), dùng động từ nguyên mẫu không 'to' bất kể chủ ngữ số ít hay số nhiều; dạng bị động là 'be archived'.",
+    "vocab": [
+      ["bioreactor", "n.", "lò phản ứng sinh học"],
+      ["immutable", "adj.", "bất biến, không thể sửa đổi"],
+      ["repository", "n.", "kho lưu trữ"]
+    ]
+  },
+  {
+    "n": 104,
+    "q": "_______ initial skepticism from institutional underwriters, the sovereign infrastructure bond was oversubscribed threefold within four hours of bookbuilding.",
+    "options": ["Whereas", "Notwithstanding", "Lest", "Provided that"],
+    "answer": "B",
+    "translation": "Bất chấp sự hoài nghi ban đầu từ các tổ chức bảo lãnh phát hành, trái phiếu hạ tầng chính phủ đã được đăng ký mua vượt mức gấp ba lần chỉ trong bốn giờ mở sổ lệnh.",
+    "explanation": "Chỗ trống đứng trước một cụm danh từ ('initial skepticism...') và mang nghĩa nhượng bộ 'bất chấp', nên chỉ giới từ 'Notwithstanding' phù hợp. Ba liên từ còn lại đều cần theo sau bởi một mệnh đề đầy đủ.",
+    "vocab": [
+      ["underwriter", "n.", "tổ chức bảo lãnh phát hành"],
+      ["oversubscribed", "adj.", "đăng ký mua vượt mức phát hành"],
+      ["bookbuilding", "n.", "quá trình dựng sổ lệnh phát hành"]
+    ]
+  },
+  {
+    "n": 105,
+    "q": "_______ by stringent data-residency mandates across European jurisdictions, the cloud provider constructed two sovereign availability zones in Frankfurt and Dublin.",
+    "options": ["Compelled", "Compelling", "Having compelled", "To compel"],
+    "answer": "A",
+    "translation": "Bị thúc đẩy bởi các quy định nghiêm ngặt về lưu trú dữ liệu tại nhiều khu vực pháp lý ở châu Âu, nhà cung cấp đám mây đã xây dựng hai vùng khả dụng độc lập ở Frankfurt và Dublin.",
+    "explanation": "Đây là rút gọn mệnh đề trạng ngữ mang nghĩa bị động (Because the cloud provider was compelled by...). Lược bỏ liên từ và chủ ngữ, giữ lại quá khứ phân từ 'Compelled'. Các lựa chọn chủ động hoặc chỉ mục đích đều không khớp logic.",
+    "vocab": [
+      ["stringent", "adj.", "nghiêm ngặt, chặt chẽ"],
+      ["jurisdiction", "n.", "khu vực pháp lý, thẩm quyền"],
+      ["sovereign", "adj.", "độc lập, thuộc chủ quyền"]
+    ]
+  },
+  {
+    "n": 106,
+    "q": "The managing partners remain firmly committed to _______ independent governance standards across all advisory mandates involving distressed corporate restructuring.",
+    "options": ["uphold", "be upheld", "upheld", "upholding"],
+    "answer": "D",
+    "translation": "Các đối tác điều hành vẫn kiên định cam kết duy trì các chuẩn mực quản trị độc lập trên mọi nhiệm vụ tư vấn liên quan đến tái cấu trúc doanh nghiệp gặp khó khăn.",
+    "explanation": "Trong cấu trúc 'be committed to + V-ing / N', từ 'to' là giới từ chứ không phải dấu hiệu của động từ nguyên mẫu, nên theo sau phải là danh động từ chủ động 'upholding' (vì phía sau có tân ngữ trực tiếp 'standards').",
+    "vocab": [
+      ["uphold", "v.", "duy trì, bảo vệ (chuẩn mực)"],
+      ["mandate", "n.", "nhiệm vụ ủy thác, hợp đồng tư vấn"],
+      ["distressed", "adj.", "gặp khó khăn tài chính nghiêm trọng"]
+    ]
+  },
+  {
+    "n": 107,
+    "q": "Several cryptographic keys stored on the legacy gateway ought to _______ long before the third-party penetration audit commenced last month.",
+    "options": ["have rotated", "be rotating", "have been rotated", "rotate"],
+    "answer": "C",
+    "translation": "Nhiều khóa mã hóa lưu trên cổng kết nối cũ lẽ ra phải được xoay vòng từ lâu trước khi cuộc kiểm tra xâm nhập của bên thứ ba bắt đầu vào tháng trước.",
+    "explanation": "Cụm 'ought to have + V3/ed' diễn tả việc lẽ ra phải làm trong quá khứ nhưng đã không làm; chủ ngữ 'cryptographic keys' là đối tượng chịu tác động nên phải dùng dạng bị động 'have been rotated'.",
+    "vocab": [
+      ["cryptographic", "adj.", "thuộc về mật mã học"],
+      ["legacy", "adj.", "thuộc hệ thống cũ, kế thừa"],
+      ["penetration audit", "n. phr.", "kiểm toán thử nghiệm xâm nhập"]
+    ]
+  },
+  {
+    "n": 108,
+    "q": "By the time the equity syndicate finalizes the prospectus next Friday, the valuation team _______ three rounds of sensitivity stress-testing.",
+    "options": ["will have completed", "would complete", "was completing", "has completed"],
+    "answer": "A",
+    "translation": "Vào thời điểm tổ hợp phát hành cổ phiếu hoàn tất bản cáo bạch vào thứ Sáu tới, nhóm định giá sẽ đã hoàn thành xong ba vòng kiểm tra sức chịu đựng theo độ nhạy.",
+    "explanation": "Mệnh đề trạng ngữ chỉ thời gian tương lai 'By the time + S + V (hiện tại đơn)' yêu cầu mệnh đề chính chia thì tương lai hoàn thành 'will have completed' để diễn tả hành động hoàn tất trước một mốc tương lai.",
+    "vocab": [
+      ["syndicate", "n.", "tổ hợp ngân hàng bảo lãnh phát hành"],
+      ["prospectus", "n.", "bản cáo bạch"],
+      ["stress-testing", "n.", "kiểm tra sức chịu đựng rủi ro"]
+    ]
+  },
+  {
+    "n": 109,
+    "q": "Executive severance agreements must include explicit non-disparagement clauses, _______ departing officers undermine investor confidence during a sensitive leadership transition.",
+    "options": ["whereas", "unless", "lest", "albeit"],
+    "answer": "C",
+    "translation": "Thỏa thuận thôi việc cho lãnh đạo cấp cao phải bao gồm điều khoản không hạ thấp uy tín rõ ràng, phòng trường hợp các giám đốc rời nhiệm sở làm suy giảm niềm tin nhà đầu tư trong giai đoạn chuyển giao nhạy cảm.",
+    "explanation": "Liên từ trang trọng 'lest' mang nghĩa 'để phòng khi / kẻo mà' và thường đi với động từ nguyên mẫu giả định ('undermine'). Các liên từ 'unless' (trừ khi), 'whereas' (trong khi) và 'albeit' (mặc dù) không hợp quan hệ phòng ngừa rủi ro.",
+    "vocab": [
+      ["severance", "n.", "chế độ trợ cấp thôi việc"],
+      ["non-disparagement", "n.", "cam kết không nói xấu, hạ uy tín"],
+      ["transition", "n.", "giai đoạn chuyển giao"]
+    ]
+  },
+  {
+    "n": 110,
+    "q": "The strategy consultancy was retained to benchmark operating margins, streamline regional supply chains, and _______ a multi-year capital allocation roadmap.",
+    "options": ["formulating", "formulation", "formulate", "to formulating"],
+    "answer": "C",
+    "translation": "Công ty tư vấn chiến lược được thuê để đối chuẩn biên lợi nhuận hoạt động, tinh gọn chuỗi cung ứng khu vực và xây dựng lộ trình phân bổ vốn nhiều năm.",
+    "explanation": "Cấu trúc song song nối ba động từ nguyên mẫu sau 'to': 'benchmark..., streamline..., and formulate...'. Vì thế cần động từ nguyên mẫu 'formulate' để đồng dạng với hai động từ trước.",
+    "vocab": [
+      ["retain", "v.", "thuê (tư vấn/luật sư theo hợp đồng)"],
+      ["benchmark", "v.", "đối chuẩn, so sánh chuẩn mực"],
+      ["allocation", "n.", "sự phân bổ"]
+    ]
+  },
+  {
+    "n": 111,
+    "q": "Under the revised zero-trust policy, hardware-backed authentication tokens take _______ over legacy password credentials for all privileged cloud consoles.",
+    "options": ["compliance", "leverage", "discretion", "precedence"],
+    "answer": "D",
+    "translation": "Theo chính sách không tin cậy mặc định sửa đổi, mã xác thực phần cứng được ưu tiên hơn thông tin đăng nhập mật khẩu cũ đối với mọi bảng điều khiển đám mây đặc quyền.",
+    "explanation": "Collocation cố định 'take precedence over' mang nghĩa được ưu tiên hơn, đứng trước về mặt thứ tự áp dụng. Các danh từ 'compliance' (tuân thủ), 'leverage' (đòn bẩy) và 'discretion' (toàn quyền quyết định) không tạo thành cụm này.",
+    "vocab": [
+      ["authentication", "n.", "sự xác thực danh tính"],
+      ["credential", "n.", "thông tin chứng thực đăng nhập"],
+      ["privileged", "adj.", "có đặc quyền truy cập cao"]
+    ]
+  },
+  {
+    "n": 112,
+    "q": "Due to the _______ nature of Phase III biologics manufacturing, even minor deviations in sterile filtration require formal root-cause investigation.",
+    "options": ["exacting", "exactness", "exactitude", "exacted"],
+    "answer": "A",
+    "translation": "Do tính chất khắt khe của quy trình sản xuất sinh phẩm Giai đoạn III, ngay cả những sai lệch nhỏ trong khâu lọc vô trùng cũng đòi hỏi điều tra nguyên nhân gốc rễ chính thức.",
+    "explanation": "Trước danh từ 'nature' cần một tính từ; 'exacting' là tính từ mang nghĩa đòi hỏi khắt khe, chuẩn xác cao. 'exacted' là động từ quá khứ/phân từ mang nghĩa bị đòi hỏi, còn 'exactness' và 'exactitude' là danh từ.",
+    "vocab": [
+      ["exacting", "adj.", "đòi hỏi khắt khe, nghiêm ngặt"],
+      ["biologics", "n.", "dược phẩm sinh học, sinh phẩm"],
+      ["deviation", "n.", "sự sai lệch khỏi quy chuẩn"]
+    ]
+  },
+  {
+    "n": 113,
+    "q": "Rarely _______ institutional lenders encountered such rapid covenant erosion among mid-market corporate borrowers operating within capital-intensive telecommunications sectors.",
+    "options": ["had been", "have", "are", "were being"],
+    "answer": "B",
+    "translation": "Hiếm khi nào các tổ chức cho vay chứng kiến sự xói mòn điều khoản bảo vệ tín dụng nhanh như vậy ở nhóm doanh nghiệp vay vốn quy mô vừa trong lĩnh vực viễn thông thâm dụng vốn.",
+    "explanation": "Trạng từ phủ định 'Rarely' đứng đầu câu gây đảo ngữ trợ động từ lên trước chủ ngữ 'institutional lenders'. Động từ chính ở dạng phân từ hoàn thành 'encountered', nên trợ động từ đúng là 'have' (thì hiện tại hoàn thành).",
+    "vocab": [
+      ["erosion", "n.", "sự xói mòn, suy giảm"],
+      ["mid-market", "adj.", "thuộc phân khúc doanh nghiệp quy mô vừa"],
+      ["capital-intensive", "adj.", "thâm dụng vốn cao"]
+    ]
+  },
+  {
+    "n": 114,
+    "q": "If the chief information security officer had authorized network segmentation two quarters ago, critical financial databases _______ vulnerable to lateral movement today.",
+    "options": ["would not be", "will not be", "would not have been", "had not been"],
+    "answer": "A",
+    "translation": "Nếu giám đốc an ninh thông tin phê duyệt phân đoạn mạng từ hai quý trước, các cơ sở dữ liệu tài chính trọng yếu ngày nay đã không dễ bị tổn thương trước sự di chuyển ngang của mã độc.",
+    "explanation": "Câu điều kiện hỗn hợp (loại 3 ở vế 'if' với mốc quá khứ 'two quarters ago', loại 2 ở vế chính với trạng từ 'today') diễn tả hệ quả ở hiện tại của giả định trái ngược quá khứ, nên dùng 'would not be'.",
+    "vocab": [
+      ["segmentation", "n.", "sự phân đoạn (hệ thống mạng)"],
+      ["vulnerable", "adj.", "dễ bị tổn thương, tấn công"],
+      ["lateral movement", "n. phr.", "sự di chuyển ngang (trong mạng nội bộ)"]
+    ]
+  },
+  {
+    "n": 115,
+    "q": "The remuneration committee will release the deferred stock tranche next quarter, _______ the division sustains an adjusted return on equity above fourteen percent.",
+    "options": ["even though", "provided that", "inasmuch as", "regardless of"],
+    "answer": "B",
+    "translation": "Ủy ban đãi ngộ sẽ giải ngân đợt cổ phiếu trả chậm vào quý tới, với điều kiện bộ phận này duy trì tỷ suất sinh lời trên vốn chủ sở hữu điều chỉnh vượt mười bốn phần trăm.",
+    "explanation": "Ngữ cảnh đặt ra điều kiện tiên quyết để giải ngân thưởng cổ phiếu, nên liên từ điều kiện 'provided that' (với điều kiện là) chính xác nhất. 'even though' (mặc dù), 'inasmuch as' (bởi vì) và giới từ 'regardless of' đều sai logic hoặc cấu trúc.",
+    "vocab": [
+      ["remuneration", "n.", "thù lao, chế độ đãi ngộ"],
+      ["deferred", "adj.", "trả chậm, hoãn lại"],
+      ["tranche", "n.", "đợt phát hành/giải ngân theo phần"]
+    ]
+  },
+  {
+    "n": 116,
+    "q": "_______ exhaustive due diligence on the target biotech's patent portfolio, the investment bank recommended lowering the acquisition offer by twelve percent.",
+    "options": ["Having conducted", "To be conducting", "Having been conducted", "Conducted"],
+    "answer": "A",
+    "translation": "Sau khi tiến hành thẩm định chuyên sâu toàn diện danh mục bằng sáng chế của công ty công nghệ sinh học mục tiêu, ngân hàng đầu tư khuyến nghị giảm giá chào mua mười hai phần trăm.",
+    "explanation": "Chủ ngữ của mệnh đề chính là 'the investment bank' — chủ thể thực hiện hành động thẩm định trước khi đưa ra khuyến nghị, do đó cần phân từ hoàn thành chủ động 'Having conducted'. Các phương án bị động hoặc chỉ mục đích đều sai.",
+    "vocab": [
+      ["exhaustive", "adj.", "toàn diện, thấu đáo"],
+      ["due diligence", "n. phr.", "thẩm định chuyên sâu"],
+      ["patent portfolio", "n. phr.", "danh mục bằng sáng chế"]
+    ]
+  },
+  {
+    "n": 117,
+    "q": "Transparent board-level risk reporting is widely regarded as _______ to long-term shareholder alignment during periods of heightened macroeconomic volatility.",
+    "options": ["susceptible", "contingent", "conducive", "receptive"],
+    "answer": "C",
+    "translation": "Báo cáo rủi ro minh bạch ở cấp hội đồng quản trị được xem rộng rãi là yếu tố thuận lợi thúc đẩy sự đồng thuận cổ đông dài hạn trong những giai đoạn biến động kinh tế vĩ mô gia tăng.",
+    "explanation": "Tính từ 'conducive to' mang nghĩa có lợi cho, tạo điều kiện thúc đẩy. 'contingent' đi với 'on/upon' (phụ thuộc vào), 'susceptible to' mang sắc thái tiêu cực (dễ bị ảnh hưởng xấu), còn 'receptive to' dùng cho người/tổ chức tiếp thu ý kiến.",
+    "vocab": [
+      ["alignment", "n.", "sự đồng thuận, gắn kết lợi ích"],
+      ["heightened", "adj.", "gia tăng, leo thang"],
+      ["volatility", "n.", "sự biến động mạnh"]
+    ]
+  },
+  {
+    "n": 118,
+    "q": "Only after the independent validation lab reproduced the assay results _______ the regulatory submission advance to the formal review stage.",
+    "options": ["had", "was", "could", "having"],
+    "answer": "C",
+    "translation": "Chỉ sau khi phòng thí nghiệm kiểm chứng độc lập tái tạo được kết quả định lượng, hồ sơ đệ trình pháp quy mới có thể bước sang giai đoạn thẩm định chính thức.",
+    "explanation": "Cụm 'Only after + mệnh đề' đứng đầu câu bắt buộc đảo ngữ ở mệnh đề chính. Động từ chính 'advance' ở dạng nguyên mẫu, nên động từ khuyết thiếu 'could' phù hợp cả về ngữ pháp lẫn nghĩa điều kiện tiên quyết.",
+    "vocab": [
+      ["validation", "n.", "sự kiểm chứng, xác nhận hiệu lực"],
+      ["reproduce", "v.", "tái tạo kết quả (thử nghiệm)"],
+      ["submission", "n.", "hồ sơ đệ trình cơ quan quản lý"]
+    ]
+  },
+  {
+    "n": 119,
+    "q": "Before the cloud migration began in earnest, every legacy payroll module _______ for potential race conditions and latency bottlenecks.",
+    "options": ["had been audited", "was auditing", "has been audited", "would audit"],
+    "answer": "A",
+    "translation": "Trước khi quá trình chuyển đổi lên đám mây thực sự bắt đầu, mọi mô-đun tính lương cũ đã được kiểm tra kỹ lưỡng về nguy cơ xung đột xử lý đồng thời và nút thắt độ trễ.",
+    "explanation": "Hành động kiểm toán xảy ra trước một mốc quá khứ ('began in earnest') và chủ ngữ 'every legacy payroll module' chịu tác động bị động, do đó cần thì quá khứ hoàn thành bị động 'had been audited'.",
+    "vocab": [
+      ["in earnest", "phrase", "một cách nghiêm túc, thực sự"],
+      ["race condition", "n. phr.", "lỗi xung đột tranh chấp xử lý đồng thời"],
+      ["bottleneck", "n.", "nút thắt cổ chai, điểm nghẽn"]
+    ]
+  },
+  {
+    "n": 120,
+    "q": "External forensic accountants were engaged to _______ the treasury desk's internal reconciliations after anomalous derivative valuations surfaced in the quarterly close.",
+    "options": ["proliferate", "corroborate", "exacerbate", "disseminate"],
+    "answer": "B",
+    "translation": "Các kiểm toán viên điều tra gian lận bên ngoài đã được thuê để xác chứng bảng đối chiếu nội bộ của bộ phận nguồn vốn sau khi xuất hiện các định giá phái sinh bất thường lúc chốt sổ quý.",
+    "explanation": "Động từ 'corroborate' nghĩa là xác chứng, củng cố bằng chứng độc lập cho một báo cáo hoặc đối chiếu số liệu. 'proliferate' (tăng nhanh), 'disseminate' (phổ biến) và 'exacerbate' (làm trầm trọng thêm) không hợp ngữ cảnh.",
+    "vocab": [
+      ["forensic accountant", "n. phr.", "kiểm toán viên điều tra tài chính"],
+      ["reconciliation", "n.", "sự đối chiếu sổ sách"],
+      ["anomalous", "adj.", "bất thường, sai khác"]
+    ]
+  },
+  {
+    "n": 121,
+    "q": "Senior managing directors receive sixty percent of their variable bonus in restricted equity, _______ junior associates remain compensated primarily through annual cash awards.",
+    "options": ["thereby", "whereas", "nonetheless", "consequently"],
+    "answer": "B",
+    "translation": "Các giám đốc điều hành cấp cao nhận sáu mươi phần trăm thưởng biến đổi bằng cổ phiếu hạn chế chuyển nhượng, trong khi các chuyên viên cấp dưới vẫn được trả chủ yếu bằng tiền mặt hằng năm.",
+    "explanation": "Hai vế đối chiếu trực tiếp cơ cấu đãi ngộ giữa hai cấp bậc nhân sự và ngăn cách bằng dấu phẩy. Liên từ tương phản 'whereas' (trong khi đó) nối hai mệnh đề chính xác; ba lựa chọn còn lại là trạng từ liên kết không nối hai mệnh đề độc lập chỉ bằng dấu phẩy và sai nghĩa tương phản.",
+    "vocab": [
+      ["variable bonus", "n. phr.", "thưởng biến đổi theo hiệu suất"],
+      ["restricted equity", "n. phr.", "cổ phiếu hạn chế chuyển nhượng"],
+      ["compensate", "v.", "trả thù lao, đền bù"]
+    ]
+  },
+  {
+    "n": 122,
+    "q": "The consulting firm's enduring competitive _______ stems from its proprietary benchmarking database covering over four hundred cross-border corporate turnarounds.",
+    "options": ["differential", "differently", "differentiate", "differentiation"],
+    "answer": "D",
+    "translation": "Sự khác biệt cạnh tranh bền vững của công ty tư vấn bắt nguồn từ cơ sở dữ liệu đối chuẩn độc quyền bao phủ hơn bốn trăm thương vụ xoay chuyển tình thế doanh nghiệp xuyên biên giới.",
+    "explanation": "Sau tính từ 'competitive' và trước động từ chính 'stems' cần một danh từ không đếm được chỉ năng lực/đặc điểm tạo khác biệt là 'differentiation'. 'differential' thường dùng trong chênh lệch toán học/lương, còn 'differentiate' là động từ và 'differently' là trạng từ.",
+    "vocab": [
+      ["proprietary", "adj.", "độc quyền sở hữu"],
+      ["cross-border", "adj.", "xuyên biên giới"],
+      ["turnaround", "n.", "sự xoay chuyển phục hồi doanh nghiệp"]
+    ]
+  },
+  {
+    "n": 123,
+    "q": "The newly appointed chief risk officer _______ restructured the credit-scoring committee to eliminate overlapping regional approval authorities across business lines.",
+    "options": ["decisive", "decisively", "decision", "decisiveness"],
+    "answer": "B",
+    "translation": "Giám đốc quản trị rủi ro mới được bổ nhiệm đã tái cấu trúc dứt khoát ủy ban chấm điểm tín dụng nhằm xóa bỏ thẩm quyền phê duyệt khu vực chồng chéo giữa các khối kinh doanh.",
+    "explanation": "Bổ nghĩa cho động từ 'restructured' cần một trạng từ chỉ thể cách là 'decisively' (một cách dứt khoát). Các lựa chọn còn lại gồm tính từ và danh từ không đảm nhiệm chức năng bổ nghĩa động từ.",
+    "vocab": [
+      ["credit-scoring", "adj.", "chấm điểm tín dụng"],
+      ["overlapping", "adj.", "chồng chéo"],
+      ["business line", "n. phr.", "khối, mảng kinh doanh"]
+    ]
+  },
+  {
+    "n": 124,
+    "q": "When preliminary revenue projections _______ of the syndication threshold, the lead arranger exercised its market-flex clause to widen the loan spread.",
+    "options": ["fell back", "fell through", "fell behind", "fell short"],
+    "answer": "D",
+    "translation": "Khi dự báo doanh thu sơ bộ không đạt ngưỡng hợp vốn, ngân hàng thu xếp đầu mối đã kích hoạt điều khoản điều chỉnh theo thị trường để nới rộng biên độ lãi suất khoản vay.",
+    "explanation": "Thành ngữ động từ 'fall short of + danh từ' mang nghĩa không đạt tới mức chuẩn hoặc ngưỡng đề ra. 'fell back' (lùi lại), 'fell through' (đổ bể, không đi với 'of') và 'fell behind' (tụt lại sau) đều sai kết hợp từ.",
+    "vocab": [
+      ["syndication", "n.", "sự hợp vốn cho vay"],
+      ["lead arranger", "n. phr.", "tổ chức thu xếp đầu mối"],
+      ["loan spread", "n. phr.", "biên độ chênh lệch lãi suất vay"]
+    ]
+  },
+  {
+    "n": 125,
+    "q": "Deploying unpatched container images into a production financial cluster is tantamount to _______ unauthorized actors unrestricted lateral access across core ledgers.",
+    "options": ["granted", "grant", "granting", "to grant"],
+    "answer": "C",
+    "translation": "Triển khai các ảnh container chưa vá lỗi vào cụm máy chủ tài chính vận hành thực tế chẳng khác nào trao cho các tác nhân trái phép quyền truy cập ngang không giới hạn qua các sổ cái lõi.",
+    "explanation": "Trong cụm tính từ trang trọng 'be tantamount to + V-ing / N' (tương đương với, chẳng khác nào), 'to' là giới từ nên động từ theo sau phải ở dạng danh động từ 'granting'.",
+    "vocab": [
+      ["unpatched", "adj.", "chưa được vá lỗi bảo mật"],
+      ["tantamount", "adj.", "tương đương với (thường nghĩa tiêu cực)"],
+      ["core ledger", "n. phr.", "sổ cái hạch toán lõi"]
+    ]
+  },
+  {
+    "n": 126,
+    "q": "The composite peer index _______ the executive compensation committee benchmarks annual equity vesting comprises twelve comparable global investment institutions.",
+    "options": ["by whom", "for whose", "in what", "against which"],
+    "answer": "D",
+    "translation": "Chỉ số nhóm đối chứng tổng hợp mà dựa vào đó ủy ban đãi ngộ điều hành đối chuẩn tỷ lệ trao quyền cổ phiếu hằng năm bao gồm mười hai định chế đầu tư toàn cầu tương đồng.",
+    "explanation": "Động từ 'benchmark' kết hợp với giới từ 'against' (benchmark something against an index). Khi đảo giới từ lên trước đại từ quan hệ thay thế cho vật 'The composite peer index', ta dùng 'against which'.",
+    "vocab": [
+      ["composite", "adj.", "tổng hợp, ghép"],
+      ["equity vesting", "n. phr.", "lộ trình trao quyền sở hữu cổ phiếu"],
+      ["comparable", "adj.", "tương đồng, có thể so sánh"]
+    ]
+  },
+  {
+    "n": 127,
+    "q": "_______ the regulatory agency requires continuous post-marketing stability testing, the biomanufacturing unit allocated substantial capital to automated laboratory telemetry.",
+    "options": ["Given that", "Owing to", "Despite", "Irrespective of"],
+    "answer": "A",
+    "translation": "Xét thấy cơ quan quản lý yêu cầu thử nghiệm độ ổn định liên tục sau khi lưu hành, đơn vị sản xuất sinh học đã phân bổ nguồn vốn lớn cho hệ thống đo từ xa tự động trong phòng thí nghiệm.",
+    "explanation": "Phía sau chỗ trống là một mệnh đề hoàn chỉnh ('the regulatory agency requires...') chỉ nguyên nhân dẫn đến quyết định đầu tư ở vế sau, nên cần liên từ nguyên nhân 'Given that'. Ba lựa chọn còn lại là giới từ/cụm giới từ không theo sau bởi mệnh đề.",
+    "vocab": [
+      ["post-marketing", "adj.", "hậu lưu hành sản phẩm"],
+      ["biomanufacturing", "n.", "sản xuất công nghệ sinh học"],
+      ["telemetry", "n.", "công nghệ đo đạc và truyền dữ liệu từ xa"]
+    ]
+  },
+  {
+    "n": 128,
+    "q": "Failing to segregate administrative privileges across multi-tenant cloud environments can severely _______ the blast radius of a compromised service account.",
+    "options": ["mitigate", "preclude", "exacerbate", "reconcile"],
+    "answer": "C",
+    "translation": "Việc không tách biệt đặc quyền quản trị trên các môi trường đám mây dùng chung nhiều khách hàng có thể làm trầm trọng thêm nghiêm trọng phạm vi ảnh hưởng của một tài khoản dịch vụ bị xâm nhập.",
+    "explanation": "Động từ 'exacerbate' mang nghĩa làm trầm trọng hoặc tồi tệ thêm một rủi ro/sự cố ('the blast radius of a compromised service account'). 'mitigate' (giảm nhẹ), 'preclude' (ngăn chặn) và 'reconcile' (hòa giải/đối chiếu) trái nghĩa với ngữ cảnh.",
+    "vocab": [
+      ["segregate", "v.", "tách biệt, phân tách"],
+      ["multi-tenant", "adj.", "đa người thuê dùng chung hạ tầng"],
+      ["blast radius", "n. phr.", "phạm vi ảnh hưởng lan rộng khi xảy ra sự cố"]
+    ]
+  },
+  {
+    "n": 129,
+    "q": "All external sub-advisors managing institutional pension mandates must rigorously _______ the fiduciary disclosure rules outlined in the updated investment policy statement.",
+    "options": ["abide", "comply with", "conform", "adhere"],
+    "answer": "B",
+    "translation": "Tất cả các đơn vị cố vấn phụ bên ngoài quản lý ủy thác quỹ hưu trí định chế phải tuân thủ nghiêm ngặt các quy tắc công bố trách nhiệm ủy thác nêu trong tuyên bố chính sách đầu tư cập nhật.",
+    "explanation": "Chỗ trống đi trực tiếp trước tân ngữ 'the fiduciary disclosure rules' không có giới từ đi kèm phía sau. Trong bốn động từ đồng nghĩa, chỉ 'comply with' có sẵn giới từ; 'abide' đòi hỏi 'by', còn 'conform' và 'adhere' đòi hỏi 'to'.",
+    "vocab": [
+      ["sub-advisor", "n.", "đơn vị cố vấn đầu tư phụ"],
+      ["fiduciary", "adj.", "thuộc trách nhiệm ủy thác tín nhiệm"],
+      ["rigorously", "adv.", "một cách nghiêm ngặt, chặt chẽ"]
+    ]
+  },
+  {
+    "n": 130,
+    "q": "Following the implementation of retention equity grants, voluntary _______ among principal machine-learning architects declined from eighteen percent to under five percent.",
+    "options": ["retention", "remuneration", "discretion", "attrition"],
+    "answer": "D",
+    "translation": "Sau khi triển khai các khoản thưởng cổ phiếu giữ chân nhân tài, tỷ lệ nghỉ việc tự nguyện trong nhóm kiến trúc sư học máy chủ chốt đã giảm từ mười tám phần trăm xuống dưới năm phần trăm.",
+    "explanation": "Danh từ 'attrition' trong nhân sự chỉ tỷ lệ hao hụt hoặc nghỉ việc của nhân viên ('voluntary attrition'). 'retention' (giữ chân), 'discretion' (quyền tự quyết) và 'remuneration' (thù lao) không hợp nghĩa giảm từ 18% xuống dưới 5% sau chính sách giữ người.",
+    "vocab": [
+      ["retention grant", "n. phr.", "khoản thưởng nhằm giữ chân nhân sự"],
+      ["attrition", "n.", "sự hao hụt nhân sự, nghỉ việc"],
+      ["principal", "adj.", "chủ chốt, cấp bậc cao nhất về chuyên môn"]
+    ]
+  }
+]
