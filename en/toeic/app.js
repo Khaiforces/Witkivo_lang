@@ -1048,6 +1048,7 @@ const app = {
         this.stopSpeech();
         // Rời màn luyện nghe thì trả lại header/menu/footer
         this.setListeningImmersive(false);
+        document.body.classList.toggle("exam-immersive", view === "exam-room");
         if (this.state.speakingTimerInterval) {
             clearInterval(this.state.speakingTimerInterval);
             this.state.speakingTimerInterval = null;

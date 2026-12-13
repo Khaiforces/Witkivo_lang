@@ -112,6 +112,17 @@
         body.listening-immersive #focus-mode-toggle { display: none !important; }
         body.listening-immersive #app-main { width: 100% !important; }
         body.listening-immersive { background: #f8fafc; }
+
+        /* Chế độ phòng thi toàn màn hình tuyệt đối (chỉ giữ lại trang làm bài) */
+        body.exam-immersive #top-promo-bar,
+        body.exam-immersive > header,
+        body.exam-immersive > footer,
+        body.exam-immersive #left-sidebar,
+        body.exam-immersive #mobile-menu,
+        body.exam-immersive #focus-mode-toggle,
+        body.exam-immersive #ai-translator-widget { display: none !important; }
+        body.exam-immersive { display: block !important; min-height: 100vh; background: #ffffff; }
+        body.exam-immersive #app-main { display: block !important; width: 100% !important; min-width: 0 !important; }
         .focus-mode-shell { display: contents !important; }
         body.focus-mode-active {
             display: block !important;
@@ -749,9 +760,9 @@
     <script src="data/paraphrasing_data.js"></script>
     <script src="data/grammar_lectures.js"></script>
     <script src="data/data.js"></script>
-    <script src="app.js?v=20261213r2"></script>
+    <script src="app.js?v=20261214"></script>
     <script src="js/data_loader.js?v=20261213"></script>
-    <script src="js/exam.js?v=20261213r3"></script>
+    <script src="js/exam.js?v=20261214"></script>
     <script src="js/listening.js?v=20261213r2"></script>
     <script src="js/reading_sw.js?v=20261213r2"></script>
     <script src="js/vocab.js?v=20261126a"></script>

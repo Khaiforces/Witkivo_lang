@@ -568,109 +568,73 @@ Object.assign(app, {
             7: "<strong>PART 7 — Directions:</strong> In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question."
         };
 
-        // Trang giới thiệu chuẩn IIG trước mỗi Part (Directions Screen)
+        // Trang giới thiệu tối giản chuẩn IIG trước phần Listening & mỗi Part
         if (exam.introPart) {
             const pKey = exam.introPart;
             const isListeningOverview = pKey === "listening";
             const pNum = isListeningOverview ? 0 : Number(pKey);
-            const partQs = isListeningOverview
-                ? exam.questions.filter(item => item.part <= 4)
-                : exam.questions.filter(item => item.part === pNum);
-            const firstId = partQs[0]?.id;
-            const lastId = partQs[partQs.length - 1]?.id;
-            const partRange = firstId && lastId ? (firstId === lastId ? `Question ${firstId}` : `Questions ${firstId}–${lastId}`) : "";
-            const partFullNames = {
-                1: "Photographs",
-                2: "Question - Response",
-                3: "Conversations",
-                4: "Short Talks",
-                5: "Incomplete Sentences",
-                6: "Text Completion",
-                7: "Reading Comprehension"
-            };
             const isIntroListening = isListeningOverview || pNum <= 4;
-            const introTopTitle = isListeningOverview
-                ? "Listening Test Directions"
-                : `${isIntroListening ? "Listening" : "Reading"}: Part ${pNum} Directions`;
-            const sectionTag = isIntroListening ? "Section 1: Listening" : "Section 2: Reading";
-            const headingText = isListeningOverview
-                ? "LISTENING TEST — Overview"
-                : `PART ${pNum} — ${partFullNames[pNum] || ""}`;
             const directionsAudioSrc = isListeningOverview
                 ? "assets/audio/directions/listening-intro.mp3"
                 : (pNum >= 1 && pNum <= 4 ? `assets/audio/directions/part${pNum}.mp3` : "");
-            const introBodyText = isListeningOverview
-                ? "<strong>LISTENING TEST:</strong> In the listening section, you will hear spoken English across four parts (approximately 45 minutes). Directions will be played for each part before its questions begin."
-                : (etsDirectionsMap[pNum] || "");
-            const viNote = isListeningOverview
-                ? `Phần Nghe gồm ${partQs.length} câu (${partRange}). Sau khi nghe hết hướng dẫn chung, hệ thống sẽ tự động chuyển sang hướng dẫn Part 1.`
-                : (isIntroListening
-                    ? `Phần này gồm ${partQs.length} câu (${partRange}). Sau khi audio hướng dẫn đọc xong (hoặc khi bạn bấm bỏ qua), câu hỏi sẽ tự động phát.`
-                    : `Phần này gồm ${partQs.length} câu (${partRange}). Hãy đọc kỹ đề bài và chọn đáp án chính xác nhất.`);
-            const skipBtnLabel = isListeningOverview
-                ? "Bỏ qua phần này • Tiếp tục"
-                : `Bỏ qua phần này • Bắt đầu Part ${pNum}`;
+            const headingText = isListeningOverview ? "LISTENING TEST" : `PART ${pNum}`;
+            const skipLabel = isIntroListening ? "Bỏ qua phần này" : `Bắt đầu Part ${pNum}`;
+            const sampleImgUrl = exam.testId === "ets-orig-test-1"
+                ? "assets/images/test-02/part1/q1.jpg"
+                : "assets/images/test-01/part1/q1.jpg";
 
-            container.innerHTML = `
-                <div id="exam-room-focus-target" class="min-h-screen bg-[#f4f6f9] flex flex-col">
-                    <div class="bg-[#0b2239] text-white px-3 sm:px-6 h-14 flex items-center justify-between gap-3 shadow-md sticky top-0 z-30">
-                        <div class="flex items-center gap-2.5 shrink-0">
-                            <button type="button" onclick="app.exitExamRoom()" title="Thoát phòng thi" class="bg-white rounded-md px-2 py-1 flex items-center gap-1.5 shadow-sm hover:opacity-90 transition">
-                                <img src="/assets/images/brand/icon.png?v=20261211" alt="Witkivo" class="w-6 h-6 rounded object-cover" />
-                                <span class="text-xs font-extrabold text-[#0b2239] hidden sm:inline">Witkivo</span>
-                            </button>
-                        </div>
-                        <div class="text-center min-w-0">
-                            <div class="text-sm sm:text-base font-extrabold tracking-tight truncate">${introTopTitle}</div>
-                        </div>
-                        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                            <button type="button" onclick="app.toggleExamPalette()" title="Mở phiếu trả lời nhanh" class="h-8 px-2.5 rounded bg-white hover:bg-slate-100 text-slate-900 text-xs font-extrabold flex items-center gap-1 transition shadow-sm">
-                                <span id="exam-answered-count">${answeredCount}</span>/${totalQ}
-                            </button>
-                            <div class="h-8 px-2.5 sm:px-3 rounded bg-[#3a8ee6] text-white font-mono text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow-sm">
-                                <i class="fa-regular fa-clock text-xs"></i>
-                                <span id="exam-timer-display">${this.formatSeconds(exam.remainingSeconds)}</span>
-                            </div>
-                            <button type="button" onclick="app.submitExam(false)" class="h-8 px-3 sm:px-4 rounded bg-[#f28c28] hover:bg-[#df7b18] text-white font-extrabold text-xs sm:text-sm shadow-sm transition">
-                                Submit
-                            </button>
-                        </div>
+            const bodyHtml = isListeningOverview
+                ? `
+                    <div class="bg-slate-50/80 border border-slate-200/90 rounded-xl p-6 sm:p-8 text-slate-600 text-sm sm:text-base leading-8 space-y-3">
+                        <p>In the Listening test, you will demonstrate how well you understand spoken English. The entire Listening section takes about 45 minutes.</p>
+                        <p>There are four parts, with directions given before each part. Select the best answer for each question on your screen rather than writing anywhere else.</p>
                     </div>
-
-                    <div class="flex-1 w-full max-w-4xl mx-auto px-4 py-8 sm:py-12 flex items-center justify-center">
-                        <div class="w-full bg-white border border-slate-200 rounded shadow-sm p-6 sm:p-10 space-y-6">
-                            <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200">
-                                <div>
-                                    <span class="text-xs font-extrabold uppercase tracking-wider text-slate-400">${sectionTag}</span>
-                                    <h2 class="text-xl sm:text-2xl font-extrabold text-[#2a6496] mt-0.5">${headingText}</h2>
-                                </div>
-                                <span class="px-3 py-1 rounded bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">${partRange} (${partQs.length} câu)</span>
+                `
+                : `
+                    <div class="text-slate-600 text-sm sm:text-base leading-8 text-left space-y-6">
+                        <p>${etsDirectionsMap[pNum] || ""}</p>
+                        ${pNum === 1 ? `
+                            <div class="flex justify-center py-2">
+                                <img src="${sampleImgUrl}" alt="Sample picture for Part 1 directions" class="w-full max-w-sm sm:max-w-md rounded-lg border border-slate-200 shadow-sm object-cover" />
                             </div>
-
-                            ${directionsAudioSrc ? `
-                                <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5 space-y-2">
-                                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-[#2a6496]">
-                                        <span><i class="fa-solid fa-volume-high mr-1.5"></i>Giọng đọc hướng dẫn phòng thi</span>
-                                        <span id="exam-directions-status" class="text-slate-600">Đang chuẩn bị phát...</span>
-                                    </div>
-                                    <audio id="exam-directions-audio" controls preload="auto" src="${directionsAudioSrc}" class="w-full h-9"></audio>
-                                </div>
-                            ` : ""}
-
-                            <div class="text-sm sm:text-base leading-relaxed text-slate-800 space-y-4">
-                                <p>${introBodyText}</p>
-                                <div class="p-4 rounded bg-blue-50/70 border border-blue-200 text-xs sm:text-sm text-slate-700">
-                                    <i class="fa-solid fa-circle-info text-[#2b7cd3] mr-1.5"></i>${viNote}
-                                </div>
+                            <div class="bg-slate-50 border border-slate-200 rounded-lg px-5 py-4 text-xs sm:text-sm text-slate-600 text-center">
+                                Example: Statement (C), "They're meeting around a table," best describes the picture, so select (C).
                             </div>
-
-                            <div class="pt-4 border-t border-slate-100 flex items-center justify-end">
-                                <button type="button" onclick="app.dismissPartIntro()" class="px-6 py-3 rounded bg-[#2b7cd3] hover:bg-[#2369b5] text-white font-extrabold text-sm shadow-sm transition flex items-center gap-2">
-                                    <span>${skipBtnLabel}</span>
+                        ` : ""}
+                        ${!isIntroListening ? `
+                            <div class="pt-4 flex justify-center">
+                                <button type="button" onclick="app.dismissPartIntro()" class="px-6 py-3 rounded-xl bg-[#2b7cd3] hover:bg-[#2369b5] text-white font-extrabold text-sm shadow-sm transition inline-flex items-center gap-2">
+                                    <span>Bắt đầu Part ${pNum}</span>
                                     <i class="fa-solid fa-arrow-right"></i>
                                 </button>
                             </div>
+                        ` : ""}
+                    </div>
+                `;
+
+            container.innerHTML = `
+                <div id="exam-room-focus-target" class="min-h-screen bg-white flex flex-col">
+                    <div class="bg-[#2b7cd3] text-white px-4 sm:px-6 h-12 flex items-center justify-between gap-3 shadow-sm sticky top-0 z-30">
+                        <div class="flex items-center gap-2.5 min-w-0 text-xs sm:text-sm font-bold">
+                            <i class="fa-solid ${isIntroListening ? "fa-volume-high" : "fa-book-open"} text-sm shrink-0"></i>
+                            <span id="exam-directions-status" class="truncate">${isIntroListening ? "Playing directions..." : `Reading: Part ${pNum} Directions`}</span>
+                            ${directionsAudioSrc ? `
+                                <button type="button" id="exam-directions-play-fallback" onclick="document.getElementById('exam-directions-audio')?.play()" class="hidden ml-2 px-2.5 py-1 rounded bg-white text-[#1f5c99] text-xs font-extrabold hover:bg-slate-100 transition shrink-0">
+                                    <i class="fa-solid fa-play mr-1"></i>Phát tiếng
+                                </button>
+                            ` : ""}
                         </div>
+                        <button type="button" onclick="app.dismissPartIntro()" class="px-3.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white font-bold text-xs sm:text-sm transition inline-flex items-center gap-1.5 shrink-0">
+                            <i class="fa-solid fa-angles-right text-xs"></i>
+                            <span>${skipLabel}</span>
+                        </button>
+                    </div>
+
+                    ${directionsAudioSrc ? `<audio id="exam-directions-audio" preload="auto" src="${directionsAudioSrc}" class="hidden"></audio>` : ""}
+
+                    <div class="flex-1 w-full max-w-3xl mx-auto px-5 py-10 sm:py-16">
+                        <h1 class="text-2xl sm:text-3xl font-extrabold text-[#1f5c99] tracking-wide uppercase text-center mb-8">${headingText}</h1>
+                        ${bodyHtml}
                     </div>
                 </div>
             `;
@@ -678,12 +642,11 @@ Object.assign(app, {
             if (directionsAudioSrc) {
                 const dirAudio = container.querySelector("#exam-directions-audio");
                 const dirStatus = container.querySelector("#exam-directions-status");
+                const fallbackBtn = container.querySelector("#exam-directions-play-fallback");
                 if (dirAudio) {
                     dirAudio.addEventListener("play", () => {
-                        if (dirStatus) dirStatus.textContent = "Đang phát giọng đọc hướng dẫn...";
-                    });
-                    dirAudio.addEventListener("pause", () => {
-                        if (!dirAudio.ended && dirStatus) dirStatus.textContent = "Đã tạm dừng • Bấm Play hoặc Bỏ qua";
+                        if (dirStatus) dirStatus.textContent = "Playing directions...";
+                        if (fallbackBtn) fallbackBtn.classList.add("hidden");
                     });
                     dirAudio.addEventListener("ended", () => {
                         if (this.state.activeExam === exam && this.state.currentView === "exam-room" && exam.introPart === pKey) {
@@ -693,7 +656,8 @@ Object.assign(app, {
                     const playPromise = dirAudio.play();
                     if (playPromise && typeof playPromise.catch === "function") {
                         playPromise.catch(() => {
-                            if (dirStatus) dirStatus.textContent = "Bấm Play để nghe hướng dẫn hoặc bấm Bỏ qua để vào bài";
+                            if (dirStatus) dirStatus.textContent = "Directions paused";
+                            if (fallbackBtn) fallbackBtn.classList.remove("hidden");
                         });
                     }
                 }
