@@ -456,106 +456,6 @@
         <span class="focus-mode-label">Tập trung</span>
     </button>
 
-    <!-- ================= MODAL ĐĂNG NHẬP GOOGLE & QUẢN LÝ DỮ LIỆU ================= -->
-    <div id="auth-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4 overflow-y-auto">
-        <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-7 shadow-2xl border border-slate-100 relative animate-fadeIn my-auto">
-            <button onclick="app.closeAuthModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-500">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-            <div class="text-center mb-5">
-                <div class="w-12 h-12 rounded-2xl bg-brand-600 text-white flex items-center justify-center mx-auto mb-2.5 shadow-lg shadow-brand-500/30">
-                    <i class="fa-brands fa-google text-xl"></i>
-                </div>
-                <h3 class="text-xl font-extrabold text-slate-900">Đăng nhập Tài khoản Google</h3>
-                <p class="text-xs sm:text-sm text-slate-500 mt-1">Tự động lưu trữ & đồng bộ lịch sử điểm thi, 600 từ vựng, 300 Phrasal Verbs và sổ tay cá nhân theo từng email Google</p>
-            </div>
-
-            <!-- Trạng thái Kết nối Cloud / Local -->
-            <div id="auth-cloud-status-banner" class="mb-4 p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2 text-xs">
-                <!-- Render động bởi app.js -->
-            </div>
-
-            <!-- Danh sách tài khoản Google đã lưu trên máy (Google Account Chooser) -->
-            <div id="saved-google-accounts-section" class="mb-4 hidden">
-                <label class="block text-[11px] font-extrabold text-slate-400 uppercase tracking-wider mb-2">Chọn tài khoản Google đã đăng nhập trên thiết bị này:</label>
-                <div id="saved-google-accounts-list" class="space-y-2 max-h-40 overflow-y-auto pr-1">
-                    <!-- Render động -->
-                </div>
-            </div>
-
-            <!-- Nút Đăng nhập bằng Popup Google OAuth (Firebase) -->
-            <button onclick="app.loginWithGooglePopup()" class="w-full py-3 px-4 rounded-xl border-2 border-brand-200 bg-brand-50/50 hover:bg-brand-100/60 hover:border-brand-500 flex items-center justify-center gap-3 font-extrabold text-sm text-slate-800 transition mb-4 shadow-sm">
-                <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google" class="w-5 h-5" onerror="this.style.display='none'" />
-                <span>Đăng nhập / Chọn tài khoản Google</span>
-            </button>
-
-            <div class="relative flex py-1.5 items-center mb-4">
-                <div class="flex-grow border-t border-slate-200"></div>
-                <span class="flex-shrink mx-3 text-[11px] text-slate-400 uppercase font-bold">Nhập tài khoản Gmail để tạo / chuyển hồ sơ</span>
-                <div class="flex-grow border-t border-slate-200"></div>
-            </div>
-
-            <form onsubmit="app.handleCustomLogin(event)" class="space-y-3.5">
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <div>
-                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Tên hiển thị Google</label>
-                        <input type="text" id="auth-name" required placeholder="VD: Nguyễn Minh Anh" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-600 focus:ring-2 focus:ring-brand-200 outline-none text-sm" />
-                    </div>
-                    <div>
-                        <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Mục tiêu TOEIC</label>
-                        <select id="auth-target" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-600 outline-none text-sm font-semibold text-slate-700">
-                            <option value="550">550+ TOEIC</option>
-                            <option value="650">650+ TOEIC</option>
-                            <option value="750" selected>750+ TOEIC</option>
-                            <option value="850">850+ TOEIC</option>
-                            <option value="950">950+ TOEIC</option>
-                        </select>
-                    </div>
-                </div>
-                <div>
-                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Địa chỉ Gmail của bạn</label>
-                    <input type="email" id="auth-email" required placeholder="tenban@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-600 focus:ring-2 focus:ring-brand-200 outline-none text-sm" />
-                </div>
-                <button type="submit" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm shadow-lg shadow-brand-600/25 transition flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-cloud-arrow-up"></i>
-                    <span>Đăng nhập & Đồng bộ dữ liệu vào Gmail này</span>
-                </button>
-            </form>
-
-            <!-- Tiện ích Sao lưu / Khôi phục & Cấu hình Cloud -->
-            <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
-                <div class="flex items-center gap-2">
-                    <button type="button" onclick="app.exportUserDataJson()" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center gap-1.5 transition">
-                        <i class="fa-solid fa-download text-brand-600"></i> Tải file sao lưu (.json)
-                    </button>
-                    <label class="cursor-pointer px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center gap-1.5 transition">
-                        <i class="fa-solid fa-upload text-emerald-600"></i> Khôi phục dữ liệu
-                        <input type="file" accept=".json" onchange="app.importUserDataJson(event)" class="hidden" />
-                    </label>
-                </div>
-                <button type="button" onclick="document.getElementById('firebase-config-panel').classList.toggle('hidden')" class="text-slate-400 hover:text-brand-600 font-semibold underline">
-                    <i class="fa-solid fa-gear mr-0.5"></i> Cấu hình Firebase Cloud
-                </button>
-            </div>
-
-            <!-- Panel cấu hình Firebase tùy chọn cho người quản trị -->
-            <div id="firebase-config-panel" class="hidden mt-3 p-3.5 rounded-xl bg-slate-900 text-slate-200 text-xs space-y-2.5">
-                <div class="flex items-center justify-between">
-                    <span class="font-extrabold text-amber-300"><i class="fa-solid fa-fire mr-1"></i>Kết nối Google Firebase Cloud (Tùy chọn)</span>
-                    <span class="text-[10px] text-slate-400">Auth + Firestore</span>
-                </div>
-                <p class="text-[11px] text-slate-400 leading-relaxed">
-                    Mặc định hệ thống đã tự động lưu trữ tách biệt cho từng Gmail ngay trên trình duyệt. Nếu bạn muốn bật cửa sổ Google OAuth thật và đồng bộ đám mây giữa nhiều thiết bị, hãy dán JSON cấu hình Firebase Project (`firebaseConfig`) vào dưới đây:
-                </p>
-                <textarea id="firebase-config-input" rows="4" placeholder='{"apiKey": "AIza...", "authDomain": "your-app.firebaseapp.com", "projectId": "your-app"}' class="w-full p-2.5 rounded-lg bg-slate-800 border border-slate-700 text-emerald-300 font-mono text-[11px] outline-none focus:border-amber-400"></textarea>
-                <div class="flex items-center justify-end gap-2">
-                    <button type="button" onclick="app.clearFirebaseConfig()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-rose-950 text-rose-400 font-bold">Xóa cấu hình</button>
-                    <button type="button" onclick="app.saveFirebaseConfig()" class="px-3.5 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold">Lưu & Kết nối Firebase</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- ================= MODAL SỔ TAY TỪ VỰNG ĐÃ LƯU ================= -->
     <div id="saved-words-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-slate-100">
@@ -760,7 +660,7 @@
     <script src="data/paraphrasing_data.js"></script>
     <script src="data/grammar_lectures.js"></script>
     <script src="data/data.js"></script>
-    <script src="app.js?v=20261214"></script>
+    <script src="app.js?v=20261216"></script>
     <script src="js/data_loader.js?v=20261213"></script>
     <script src="js/exam.js?v=20261214"></script>
     <script src="js/listening.js?v=20261213r2"></script>

@@ -2148,9 +2148,9 @@ const app = {
                         <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Bảng Theo Dõi Tiến Độ & Lịch Sử Điểm Thi</h1>
                     </div>
                     <div class="flex flex-wrap items-center gap-2 self-start">
-                        <button onclick="app.openAuthModal()" class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-800 font-extrabold text-xs sm:text-sm flex items-center gap-2 shadow-sm">
+                        <button onclick="app.navigate('login')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-800 font-extrabold text-xs sm:text-sm flex items-center gap-2 shadow-sm">
                             <i class="fa-brands fa-google text-rose-500"></i>
-                            <span>${this.state.user ? 'Quản lý tài khoản & Sao lưu' : 'Đăng nhập Google để lưu dữ liệu'}</span>
+                            <span>${this.state.user ? 'Quản lý tài khoản' : 'Đăng nhập để lưu dữ liệu'}</span>
                         </button>
                         <button onclick="app.navigate('mock-tests')" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs sm:text-sm">
                             + Làm thêm đề thi mới
@@ -2196,7 +2196,7 @@ const app = {
                         <button onclick="app.exportUserDataJson()" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition flex items-center gap-1.5">
                             <i class="fa-solid fa-download text-amber-300"></i> Tải bản sao lưu (.json)
                         </button>
-                        <button onclick="app.openAuthModal()" class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold transition">
+                        <button onclick="app.navigate('login')" class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold transition">
                             ${this.state.user ? 'Đổi tài khoản' : 'Đăng nhập ngay'}
                         </button>
                     </div>
@@ -2324,98 +2324,10 @@ const app = {
     },
 
     openAuthModal() {
-        const modal = document.getElementById("auth-modal");
-        if (!modal) return;
-
-        // Render trạng thái Cloud / Local
-        const banner = document.getElementById("auth-cloud-status-banner");
-        if (banner) {
-            if (this.isCloudConnected) {
-                banner.innerHTML = `
-                    <div class="flex items-center gap-2 text-emerald-700 font-bold">
-                        <i class="fa-solid fa-cloud-check text-emerald-600 text-base"></i>
-                        <span>Đã kết nối <strong>Google Firebase Cloud</strong> (Đồng bộ đa thiết bị)</span>
-                    </div>
-                    <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-extrabold text-[10px]">ONLINE</span>
-                `;
-            } else {
-                banner.innerHTML = `
-                    <div class="flex items-center gap-2 text-slate-700 font-semibold">
-                        <i class="fa-solid fa-shield-halved text-brand-600 text-base"></i>
-                        <span>Chế độ <strong>Lưu trữ theo từng Gmail</strong> trên trình duyệt (Tự động 100%)</span>
-                    </div>
-                    <span class="px-2 py-0.5 rounded-full bg-brand-100 text-brand-700 font-extrabold text-[10px]">ACTIVE</span>
-                `;
-            }
-        }
-
-        // Render danh sách các tài khoản Google đã từng đăng nhập trên máy
-        const accountsMap = this.getAccountsMap();
-        const emails = Object.keys(accountsMap);
-        const savedSection = document.getElementById("saved-google-accounts-section");
-        const savedList = document.getElementById("saved-google-accounts-list");
-
-        if (savedSection && savedList) {
-            if (emails.length > 0) {
-                savedSection.classList.remove("hidden");
-                savedList.innerHTML = emails.map(emailKey => {
-                    const acc = accountsMap[emailKey];
-                    const u = acc.user || {};
-                    const isCurrent = this.state.user && this.state.user.email && this.state.user.email.toLowerCase() === emailKey;
-                    const learnedCount = (acc.learnedVocabIds || []).length;
-                    const examCount = (acc.examHistory || []).length;
-
-                    return `
-                        <div onclick="app.switchGoogleAccount('${this.escapeJsString(emailKey)}')" class="cursor-pointer p-2.5 rounded-xl border ${isCurrent ? 'border-brand-500 bg-brand-50/70' : 'border-slate-200 hover:border-brand-300 bg-white'} flex items-center justify-between gap-2 transition">
-                            <div class="flex items-center gap-2.5 min-w-0">
-                                <div class="w-8 h-8 rounded-full bg-gradient-to-br from-brand-600 to-indigo-600 text-white font-extrabold text-xs flex items-center justify-center shrink-0">
-                                    ${this.escapeHtml((u.name || emailKey).charAt(0).toUpperCase())}
-                                </div>
-                                <div class="min-w-0">
-                                    <div class="text-xs font-extrabold text-slate-900 truncate flex items-center gap-1.5">
-                                        <span>${this.escapeHtml(u.name || "Học viên")}</span>
-                                        ${isCurrent ? `<span class="text-[10px] px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-700 font-bold">Đang dùng</span>` : ""}
-                                    </div>
-                                    <div class="text-[11px] text-slate-500 truncate">${this.escapeHtml(u.email || emailKey)} • ${learnedCount} từ • ${examCount} đề</div>
-                                </div>
-                            </div>
-                            <button onclick="event.stopPropagation(); app.removeSavedGoogleAccount('${this.escapeJsString(emailKey)}')" class="text-slate-400 hover:text-rose-600 p-1.5 text-xs" title="Xóa tài khoản này khỏi máy">
-                                <i class="fa-solid fa-trash-can"></i>
-                            </button>
-                        </div>
-                    `;
-                }).join("");
-            } else {
-                savedSection.classList.add("hidden");
-            }
-        }
-
-        // Điền sẵn thông tin user hiện tại vào form nếu có
-        const nameInput = document.getElementById("auth-name");
-        const emailInput = document.getElementById("auth-email");
-        if (this.state.user) {
-            if (nameInput && !nameInput.value) nameInput.value = this.state.user.name || "";
-            if (emailInput && !emailInput.value) emailInput.value = this.state.user.email || "";
-        }
-
-        // Điền sẵn Firebase config nếu đã có
-        const fbInput = document.getElementById("firebase-config-input");
-        const rawFb = localStorage.getItem(FIREBASE_CONFIG_KEY);
-        if (fbInput && rawFb) {
-            fbInput.value = rawFb;
-        }
-
-        modal.classList.remove("hidden");
-        modal.classList.add("flex");
+        this.navigate("login");
     },
 
-    closeAuthModal() {
-        const modal = document.getElementById("auth-modal");
-        if (modal) {
-            modal.classList.add("hidden");
-            modal.classList.remove("flex");
-        }
-    },
+    closeAuthModal() {},
 
     requireAuthToContinue(actionLabel = "tiếp tục làm bài") {
         if (this.state.user) return true;
