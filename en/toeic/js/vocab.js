@@ -1,6 +1,13 @@
 /* Vocabulary (600 Words, 300 Phrasal Verbs, 180 Collocations) */
 Object.assign(app, {
     // ================= 8. MỤC TỪ VỰNG (600 TỪ VỰNG, 300 PHRASAL VERBS & 180 COLLOCATIONS) =================
+    vocabHideMeaning: false,
+    vocabListFilter: "all",
+    vocabAutoSpeak: true,
+    vocabShuffleTopicId: null,
+    vocabShuffleOrder: null,
+    _vocabKeysBound: false,
+
     toggleSidebarVocabMenu() {
         const subMenu = document.getElementById("sidebar-vocab-submenu");
         const chevron = document.getElementById("sidebar-vocab-chevron");
@@ -39,10 +46,95 @@ Object.assign(app, {
     },
 
     setVocabLessonTab(tab) {
+        const allowed = ["all-words", "theory", "practice", "game"];
         const meta = this.getVocabSectionMeta();
-        this.state.vocabLessonTab = tab === "practice" ? "practice" : "theory";
+        const nextTab = allowed.includes(tab) ? tab : "theory";
+        if (nextTab !== "game" && typeof this.stopVocabPvzGame === "function") {
+            this.stopVocabPvzGame();
+        }
+        this.state.vocabLessonTab = nextTab;
         this.saveVocabHistoryState(this.state[meta.pageKey]);
         this.renderVocabulary(document.getElementById("app-main"));
+    },
+
+    getVocabLessonTabsHtml(ariaLabel = "Nội dung bài học từ vựng") {
+        const active = this.state.vocabLessonTab;
+        const tabs = [
+            { id: "all-words", label: "Tất cả từ", icon: "fa-list-ul text-sky-600" },
+            { id: "theory", label: "Học", icon: "fa-book-open text-indigo-600" },
+            { id: "practice", label: "Bài tập", icon: "fa-pen-to-square text-emerald-600" },
+            { id: "game", label: "Trò chơi", icon: "fa-gamepad text-amber-500" }
+        ];
+        return `
+            <div class="inline-flex flex-wrap p-1 rounded-2xl bg-slate-100 border border-slate-200/80 mb-5 gap-1" role="tablist" aria-label="${this.escapeHtml(ariaLabel)}">
+                ${tabs.map(t => `
+                    <button type="button" onclick="app.setVocabLessonTab('${t.id}')" role="tab" aria-selected="${active === t.id}" class="px-4 sm:px-5 py-2.5 rounded-xl text-sm font-extrabold transition ${active === t.id ? "bg-white text-slate-900 shadow-sm" : "text-slate-600 hover:text-slate-900"}">
+                        <i class="fa-solid ${t.icon} mr-1.5"></i>${t.label}
+                    </button>
+                `).join("")}
+            </div>
+        `;
+    },
+
+    renderVocabAllWordsTab(topic) {
+        const words = topic?.words || [];
+        const learnedCount = words.filter(w => this.state.learnedVocabIds.includes(w.id)).length;
+        return `
+            <div class="space-y-4">
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+                    <div>
+                        <h3 class="font-extrabold text-base text-slate-900">Tất cả ${words.length} mục trong bài</h3>
+                        <p class="text-xs text-slate-500 mt-0.5">Đã thuộc <strong class="text-emerald-600">${learnedCount}/${words.length}</strong> • Xem nhanh toàn bộ từ, phát âm và lưu sổ tay.</p>
+                    </div>
+                    <button type="button" onclick="app.setVocabLessonTab('theory')" class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-extrabold transition">
+                        Chuyển sang Học thẻ &rarr;
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                    ${words.map((w, idx) => {
+                        const isLearned = this.state.learnedVocabIds.includes(w.id);
+                        const speakFn = String(w.id || "").startsWith("w")
+                            ? `app.playVocabAudio('${this.escapeJsString(w.id)}', '${this.escapeJsString(w.word)}')`
+                            : `app.speakText('${this.escapeJsString(w.word)}')`;
+                        return `
+                            <div class="bg-white rounded-2xl border ${isLearned ? "border-emerald-200 bg-emerald-50/20" : "border-slate-200"} p-4 shadow-sm flex flex-col justify-between gap-3">
+                                <div>
+                                    <div class="flex items-start justify-between gap-2">
+                                        <div class="min-w-0">
+                                            <div class="flex items-center gap-2 flex-wrap">
+                                                <span class="text-xs font-bold text-slate-400">#${idx + 1}</span>
+                                                <span class="font-extrabold text-base text-slate-900">${this.escapeHtml(w.word || "")}</span>
+                                                ${w.phonetic ? `<span class="text-xs font-mono text-slate-400">${this.escapeHtml(w.phonetic)}</span>` : ""}
+                                                ${w.pos ? `<span class="text-[11px] px-2 py-0.5 rounded-full bg-brand-50 text-brand-700 font-bold">${this.escapeHtml(w.pos)}</span>` : ""}
+                                            </div>
+                                            ${w.paraphrase ? `<div class="text-xs font-bold text-rose-600 mt-1">&harr; ${this.escapeHtml(w.paraphrase)}</div>` : ""}
+                                            <div class="text-sm font-bold text-slate-700 mt-1.5">${this.escapeHtml(w.meaning || "")}</div>
+                                        </div>
+                                        <button type="button" onclick="${speakFn}" title="Nghe phát âm" class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-brand-100 text-brand-600 flex items-center justify-center shrink-0 transition">
+                                            <i class="fa-solid fa-volume-high text-sm"></i>
+                                        </button>
+                                    </div>
+                                    ${w.example ? `
+                                        <div class="mt-2.5 p-2.5 rounded-xl bg-slate-50 border border-slate-100 text-xs space-y-1">
+                                            <p class="font-medium text-slate-700">"${this.escapeHtml(w.example)}"</p>
+                                            ${w.exampleVi ? `<p class="text-slate-500 italic">&rarr; ${this.escapeHtml(w.exampleVi)}</p>` : ""}
+                                        </div>
+                                    ` : ""}
+                                </div>
+                                <div class="flex items-center justify-between gap-2 pt-2 border-t border-slate-100">
+                                    <button type="button" onclick="app.toggleLearnedVocab('${this.escapeJsString(w.id)}')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${isLearned ? "bg-emerald-100 text-emerald-700" : "bg-slate-100 hover:bg-slate-200 text-slate-600"}">
+                                        <i class="fa-solid fa-check mr-1"></i>${isLearned ? "Đã thuộc" : "Đánh dấu thuộc"}
+                                    </button>
+                                    <button type="button" onclick="app.saveWordToNotebook('${this.escapeJsString(w.word)}', '${this.escapeJsString(w.pos || (w.paraphrase ? "syn." : ""))}', '${this.escapeJsString(w.meaning)}')" class="px-3 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-bold transition">
+                                        <i class="fa-solid fa-bookmark mr-1"></i>Lưu sổ tay
+                                    </button>
+                                </div>
+                            </div>
+                        `;
+                    }).join("")}
+                </div>
+            </div>
+        `;
     },
 
     setVocabPracticeMode(mode) {
@@ -404,6 +496,16 @@ Object.assign(app, {
 
         const totalWordsCount = topics.reduce((sum, t) => sum + t.words.length, 0);
         const learnedVocabCount = this.state.learnedVocabIds.filter(id => id.startsWith("w")).length;
+        const lessonWordsCount = currentTopic.words.length;
+        const learnedInLesson = currentTopic.words.filter(w => this.state.learnedVocabIds.includes(w.id)).length;
+        const lessonProgressPct = lessonWordsCount ? Math.round((learnedInLesson / lessonWordsCount) * 100) : 0;
+        const displayIndices = this.getVocabDisplayIndices(currentTopic);
+        const isShuffled = this.vocabShuffleTopicId === currentTopic.id && Array.isArray(this.vocabShuffleOrder);
+        const srsDueRaw = isLearned ? this.state.vocabSrs?.[card.id]?.due : "";
+        const srsDueLabel = srsDueRaw && /^\d{4}-\d{2}-\d{2}$/.test(srsDueRaw) ? `${srsDueRaw.slice(8, 10)}/${srsDueRaw.slice(5, 7)}` : "";
+        if (isLessonView && this.state.vocabLessonTab === "theory") {
+            this.bindVocabFlashcardKeys();
+        }
 
         container.innerHTML = `
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
@@ -530,25 +632,29 @@ Object.assign(app, {
                         </button>
                         <span class="text-sm font-bold text-slate-500">${currentTopic.unit || ""} • ${currentTopic.words.length} từ</span>
                     </div>
-                    <div class="inline-flex p-1 rounded-2xl bg-slate-100 border border-slate-200/80 mb-5" role="tablist" aria-label="Nội dung bài học từ vựng">
-                        <button onclick="app.setVocabLessonTab('theory')" role="tab" aria-selected="${this.state.vocabLessonTab === "theory"}" class="px-5 py-2.5 rounded-xl text-sm font-extrabold transition ${this.state.vocabLessonTab === "theory" ? "bg-white text-slate-900 shadow-sm" : "text-slate-600 hover:text-slate-900"}">
-                            <i class="fa-solid fa-book-open text-indigo-600 mr-1.5"></i>I. Lý thuyết
-                        </button>
-                        <button onclick="app.setVocabLessonTab('practice')" role="tab" aria-selected="${this.state.vocabLessonTab === "practice"}" class="px-5 py-2.5 rounded-xl text-sm font-extrabold transition ${this.state.vocabLessonTab === "practice" ? "bg-white text-slate-900 shadow-sm" : "text-slate-600 hover:text-slate-900"}">
-                            <i class="fa-solid fa-pen-to-square text-emerald-600 mr-1.5"></i>II. Thực hành
-                        </button>
-                    </div>
+                    ${this.getVocabLessonTabsHtml("Nội dung bài học từ vựng")}
                 ` : ""}
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start ${isLessonView && this.state.vocabLessonTab === "theory" ? "" : "hidden"}">
                     <!-- Flashcard 3D (7 cols) -->
                     <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
-                        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                             <div>
                                 <span class="text-[11px] font-bold text-slate-400 uppercase block">${currentTopic.unit || ""}</span>
-                                <span class="text-xs sm:text-sm font-extrabold uppercase text-brand-600">${currentTopic.name} • Từ ${this.state.activeFlashcardIndex + 1}/${currentTopic.words.length}</span>
+                                <span class="text-xs sm:text-sm font-extrabold uppercase text-brand-600">${currentTopic.name} • Từ ${this.state.activeFlashcardIndex + 1} / ${currentTopic.words.length}</span>
                             </div>
-                            <button onclick="app.toggleLearnedVocab('${card.id}')" class="px-3.5 py-1.5 rounded-full text-xs font-extrabold transition ${isLearned ? 'bg-emerald-100 text-emerald-700 border border-emerald-300' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
-                                <i class="fa-solid fa-check mr-1"></i> ${isLearned ? 'Đã thuộc từ này' : 'Đánh dấu đã thuộc'}
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                ${srsDueLabel ? `<span class="px-2.5 py-1 rounded-full bg-purple-50 text-purple-700 border border-purple-200 text-[11px] font-bold" title="Lịch ôn lặp lại ngắt quãng (SRS)"><i class="fa-solid fa-clock-rotate-left mr-1"></i>Ôn lại: ${srsDueLabel}</span>` : ""}
+                                <button onclick="app.toggleLearnedVocab('${card.id}')" class="px-3.5 py-1.5 rounded-full text-xs font-extrabold transition ${isLearned ? 'bg-emerald-100 text-emerald-700 border border-emerald-300' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+                                    <i class="fa-solid fa-check mr-1"></i> ${isLearned ? 'Đã thuộc từ này' : 'Đánh dấu đã thuộc'}
+                                </button>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2 mb-4">
+                            <button type="button" onclick="app.toggleVocabAutoSpeak()" class="px-3 py-1 rounded-lg text-[11px] font-bold border transition flex items-center gap-1.5 ${this.vocabAutoSpeak ? 'bg-indigo-50 text-indigo-700 border-indigo-200' : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'}">
+                                <i class="fa-solid fa-volume-high"></i> Tự phát âm: ${this.vocabAutoSpeak ? 'Bật' : 'Tắt'}
+                            </button>
+                            <button type="button" onclick="app.toggleVocabShuffle()" class="px-3 py-1 rounded-lg text-[11px] font-bold border transition flex items-center gap-1.5 ${isShuffled ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'}">
+                                <i class="fa-solid fa-shuffle"></i> Xáo trộn: ${isShuffled ? 'Đang bật' : 'Tắt'}
                             </button>
                         </div>
 
@@ -597,39 +703,65 @@ Object.assign(app, {
                             </button>
                             <button onclick="app.nextFlashcard()" class="px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs sm:text-sm">Từ tiếp theo &rarr;</button>
                         </div>
+                        <p class="mt-3 text-center text-[11px] text-slate-400 font-medium">Phím tắt: <kbd class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 font-mono">Space</kbd> lật thẻ · <kbd class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 font-mono">&larr;</kbd>/<kbd class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 font-mono">&rarr;</kbd> chuyển từ · <kbd class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 font-mono">A</kbd> nghe phát âm</p>
                     </div>
 
                     <!-- Danh sách toàn bộ 12 từ trong chủ đề (5 cols) -->
                     <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
-                        <div class="flex items-center justify-between">
-                            <h3 class="font-extrabold text-sm text-slate-900">12 Từ vựng trong ${currentTopic.name.split(":")[0]}</h3>
-                            <span class="text-xs font-semibold text-brand-600">Bấm để xem thẻ</span>
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <h3 class="font-extrabold text-sm text-slate-900">${lessonWordsCount} Từ vựng trong ${currentTopic.name.split(":")[0]}</h3>
+                            <div class="flex items-center gap-1.5">
+                                <button type="button" onclick="app.toggleVocabHideMeaning()" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border transition flex items-center gap-1 ${this.vocabHideMeaning ? 'bg-slate-800 text-white border-slate-800' : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'}" title="Ẩn/hiện nghĩa tiếng Việt để tránh lộ đáp án">
+                                    <i class="fa-solid ${this.vocabHideMeaning ? 'fa-eye' : 'fa-eye-slash'}"></i>
+                                    <span>${this.vocabHideMeaning ? 'Hiện nghĩa' : 'Ẩn nghĩa'}</span>
+                                </button>
+                                <button type="button" onclick="app.setVocabListFilter('${this.vocabListFilter === 'unlearned' ? 'all' : 'unlearned'}')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${this.vocabListFilter === 'unlearned' ? 'bg-purple-600 text-white border-purple-600' : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'}">
+                                    ${this.vocabListFilter === 'unlearned' ? 'Chưa thuộc' : 'Tất cả'}
+                                </button>
+                            </div>
+                        </div>
+                        <div class="space-y-1">
+                            <div class="flex items-center justify-between text-[11px] font-bold text-slate-500">
+                                <span>Đã thuộc ${learnedInLesson}/${lessonWordsCount} từ</span>
+                                <span class="text-emerald-600">${lessonProgressPct}%</span>
+                            </div>
+                            <div class="h-1.5 rounded-full bg-slate-100 overflow-hidden">
+                                <div class="h-full bg-emerald-500 transition-all" style="width:${lessonProgressPct}%"></div>
+                            </div>
                         </div>
                         <div class="space-y-2 max-h-[420px] overflow-y-auto pr-1">
-                            ${currentTopic.words.map((w, idx) => {
+                            ${displayIndices.length ? displayIndices.map((idx) => {
+                                const w = currentTopic.words[idx];
                                 const learned = this.state.learnedVocabIds.includes(w.id);
                                 return `
                                     <div onclick="app.selectFlashcardIndex(${idx})" class="cursor-pointer p-3 rounded-xl border ${idx === this.state.activeFlashcardIndex ? 'border-brand-500 bg-brand-50/70' : 'border-slate-100 hover:bg-slate-50'} flex items-center justify-between gap-2">
                                         <div>
-                                            <div class="flex items-center gap-2">
+                                            <div class="flex items-center gap-2 flex-wrap">
                                                 <span class="text-[11px] font-bold text-slate-400">${idx + 1}.</span>
                                                 <span class="font-extrabold text-sm text-slate-900">${w.word}</span>
                                                 <span class="text-xs font-mono text-slate-400">${w.phonetic}</span>
                                                 <span class="text-xs text-brand-600 font-semibold">(${w.pos})</span>
                                                 ${learned ? `<i class="fa-solid fa-circle-check text-emerald-500 text-xs" title="Đã thuộc"></i>` : ""}
                                             </div>
-                                            <div class="text-xs text-slate-600 mt-0.5">${w.meaning}</div>
+                                            <div class="text-xs mt-0.5 ${this.vocabHideMeaning ? 'text-slate-400 italic select-none' : 'text-slate-600'}">${this.vocabHideMeaning ? 'Đã ẩn nghĩa' : w.meaning}</div>
                                         </div>
                                         <button onclick="event.stopPropagation(); app.playVocabAudio('${this.escapeJsString(w.id)}', '${this.escapeJsString(w.word)}')" class="w-8 h-8 rounded-lg bg-slate-100 hover:bg-brand-100 text-brand-600 flex items-center justify-center shrink-0">
                                             <i class="fa-solid fa-volume-high text-xs"></i>
                                         </button>
                                     </div>
                                 `;
-                            }).join("")}
+                            }).join("") : `
+                                <div class="text-center py-8 px-4 rounded-xl bg-emerald-50/70 border border-emerald-200 space-y-2.5">
+                                    <p class="text-xs font-bold text-emerald-800">🎉 Bạn đã thuộc toàn bộ ${lessonWordsCount} từ trong bài này!</p>
+                                    <button type="button" onclick="app.setVocabListFilter('all')" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Hiện tất cả</button>
+                                </div>
+                            `}
                         </div>
                     </div>
                 </div>
+                ${isLessonView && this.state.vocabLessonTab === "all-words" ? this.renderVocabAllWordsTab(currentTopic) : ""}
                 ${isLessonView && this.state.vocabLessonTab === "practice" ? this.renderVocabQuiz(currentTopic, "text-purple-700") : ""}
+                ${isLessonView && this.state.vocabLessonTab === "game" ? this.renderVocabGameTab(currentTopic) : ""}
             </div>
         `;
     },
@@ -657,7 +789,104 @@ Object.assign(app, {
         }
     },
 
+    getVocabDisplayIndices(topic) {
+        const words = topic?.words || [];
+        let order = (this.vocabShuffleTopicId === topic?.id && Array.isArray(this.vocabShuffleOrder) && this.vocabShuffleOrder.length === words.length)
+            ? this.vocabShuffleOrder
+            : words.map((_, i) => i);
+        if (this.vocabListFilter === "unlearned") {
+            order = order.filter(i => !this.state.learnedVocabIds.includes(words[i].id));
+        }
+        return order;
+    },
+
+    toggleVocabHideMeaning() {
+        this.vocabHideMeaning = !this.vocabHideMeaning;
+        this.renderVocabulary(document.getElementById("app-main"));
+    },
+
+    setVocabListFilter(mode) {
+        this.vocabListFilter = mode === "unlearned" ? "unlearned" : "all";
+        const topic = (window.DAU_DATA?.vocabTopics || []).find(t => t.id === this.state.activeVocabTopicId);
+        if (topic) {
+            const indices = this.getVocabDisplayIndices(topic);
+            if (indices.length && !indices.includes(this.state.activeFlashcardIndex)) {
+                this.state.activeFlashcardIndex = indices[0];
+                this.state.isFlashcardFlipped = false;
+            }
+        }
+        this.renderVocabulary(document.getElementById("app-main"));
+    },
+
+    toggleVocabAutoSpeak() {
+        this.vocabAutoSpeak = !this.vocabAutoSpeak;
+        this.renderVocabulary(document.getElementById("app-main"));
+    },
+
+    toggleVocabShuffle() {
+        const topic = (window.DAU_DATA?.vocabTopics || []).find(t => t.id === this.state.activeVocabTopicId);
+        if (!topic) return;
+        if (this.vocabShuffleTopicId === topic.id && Array.isArray(this.vocabShuffleOrder)) {
+            this.vocabShuffleTopicId = null;
+            this.vocabShuffleOrder = null;
+        } else {
+            const arr = topic.words.map((_, i) => i);
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            this.vocabShuffleTopicId = topic.id;
+            this.vocabShuffleOrder = arr;
+        }
+        const indices = this.getVocabDisplayIndices(topic);
+        if (indices.length) {
+            this.state.activeFlashcardIndex = indices[0];
+            this.state.isFlashcardFlipped = false;
+        }
+        this.renderVocabulary(document.getElementById("app-main"));
+    },
+
+    bindVocabFlashcardKeys() {
+        if (this._vocabKeysBound || typeof document === "undefined") return;
+        this._vocabKeysBound = true;
+        document.addEventListener("keydown", (e) => {
+            const el = e.target;
+            if (el && (["INPUT", "TEXTAREA", "SELECT"].includes(el.tagName) || el.isContentEditable)) return;
+            const modalOpen = ["settings-modal", "saved-words-modal", "vip-modal"].some(id => {
+                const m = document.getElementById(id);
+                return m && !m.classList.contains("hidden");
+            });
+            if (modalOpen) return;
+            if (
+                this.state.currentView !== "vocabulary" ||
+                this.state.vocabSubTab !== "600-words" ||
+                this.state.vocabPage !== "lesson" ||
+                this.state.vocabLessonTab !== "theory"
+            ) return;
+
+            if (e.code === "Space") {
+                e.preventDefault();
+                this.flipFlashcard();
+            } else if (e.key === "ArrowLeft") {
+                e.preventDefault();
+                this.prevFlashcard();
+            } else if (e.key === "ArrowRight") {
+                e.preventDefault();
+                this.nextFlashcard();
+            } else if (e.code === "KeyA" && !e.ctrlKey && !e.altKey && !e.metaKey) {
+                const topic = (window.DAU_DATA?.vocabTopics || []).find(t => t.id === this.state.activeVocabTopicId);
+                const card = topic?.words?.[this.state.activeFlashcardIndex];
+                if (card) {
+                    e.preventDefault();
+                    this.playVocabAudio(card.id, card.word);
+                }
+            }
+        });
+    },
+
     jumpToSearchedWord(topicId, wordIndex) {
+        this.vocabShuffleTopicId = null;
+        this.vocabShuffleOrder = null;
         this.state.activeVocabTopicId = topicId;
         this.state.activeFlashcardIndex = wordIndex;
         this.state.isFlashcardFlipped = false;
@@ -669,6 +898,8 @@ Object.assign(app, {
     },
 
     selectVocabTopic(topicId) {
+        this.vocabShuffleTopicId = null;
+        this.vocabShuffleOrder = null;
         this.state.activeVocabTopicId = topicId;
         this.state.activeFlashcardIndex = 0;
         this.state.isFlashcardFlipped = false;
@@ -681,28 +912,47 @@ Object.assign(app, {
     flipFlashcard() {
         this.state.isFlashcardFlipped = !this.state.isFlashcardFlipped;
         this.renderVocabulary(document.getElementById("app-main"));
+        if (this.vocabAutoSpeak && !this.state.isFlashcardFlipped) {
+            const topic = (window.DAU_DATA?.vocabTopics || []).find(t => t.id === this.state.activeVocabTopicId);
+            const card = topic?.words?.[this.state.activeFlashcardIndex];
+            if (card) this.playVocabAudio(card.id, card.word);
+        }
     },
 
     selectFlashcardIndex(idx) {
         this.state.activeFlashcardIndex = idx;
         this.state.isFlashcardFlipped = false;
         this.renderVocabulary(document.getElementById("app-main"));
+        if (this.vocabAutoSpeak) {
+            const topic = (window.DAU_DATA?.vocabTopics || []).find(t => t.id === this.state.activeVocabTopicId);
+            const card = topic?.words?.[idx];
+            if (card) this.playVocabAudio(card.id, card.word);
+        }
+    },
+
+    stepFlashcard(delta) {
+        const topic = (window.DAU_DATA?.vocabTopics || []).find(t => t.id === this.state.activeVocabTopicId);
+        if (!topic || !topic.words.length) return;
+        let order = this.getVocabDisplayIndices(topic);
+        if (!order.length) order = topic.words.map((_, i) => i);
+        const pos = order.indexOf(this.state.activeFlashcardIndex);
+        const nextPos = pos >= 0 ? (pos + delta + order.length) % order.length : 0;
+        const nextIdx = order[nextPos];
+        this.state.activeFlashcardIndex = nextIdx;
+        this.state.isFlashcardFlipped = false;
+        this.renderVocabulary(document.getElementById("app-main"));
+        if (this.vocabAutoSpeak) {
+            const card = topic.words[nextIdx];
+            if (card) this.playVocabAudio(card.id, card.word);
+        }
     },
 
     prevFlashcard() {
-        const topic = window.DAU_DATA.vocabTopics.find(t => t.id === this.state.activeVocabTopicId);
-        if (!topic) return;
-        this.state.activeFlashcardIndex = (this.state.activeFlashcardIndex - 1 + topic.words.length) % topic.words.length;
-        this.state.isFlashcardFlipped = false;
-        this.renderVocabulary(document.getElementById("app-main"));
+        this.stepFlashcard(-1);
     },
 
     nextFlashcard() {
-        const topic = window.DAU_DATA.vocabTopics.find(t => t.id === this.state.activeVocabTopicId);
-        if (!topic) return;
-        this.state.activeFlashcardIndex = (this.state.activeFlashcardIndex + 1) % topic.words.length;
-        this.state.isFlashcardFlipped = false;
-        this.renderVocabulary(document.getElementById("app-main"));
+        this.stepFlashcard(1);
     },
 
     toggleLearnedVocab(vocabId) {
@@ -711,6 +961,7 @@ Object.assign(app, {
             this.state.learnedVocabIds.splice(idx, 1);
         } else {
             this.state.learnedVocabIds.push(vocabId);
+            if (typeof this.srsOnLearned === "function") this.srsOnLearned(vocabId);
         }
         this.saveState();
         this.renderVocabulary(document.getElementById("app-main"));
@@ -1012,14 +1263,7 @@ Object.assign(app, {
                         </button>
                         <span class="text-sm font-bold text-slate-500">${this.escapeHtml(currentTopic.unit || "")} • ${currentTopic.words.length} ${theme.unitWord}</span>
                     </div>
-                    <div class="inline-flex p-1 rounded-2xl bg-slate-100 border border-slate-200/80 mb-5" role="tablist" aria-label="${theme.tabAriaLabel}">
-                        <button onclick="app.setVocabLessonTab('theory')" role="tab" aria-selected="${this.state.vocabLessonTab === "theory"}" class="px-5 py-2.5 rounded-xl text-sm font-extrabold transition ${this.state.vocabLessonTab === "theory" ? "bg-white text-slate-900 shadow-sm" : "text-slate-600 hover:text-slate-900"}">
-                            <i class="fa-solid fa-book-open text-indigo-600 mr-1.5"></i>I. Lý thuyết
-                        </button>
-                        <button onclick="app.setVocabLessonTab('practice')" role="tab" aria-selected="${this.state.vocabLessonTab === "practice"}" class="px-5 py-2.5 rounded-xl text-sm font-extrabold transition ${this.state.vocabLessonTab === "practice" ? "bg-white text-slate-900 shadow-sm" : "text-slate-600 hover:text-slate-900"}">
-                            <i class="fa-solid fa-pen-to-square text-emerald-600 mr-1.5"></i>II. Thực hành
-                        </button>
-                    </div>
+                    ${this.getVocabLessonTabsHtml(theme.tabAriaLabel)}
                 ` : ""}
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start ${isLessonView && this.state.vocabLessonTab === "theory" ? "" : "hidden"}">
                     <!-- Flashcard 3D (7 cols) -->
@@ -1128,7 +1372,9 @@ Object.assign(app, {
                         </div>
                     </div>
                 </div>
+                ${isLessonView && this.state.vocabLessonTab === "all-words" ? this.renderVocabAllWordsTab(currentTopic) : ""}
                 ${isLessonView && this.state.vocabLessonTab === "practice" ? this.renderVocabQuiz(currentTopic, theme.quizTitleColor) : ""}
+                ${isLessonView && this.state.vocabLessonTab === "game" ? this.renderVocabGameTab(currentTopic) : ""}
             </div>
         `;
     },

@@ -230,6 +230,7 @@
                 </button>
             </nav>
 
+
             <!-- User Actions (Streak, Saved Words, Login/Profile) -->
             <div class="flex items-center gap-2.5">
                 <a href="/" title="Chọn ngôn ngữ khác" aria-label="Chọn ngôn ngữ khác" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-slate-100 hover:bg-brand-50 border border-slate-200 hover:border-brand-200 text-slate-700 hover:text-brand-700 text-xs font-bold transition">
@@ -247,6 +248,11 @@
                 <button onclick="app.openSavedWordsModal()" title="Sổ tay từ vựng của tôi" class="relative p-2 rounded-lg text-slate-600 hover:bg-slate-100 transition">
                     <i class="fa-solid fa-bookmark text-brand-600"></i>
                     <span id="header-saved-count" class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-brand-600 text-white text-[10px] font-bold flex items-center justify-center">0</span>
+                </button>
+
+                <!-- Cài đặt & Thông tin cá nhân -->
+                <button onclick="app.openSettingsModal()" title="Cài đặt & Thông tin cá nhân" aria-label="Cài đặt" class="p-2 rounded-lg text-slate-600 hover:bg-slate-100 hover:text-brand-600 transition">
+                    <i class="fa-solid fa-gear"></i>
                 </button>
 
                 <!-- Auth Container -->
@@ -364,6 +370,27 @@
                 </button>
             </nav>
 
+            <!-- Ôn tập cá nhân: tách thành từng mục -->
+            <div class="mt-3 pt-3 border-t border-slate-100 space-y-1">
+                <div class="px-3 pb-1 text-[11px] font-extrabold uppercase tracking-wider text-slate-400">Ôn tập cá nhân</div>
+                <button data-nav="study" onclick="app.navigate('study')" class="nav-btn w-full text-left px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-700 hover:bg-slate-100 transition flex items-center gap-2.5">
+                    <i class="fa-solid fa-route text-teal-600 w-5 text-center"></i>
+                    <span>Lộ trình &amp; ngày thi</span>
+                </button>
+                <button data-nav="study-srs" onclick="app.navigate('study-srs')" class="nav-btn w-full text-left px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-700 hover:bg-slate-100 transition flex items-center gap-2.5">
+                    <i class="fa-solid fa-brain text-purple-600 w-5 text-center"></i>
+                    <span>Ôn từ hôm nay</span>
+                </button>
+                <button data-nav="study-weak" onclick="app.navigate('study-weak')" class="nav-btn w-full text-left px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-700 hover:bg-slate-100 transition flex items-center gap-2.5">
+                    <i class="fa-solid fa-chart-column text-rose-500 w-5 text-center"></i>
+                    <span>Điểm yếu theo Part</span>
+                </button>
+                <button data-nav="study-wrong" onclick="app.navigate('study-wrong')" class="nav-btn w-full text-left px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-700 hover:bg-slate-100 transition flex items-center gap-2.5">
+                    <i class="fa-solid fa-book-bookmark text-indigo-600 w-5 text-center"></i>
+                    <span>Sổ câu sai</span>
+                </button>
+            </div>
+
             <!-- Đường kẻ mảnh & lối tắt Tiến độ gọn ở dưới -->
             <div class="mt-auto pt-3 border-t border-slate-100 space-y-1">
                 <button data-nav="dashboard" onclick="app.navigate('dashboard')" class="nav-btn w-full text-left px-3 py-2 rounded-xl text-xs font-semibold text-slate-500 hover:bg-slate-100 hover:text-slate-800 transition flex items-center gap-2.5">
@@ -455,6 +482,29 @@
         <i class="fa-solid fa-bullseye text-base" aria-hidden="true"></i>
         <span class="focus-mode-label">Tập trung</span>
     </button>
+
+    <!-- ================= MODAL CÀI ĐẶT & THÔNG TIN CÁ NHÂN ================= -->
+    <div id="settings-modal" onclick="if (event.target === this) app.closeSettingsModal()" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-3xl w-full h-[580px] max-h-[90vh] flex flex-col shadow-2xl border border-slate-100 my-auto overflow-hidden">
+            <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+                        <i class="fa-solid fa-gear"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-extrabold text-slate-900 text-lg">Cài đặt tài khoản</h3>
+                        <p class="text-xs text-slate-500">Thông tin cá nhân, gói đăng ký, mục tiêu, điểm &amp; huy chương</p>
+                    </div>
+                </div>
+                <button onclick="app.closeSettingsModal()" aria-label="Đóng" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-500">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="settings-modal-body" class="flex-1 min-h-0 flex flex-col md:flex-row overflow-hidden">
+                <!-- Render động bởi app.js -->
+            </div>
+        </div>
+    </div>
 
     <!-- ================= MODAL SỔ TAY TỪ VỰNG ĐÃ LƯU ================= -->
     <div id="saved-words-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
@@ -662,11 +712,13 @@
     <script src="data/data.js"></script>
     <script src="app.js?v=20261216"></script>
     <script src="js/data_loader.js?v=20261213"></script>
-    <script src="js/exam.js?v=20261214"></script>
+    <script src="js/exam.js?v=20261217"></script>
     <script src="js/listening.js?v=20261213r2"></script>
     <script src="js/reading_sw.js?v=20261213r2"></script>
-    <script src="js/vocab.js?v=20261126a"></script>
+    <script src="js/vocab.js?v=20261217g"></script>
+    <script src="js/vocab_pvz.js?v=20261218b"></script>
     <script src="js/grammar.js?v=20261126a"></script>
     <script src="js/translator.js?v=20261126a"></script>
+    <script src="js/study.js?v=20261217b"></script>
 </body>
 </html>

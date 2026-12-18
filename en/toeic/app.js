@@ -59,6 +59,7 @@ const app = {
         streak: 0,
         savedWords: [],
         learnedVocabIds: [],
+        vocabSrs: {},
         examHistory: [],
         // Trạng thái phòng thi hiện tại
         activeExam: null,
@@ -181,8 +182,9 @@ const app = {
             }
         });
         document.addEventListener("keydown", (e) => {
-            if (e.key === "Escape" && this.state.isFocusMode) {
-                this.toggleFocusMode();
+            if (e.key === "Escape") {
+                this.closeSettingsModal();
+                if (this.state.isFocusMode) this.toggleFocusMode();
             }
         });
         window.addEventListener("hashchange", () => this.handleLocationChange());
@@ -335,6 +337,7 @@ const app = {
                 this.state.streak = data.profile.streak ?? this.state.streak;
                 this.state.savedWords = Array.isArray(data.profile.savedWords) ? data.profile.savedWords : this.state.savedWords;
                 this.state.learnedVocabIds = Array.isArray(data.profile.learnedVocabIds) ? data.profile.learnedVocabIds : this.state.learnedVocabIds;
+                this.state.vocabSrs = data.profile.vocabSrs || this.state.vocabSrs || {};
                 this.state.examHistory = Array.isArray(data.profile.examHistory) ? data.profile.examHistory : this.state.examHistory;
                 this.state.vocabQuizAnswers = data.profile.vocabQuizAnswers || this.state.vocabQuizAnswers || {};
                 this.state.ets2020Answers = data.profile.ets2020Answers || this.state.ets2020Answers || {};
@@ -449,6 +452,7 @@ const app = {
                 this.state.streak = parsed.streak ?? 0;
                 this.state.savedWords = Array.isArray(parsed.savedWords) ? parsed.savedWords : [];
                 this.state.learnedVocabIds = Array.isArray(parsed.learnedVocabIds) ? parsed.learnedVocabIds : [];
+                this.state.vocabSrs = parsed.vocabSrs || {};
                 this.state.examHistory = Array.isArray(parsed.examHistory) ? parsed.examHistory.filter(h => h.id !== "hist-sample-1") : [];
                 this.state.grammarUserAnswers = parsed.grammarUserAnswers || this.state.grammarUserAnswers || {};
                 this.state.vocabQuizAnswers = parsed.vocabQuizAnswers || this.state.vocabQuizAnswers || {};
@@ -466,6 +470,7 @@ const app = {
                     this.state.streak = prof.streak ?? this.state.streak;
                     this.state.savedWords = prof.savedWords || this.state.savedWords;
                     this.state.learnedVocabIds = prof.learnedVocabIds || this.state.learnedVocabIds;
+                    this.state.vocabSrs = prof.vocabSrs || this.state.vocabSrs || {};
                     this.state.examHistory = prof.examHistory || this.state.examHistory;
                     this.state.grammarUserAnswers = prof.grammarUserAnswers || this.state.grammarUserAnswers || {};
                     this.state.vocabQuizAnswers = prof.vocabQuizAnswers || this.state.vocabQuizAnswers || {};
@@ -490,6 +495,7 @@ const app = {
             streak: this.state.streak,
             savedWords: this.state.savedWords,
             learnedVocabIds: this.state.learnedVocabIds,
+            vocabSrs: this.state.vocabSrs || {},
             examHistory: this.state.examHistory,
             grammarUserAnswers: this.state.grammarUserAnswers || {},
             vocabQuizAnswers: this.state.vocabQuizAnswers || {},
@@ -593,6 +599,7 @@ const app = {
         this.state.streak = 0;
         this.state.savedWords = [];
         this.state.learnedVocabIds = [];
+        this.state.vocabSrs = {};
         this.state.examHistory = [];
         this.state.grammarUserAnswers = {};
         this.state.vocabQuizAnswers = {};
@@ -687,10 +694,10 @@ const app = {
             this.state.user = {
                 ...profile.user,
                 uid: String(googleSub),
-                name: googleUser.name || profile.user?.name || "Học viên",
+                name: profile.user?.name || googleUser.name || "Học viên",
                 email: googleUser.email,
-                photoURL: googleUser.photoURL || profile.user?.photoURL || "",
-                targetScore: googleUser.targetScore || profile.user?.targetScore || 800,
+                photoURL: (profile.user && "photoURL" in profile.user) ? profile.user.photoURL : (googleUser.photoURL || ""),
+                targetScore: profile.user?.targetScore || googleUser.targetScore || 800,
                 isVip: profile.user?.isVip ?? true,
                 provider: googleUser.provider || profile.user?.provider || "google-federated-oidc",
                 federatedIdentity,
@@ -699,6 +706,7 @@ const app = {
             this.state.streak = profile.streak ?? 0;
             this.state.savedWords = Array.isArray(profile.savedWords) ? profile.savedWords : [];
             this.state.learnedVocabIds = Array.isArray(profile.learnedVocabIds) ? profile.learnedVocabIds : [];
+            this.state.vocabSrs = profile.vocabSrs || {};
             this.state.examHistory = Array.isArray(profile.examHistory) ? profile.examHistory.filter(h => h.id !== "hist-sample-1") : [];
             this.state.grammarUserAnswers = profile.grammarUserAnswers || {};
             this.state.vocabQuizAnswers = profile.vocabQuizAnswers || {};
@@ -780,6 +788,9 @@ const app = {
                                         <i class="fa-solid fa-rotate mr-1"></i>Lưu lúc: ${this.escapeHtml(this.state.user.lastSyncedAt || "Vừa xong")}
                                     </div>
                                 </div>
+                                <button onclick="app.closeUserDropdown(); app.openSettingsModal()" class="w-full text-left px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 flex items-center gap-2.5 transition">
+                                    <i class="fa-solid fa-gear text-indigo-600 w-4"></i> Cài đặt &amp; Thông tin cá nhân
+                                </button>
                                 <button onclick="app.closeUserDropdown(); app.navigate('dashboard')" class="w-full text-left px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 flex items-center gap-2.5 transition">
                                     <i class="fa-solid fa-chart-pie text-brand-600 w-4"></i> Hồ sơ & Lịch sử điểm
                                 </button>
@@ -1046,6 +1057,7 @@ const app = {
     navigate(view, updateHash = true) {
         // Nếu đang trong phòng thi mà chưa nộp bài, dừng audio
         this.stopSpeech();
+        if (typeof this.stopVocabPvzGame === "function") this.stopVocabPvzGame();
         // Rời màn luyện nghe thì trả lại header/menu/footer
         this.setListeningImmersive(false);
         document.body.classList.toggle("exam-immersive", view === "exam-room");
@@ -1147,6 +1159,21 @@ const app = {
                 break;
             case "dashboard":
                 this.renderDashboard(main);
+                break;
+            case "profile":
+                this.renderProfilePage(main);
+                break;
+            case "study":
+                this.renderStudyPage(main, "plan");
+                break;
+            case "study-srs":
+                this.renderStudyPage(main, "srs");
+                break;
+            case "study-weak":
+                this.renderStudyPage(main, "weak");
+                break;
+            case "study-wrong":
+                this.renderStudyPage(main, "wrong");
                 break;
             default:
                 this.renderHome(main);
@@ -2123,10 +2150,195 @@ const app = {
 
 
     // ================= 9. DASHBOARD TIẾN ĐỘ & LỊCH SỬ ĐIỂM THI =================
+    getProfileFormHtml(isModal = false) {
+        const user = this.state.user;
+        if (!user) {
+            return `
+                <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 text-center">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center mx-auto mb-3 text-xl">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h4 class="text-base font-extrabold text-slate-900">Chế độ Khách (Guest)</h4>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1.5 mb-4">Đăng nhập Google để xem và chỉnh sửa thông tin cá nhân của bạn.</p>
+                    <button type="button" onclick="${isModal ? "app.closeSettingsModal(); " : ""}app.navigate('login')" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-extrabold shadow-sm transition inline-flex items-center gap-2">
+                        <i class="fa-brands fa-google"></i> Đăng nhập ngay
+                    </button>
+                </div>
+            `;
+        }
+
+        const safeName = this.escapeHtml(user.name || "");
+        const safeEmail = this.escapeHtml(user.email || "");
+        const safePhoto = this.escapeHtml(user.photoURL || "");
+        const initial = this.escapeHtml((user.name || user.email || "U").charAt(0).toUpperCase());
+
+        return `
+            <form onsubmit="app.saveProfile(event)" class="space-y-5">
+                <div class="flex items-center gap-4 pb-5 border-b border-slate-100">
+                    <div class="shrink-0" data-profile-avatar-wrap>
+                        ${user.photoURL
+                            ? `<img src="${safePhoto}" alt="Avatar" class="w-16 h-16 rounded-2xl object-cover border border-slate-200 shadow-sm" />`
+                            : `<div class="w-16 h-16 rounded-2xl bg-brand-600 text-white font-extrabold text-xl flex items-center justify-center shadow-sm">${initial}</div>`
+                        }
+                    </div>
+                    <div class="min-w-0">
+                        <h4 class="text-base font-extrabold text-slate-900 truncate">${safeName || "Chưa đặt tên"}</h4>
+                        <p class="text-xs sm:text-sm text-slate-500 truncate">${safeEmail}</p>
+                        <span class="inline-flex items-center gap-1.5 mt-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">
+                            <i class="fa-solid fa-circle-check"></i> Đã liên kết Google
+                        </span>
+                    </div>
+                </div>
+
+                <div class="space-y-3.5">
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-1">Họ tên hiển thị</label>
+                        <input name="profileName" type="text" required maxlength="80" value="${safeName}" placeholder="Nhập họ tên của bạn" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm font-semibold text-slate-900 transition" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-1">Email</label>
+                        <input type="email" value="${safeEmail}" readonly class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm font-medium text-slate-500 cursor-not-allowed" />
+                        <p class="text-[11px] text-slate-400 mt-1">Email dùng để đồng bộ dữ liệu học tập và không thể thay đổi.</p>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-1.5">Ảnh đại diện (Avatar)</label>
+                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                            <label class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 text-xs font-bold transition">
+                                <i class="fa-solid fa-upload"></i>
+                                <span>Tải ảnh từ máy</span>
+                                <input type="file" accept="image/*" class="hidden" onchange="app.handleProfileAvatarUpload(this)" />
+                            </label>
+                            <button type="button" onclick="app.clearProfileAvatar(this)" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold transition">
+                                Xóa ảnh
+                            </button>
+                        </div>
+                        <input name="profilePhoto" type="text" value="${safePhoto}" placeholder="Hoặc dán URL ảnh (https://...) — để trống dùng chữ cái đầu" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-xs sm:text-sm text-slate-800 transition" />
+                    </div>
+                </div>
+
+                <div class="pt-1 flex flex-wrap items-center justify-end gap-2.5">
+                    <button type="button" onclick="${isModal ? "app.closeSettingsModal()" : "app.navigate('dashboard')"}" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-bold transition">
+                        ${isModal ? "Đóng" : "Hủy"}
+                    </button>
+                    <button type="submit" class="px-5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-extrabold shadow-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-floppy-disk"></i> Lưu thay đổi
+                    </button>
+                </div>
+            </form>
+        `;
+    },
+
+    renderProfilePage(container) {
+        container.innerHTML = `
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+                <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                    <div>
+                        <span class="text-brand-600 font-extrabold text-xs uppercase tracking-widest">Tài khoản Witkivo</span>
+                        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Thông tin cá nhân</h1>
+                    </div>
+                    <button onclick="app.navigate('dashboard')" class="px-4 py-2 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 text-xs sm:text-sm font-bold shadow-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-arrow-left"></i> Về Tiến độ học tập
+                    </button>
+                </div>
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
+                    ${this.getProfileFormHtml(false)}
+                </div>
+            </div>
+        `;
+    },
+
+    handleProfileAvatarUpload(input) {
+        const file = input?.files?.[0];
+        if (!file) return;
+        if (!file.type.startsWith("image/")) {
+            this.showToast("Vui lòng chọn tệp hình ảnh hợp lệ.");
+            return;
+        }
+        if (file.size > 10 * 1024 * 1024) {
+            this.showToast("Ảnh quá lớn (tối đa 10MB).");
+            return;
+        }
+        const form = input.closest("form");
+        const reader = new FileReader();
+        reader.onload = () => {
+            const img = new Image();
+            img.onload = () => {
+                const size = 256;
+                const canvas = document.createElement("canvas");
+                canvas.width = size;
+                canvas.height = size;
+                const ctx = canvas.getContext("2d");
+                const minSide = Math.min(img.width, img.height);
+                const sx = (img.width - minSide) / 2;
+                const sy = (img.height - minSide) / 2;
+                ctx.drawImage(img, sx, sy, minSide, minSide, 0, 0, size, size);
+                const dataUrl = canvas.toDataURL("image/jpeg", 0.85);
+
+                const photoInput = form?.querySelector('[name="profilePhoto"]');
+                if (photoInput) photoInput.value = dataUrl;
+                const wrap = form?.querySelector("[data-profile-avatar-wrap]");
+                if (wrap) {
+                    wrap.innerHTML = `<img src="${dataUrl}" alt="Avatar" class="w-16 h-16 rounded-2xl object-cover border border-slate-200 shadow-sm" />`;
+                }
+                this.showToast("Đã tải ảnh lên! Bấm 'Lưu thay đổi' để áp dụng.");
+            };
+            img.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+    },
+
+    clearProfileAvatar(btn) {
+        const form = btn?.closest("form");
+        const photoInput = form?.querySelector('[name="profilePhoto"]');
+        if (photoInput) photoInput.value = "";
+        const wrap = form?.querySelector("[data-profile-avatar-wrap]");
+        if (wrap) {
+            const nameVal = form?.querySelector('[name="profileName"]')?.value || this.state.user?.email || "U";
+            const initial = this.escapeHtml(nameVal.charAt(0).toUpperCase());
+            wrap.innerHTML = `<div class="w-16 h-16 rounded-2xl bg-brand-600 text-white font-extrabold text-xl flex items-center justify-center shadow-sm">${initial}</div>`;
+        }
+    },
+
+    saveProfile(event) {
+        if (event) event.preventDefault();
+        if (!this.state.user) return;
+
+        const form = event?.target;
+        const nameInput = form?.querySelector('[name="profileName"]');
+        const photoInput = form?.querySelector('[name="profilePhoto"]');
+        const nextName = (nameInput?.value || "").trim();
+        const nextPhoto = (photoInput?.value || "").trim();
+
+        if (!nextName) {
+            this.showToast("Vui lòng nhập họ tên hiển thị.");
+            return;
+        }
+        const isHttpUrl = /^https?:\/\//i.test(nextPhoto);
+        const isSafeDataImage = /^data:image\/(png|jpe?g|webp|gif);base64,/i.test(nextPhoto);
+        if (nextPhoto && !isHttpUrl && !isSafeDataImage) {
+            this.showToast("Ảnh đại diện phải là URL (http/https) hoặc ảnh tải lên từ máy.");
+            return;
+        }
+
+        this.state.user.name = nextName;
+        this.state.user.photoURL = nextPhoto;
+        this.saveState();
+        this.showToast("Đã cập nhật thông tin cá nhân!");
+
+        const main = document.getElementById("app-main");
+        if (main && this.state.currentView === "profile") {
+            this.renderProfilePage(main);
+        }
+        const settingsModal = document.getElementById("settings-modal");
+        if (settingsModal && !settingsModal.classList.contains("hidden")) {
+            this.openSettingsModal();
+        }
+    },
+
     renderDashboard(container) {
         const history = this.state.examHistory;
         const bestScore = history.length > 0 ? Math.max(...history.map(h => h.totalScore)) : 0;
-        const targetScore = this.state.user ? Number(this.state.user.targetScore) : 750;
+        const targetScore = this.state.user ? Number(this.state.user.targetScore || 750) : Number(localStorage.getItem("witkivo_guest_target") || 750);
         const progressPercent = Math.min(100, Math.round((bestScore / targetScore) * 100));
 
         const historyRowsHtml = history.map(h => `
@@ -2148,6 +2360,14 @@ const app = {
                         <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Bảng Theo Dõi Tiến Độ & Lịch Sử Điểm Thi</h1>
                     </div>
                     <div class="flex flex-wrap items-center gap-2 self-start">
+                        <button onclick="app.navigate('study')" class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-extrabold text-xs sm:text-sm flex items-center gap-2 shadow-sm">
+                            <i class="fa-solid fa-route"></i>
+                            <span>Lộ trình, điểm yếu &amp; sổ câu sai</span>
+                        </button>
+                        <button onclick="app.openSettingsModal()" class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-800 font-extrabold text-xs sm:text-sm flex items-center gap-2 shadow-sm">
+                            <i class="fa-solid fa-gear text-indigo-600"></i>
+                            <span>Cài đặt &amp; Thông tin cá nhân</span>
+                        </button>
                         <button onclick="app.navigate('login')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-slate-800 font-extrabold text-xs sm:text-sm flex items-center gap-2 shadow-sm">
                             <i class="fa-brands fa-google text-rose-500"></i>
                             <span>${this.state.user ? 'Quản lý tài khoản' : 'Đăng nhập để lưu dữ liệu'}</span>
@@ -2317,6 +2537,396 @@ const app = {
         }
     },
 
+    settingsTab: "profile",
+
+    getUserMedals() {
+        const history = this.state.examHistory || [];
+        const bestScore = history.length ? Math.max(...history.map(h => Number(h.totalScore) || 0)) : 0;
+        const streak = Number(this.state.streak || 0);
+        const learned = (this.state.learnedVocabIds || []).length;
+        return [
+            { id: "first-test", name: "Khởi hành", desc: "Hoàn thành ít nhất 1 đề thi thử", icon: "fa-flag-checkered", color: "text-sky-600 bg-sky-50 border-sky-200", earned: history.length >= 1 },
+            { id: "streak-7", name: "Kiên trì 7 ngày", desc: "Duy trì chuỗi học liên tiếp từ 7 ngày", icon: "fa-fire", color: "text-amber-600 bg-amber-50 border-amber-200", earned: streak >= 7 },
+            { id: "vocab-50", name: "Kho từ vựng 50+", desc: "Đánh dấu thuộc ít nhất 50 từ vựng", icon: "fa-book-open", color: "text-purple-600 bg-purple-50 border-purple-200", earned: learned >= 50 },
+            { id: "score-750", name: "Bứt phá 750+", desc: "Đạt tổng điểm thi thử từ 750 trở lên", icon: "fa-medal", color: "text-emerald-600 bg-emerald-50 border-emerald-200", earned: bestScore >= 750 },
+            { id: "score-900", name: "Cao thủ 900+", desc: "Đạt tổng điểm thi thử từ 900 trở lên", icon: "fa-trophy", color: "text-rose-600 bg-rose-50 border-rose-200", earned: bestScore >= 900 }
+        ];
+    },
+
+    getNotificationPrefs() {
+        const defaults = { dailyReminder: true, newContent: true, soundFeedback: true };
+        if (this.state.user?.notificationPrefs) {
+            return { ...defaults, ...this.state.user.notificationPrefs };
+        }
+        try {
+            const raw = localStorage.getItem("witkivo_notification_prefs");
+            return raw ? { ...defaults, ...JSON.parse(raw) } : defaults;
+        } catch {
+            return defaults;
+        }
+    },
+
+    toggleNotificationPref(key) {
+        const prefs = this.getNotificationPrefs();
+        prefs[key] = !prefs[key];
+        if (this.state.user) {
+            this.state.user.notificationPrefs = prefs;
+            this.saveState();
+        } else {
+            try { localStorage.setItem("witkivo_notification_prefs", JSON.stringify(prefs)); } catch {}
+        }
+        this.showToast("Đã cập nhật cài đặt thông báo.");
+        this.openSettingsModal("notifications");
+    },
+
+    saveGoalSettings(event) {
+        if (event) event.preventDefault();
+        const form = event?.target;
+        const scoreVal = Math.min(990, Math.max(10, Number(form?.querySelector('[name="targetScore"]')?.value || 750)));
+        const dateVal = (form?.querySelector('[name="examDate"]')?.value || "").trim();
+
+        if (this.state.user) {
+            this.state.user.targetScore = scoreVal;
+            this.state.user.examDate = dateVal;
+            this.saveState();
+        } else {
+            try {
+                localStorage.setItem("witkivo_guest_target", String(scoreVal));
+                localStorage.setItem("witkivo_guest_exam_date", dateVal);
+            } catch {}
+        }
+        this.showToast(`Đã lưu mục tiêu ${scoreVal} điểm!`);
+        if (this.state.currentView === "dashboard") {
+            const main = document.getElementById("app-main");
+            if (main) this.renderDashboard(main);
+        }
+        this.openSettingsModal("goal");
+    },
+
+    async submitFeedbackForm(event) {
+        if (event) event.preventDefault();
+        const form = event?.target;
+        const category = form?.querySelector('[name="feedbackCategory"]')?.value || "Góp ý chung";
+        const message = (form?.querySelector('[name="feedbackMessage"]')?.value || "").trim();
+        if (!message) {
+            this.showToast("Vui lòng nhập nội dung góp ý.");
+            return;
+        }
+
+        const submitBtn = form?.querySelector('button[type="submit"]');
+        if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Đang gửi...';
+        }
+
+        let synced = false;
+        if (this.supabaseClient) {
+            try {
+                let authUid = null;
+                try {
+                    const { data: sessData } = await this.supabaseClient.auth.getSession();
+                    authUid = sessData?.session?.user?.id || null;
+                } catch {}
+                const { error } = await this.supabaseClient.from("toeic_feedback").insert({
+                    user_id: authUid,
+                    user_email: this.state.user?.email || null,
+                    user_name: this.state.user?.name || "Khách",
+                    category,
+                    message,
+                    page_view: this.state.currentView || "home"
+                });
+                if (!error) {
+                    synced = true;
+                } else {
+                    console.warn("Lỗi gửi góp ý lên Supabase:", error.message);
+                }
+            } catch (e) {
+                console.warn("Không thể gửi góp ý lên Supabase:", e);
+            }
+        }
+
+        let list = [];
+        try {
+            list = JSON.parse(localStorage.getItem("witkivo_feedback_history") || "[]");
+        } catch { list = []; }
+        list.unshift({
+            category,
+            message,
+            synced,
+            date: new Date().toLocaleString("vi-VN")
+        });
+        try {
+            localStorage.setItem("witkivo_feedback_history", JSON.stringify(list.slice(0, 10)));
+        } catch {}
+
+        this.showToast(synced ? "Đã gửi góp ý lên hệ thống. Cảm ơn bạn!" : "Đã lưu góp ý cục bộ (chưa đồng bộ được máy chủ).");
+        this.openSettingsModal("feedback");
+    },
+
+    renderSettingsTabContent(tab) {
+        const user = this.state.user;
+        const history = this.state.examHistory || [];
+        const targetScore = user ? Number(user.targetScore || 750) : Number(localStorage.getItem("witkivo_guest_target") || 750);
+        const examDate = user ? (user.examDate || "") : (localStorage.getItem("witkivo_guest_exam_date") || "");
+
+        if (tab === "profile") {
+            return `
+                <div class="space-y-5">
+                    <div>
+                        <h4 class="text-base font-extrabold text-slate-900 mb-1">Thông tin cá nhân</h4>
+                        <p class="text-xs text-slate-500 mb-4">Cập nhật tên hiển thị và ảnh đại diện của bạn.</p>
+                        ${this.getProfileFormHtml(true)}
+                    </div>
+                    <div class="pt-4 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <button type="button" onclick="app.exportUserDataJson()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-bold flex items-center justify-center gap-2 transition">
+                            <i class="fa-solid fa-download text-brand-600"></i> Tải bản sao lưu (.json)
+                        </button>
+                        <button type="button" onclick="app.closeSettingsModal(); app.navigate('login')" class="px-3.5 py-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-bold flex items-center justify-center gap-2 transition">
+                            <i class="fa-brands fa-google text-rose-500"></i> ${user ? "Đổi tài khoản Google" : "Đăng nhập Google"}
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        if (tab === "subscription") {
+            const isVip = Boolean(user?.isVip);
+            return `
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-base font-extrabold text-slate-900 mb-1">Gói đăng ký</h4>
+                        <p class="text-xs text-slate-500">Trạng thái gói học tập hiện tại trên tài khoản của bạn.</p>
+                    </div>
+                    <div class="rounded-2xl p-5 border ${isVip ? "bg-gradient-to-br from-amber-50 to-orange-50 border-amber-200" : "bg-slate-50 border-slate-200"}">
+                        <div class="flex items-center justify-between gap-3">
+                            <div>
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold uppercase ${isVip ? "bg-amber-400 text-slate-950" : "bg-slate-200 text-slate-700"}">
+                                    <i class="fa-solid ${isVip ? "fa-crown" : "fa-user"}"></i> ${isVip ? "Witkivo VIP Pro" : "Gói Miễn Phí"}
+                                </span>
+                                <h5 class="text-lg font-extrabold text-slate-900 mt-2">${isVip ? "Đã kích hoạt toàn bộ tính năng" : "Đang sử dụng gói cơ bản"}</h5>
+                                <p class="text-xs text-slate-600 mt-1">${isVip ? "Mở khóa đầy đủ đề thi thử, luyện nghe/đọc theo level và đồng bộ tiến độ." : "Nâng cấp VIP Pro để mở khóa thêm tính năng nâng cao và đồng bộ không giới hạn."}</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 flex flex-wrap gap-2">
+                            <button type="button" onclick="app.closeSettingsModal(); app.openVipModal()" class="px-4 py-2 rounded-xl ${isVip ? "bg-white border border-amber-300 text-amber-800 hover:bg-amber-100/50" : "bg-amber-400 hover:bg-amber-300 text-slate-950"} text-xs font-extrabold transition">
+                                ${isVip ? "Xem quyền lợi VIP Pro" : "Nâng cấp VIP Pro"}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        if (tab === "goal") {
+            return `
+                <form onsubmit="app.saveGoalSettings(event)" class="space-y-4">
+                    <div>
+                        <h4 class="text-base font-extrabold text-slate-900 mb-1">Mục tiêu TOEIC</h4>
+                        <p class="text-xs text-slate-500">Thiết lập điểm mục tiêu và ngày thi dự kiến để theo dõi tiến độ.</p>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-1">Điểm mục tiêu (10 – 990)</label>
+                        <input name="targetScore" type="number" min="10" max="990" step="5" required value="${targetScore}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm font-bold text-slate-900" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-1">Ngày thi dự kiến</label>
+                        <input name="examDate" type="date" value="${this.escapeHtml(examDate)}" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-sm text-slate-800" />
+                    </div>
+                    <div class="pt-1 flex justify-end">
+                        <button type="submit" class="px-5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-extrabold shadow-sm transition flex items-center gap-2">
+                            <i class="fa-solid fa-bullseye"></i> Lưu mục tiêu
+                        </button>
+                    </div>
+                </form>
+            `;
+        }
+
+        if (tab === "score") {
+            const bestScore = history.length ? Math.max(...history.map(h => Number(h.totalScore) || 0)) : 0;
+            const latest = history[0] || null;
+            const pct = Math.min(100, Math.round((bestScore / Math.max(1, targetScore)) * 100));
+            return `
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-base font-extrabold text-slate-900 mb-1">Điểm hiện tại</h4>
+                        <p class="text-xs text-slate-500">Tổng hợp từ ${history.length} lần làm bài thi thử đã lưu.</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+                            <div class="text-[11px] font-bold text-emerald-700 uppercase">Điểm cao nhất</div>
+                            <div class="text-2xl font-extrabold text-emerald-900 mt-1">${bestScore} <span class="text-xs font-semibold">/ 990</span></div>
+                            <div class="text-[11px] text-emerald-700 mt-1">Đạt ${pct}% mục tiêu (${targetScore})</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200">
+                            <div class="text-[11px] font-bold text-indigo-700 uppercase">Bài thi gần nhất</div>
+                            <div class="text-2xl font-extrabold text-indigo-900 mt-1">${latest ? latest.totalScore : "—"} <span class="text-xs font-semibold">${latest ? "/ 990" : ""}</span></div>
+                            <div class="text-[11px] text-indigo-700 mt-1 truncate">${latest ? `L: ${latest.listeningScore} • R: ${latest.readingScore}` : "Chưa có bài thi"}</div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-1">
+                        <button type="button" onclick="app.closeSettingsModal(); app.navigate('dashboard')" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition">
+                            Xem bảng lịch sử chi tiết
+                        </button>
+                        <button type="button" onclick="app.closeSettingsModal(); app.navigate('mock-tests')" class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition">
+                            Làm đề thi mới
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        if (tab === "medals") {
+            const medals = this.getUserMedals();
+            const earnedCount = medals.filter(m => m.earned).length;
+            return `
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h4 class="text-base font-extrabold text-slate-900 mb-1">Huy chương thành tích</h4>
+                            <p class="text-xs text-slate-500">Đã mở khóa ${earnedCount}/${medals.length} huy chương.</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        ${medals.map(m => `
+                            <div class="p-3.5 rounded-2xl border flex items-start gap-3 ${m.earned ? m.color : "bg-slate-50 border-slate-200 text-slate-400 opacity-75"}">
+                                <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${m.earned ? "bg-white/80 shadow-sm" : "bg-slate-200/70 text-slate-400"}">
+                                    <i class="fa-solid ${m.icon}"></i>
+                                </div>
+                                <div class="min-w-0">
+                                    <div class="text-xs font-extrabold ${m.earned ? "text-slate-900" : "text-slate-500"} flex items-center gap-1.5">
+                                        <span>${m.name}</span>
+                                        ${m.earned ? '<i class="fa-solid fa-circle-check text-emerald-600 text-[11px]"></i>' : ""}
+                                    </div>
+                                    <p class="text-[11px] mt-0.5 ${m.earned ? "text-slate-600" : "text-slate-400"}">${m.desc}</p>
+                                </div>
+                            </div>
+                        `).join("")}
+                    </div>
+                </div>
+            `;
+        }
+
+        if (tab === "notifications") {
+            const prefs = this.getNotificationPrefs();
+            const items = [
+                { key: "dailyReminder", title: "Nhắc học từ vựng hằng ngày", desc: "Giữ chuỗi ngày học (streak) liên tục mỗi ngày." },
+                { key: "newContent", title: "Cập nhật đề thi & bài luyện mới", desc: "Thông báo khi có thêm đề Luyện nghe / Đọc mới." },
+                { key: "soundFeedback", title: "Âm thanh phản hồi khi làm bài", desc: "Phát hiệu ứng âm thanh nhẹ khi trả lời đúng/sai." }
+            ];
+            return `
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-base font-extrabold text-slate-900 mb-1">Thông báo</h4>
+                        <p class="text-xs text-slate-500">Tùy chỉnh các loại thông báo hiển thị trong quá trình học.</p>
+                    </div>
+                    <div class="space-y-2.5">
+                        ${items.map(it => `
+                            <div class="p-3.5 rounded-2xl border border-slate-200 flex items-center justify-between gap-3">
+                                <div>
+                                    <div class="text-xs sm:text-sm font-bold text-slate-900">${it.title}</div>
+                                    <div class="text-[11px] text-slate-500 mt-0.5">${it.desc}</div>
+                                </div>
+                                <button type="button" role="switch" aria-checked="${prefs[it.key]}" onclick="app.toggleNotificationPref('${it.key}')" class="w-11 h-6 rounded-full transition relative shrink-0 ${prefs[it.key] ? "bg-brand-600" : "bg-slate-300"}">
+                                    <span class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full bg-white shadow transition-transform ${prefs[it.key] ? "translate-x-5" : "translate-x-0"}"></span>
+                                </button>
+                            </div>
+                        `).join("")}
+                    </div>
+                </div>
+            `;
+        }
+
+        let fbHistory = [];
+        try { fbHistory = JSON.parse(localStorage.getItem("witkivo_feedback_history") || "[]"); } catch {}
+        return `
+            <div class="space-y-4">
+                <form onsubmit="app.submitFeedbackForm(event)" class="space-y-3.5">
+                    <div>
+                        <h4 class="text-base font-extrabold text-slate-900 mb-1">Góp ý cho Witkivo</h4>
+                        <p class="text-xs text-slate-500">Báo lỗi câu hỏi, âm thanh hoặc đề xuất tính năng mới.</p>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-1">Chủ đề</label>
+                        <select name="feedbackCategory" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm font-semibold text-slate-800 bg-white">
+                            <option value="Nội dung đề thi / Đáp án">Nội dung đề thi / Đáp án</option>
+                            <option value="Âm thanh / Hình ảnh">Âm thanh / Hình ảnh</option>
+                            <option value="Đề xuất tính năng mới">Đề xuất tính năng mới</option>
+                            <option value="Khác">Khác</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-1">Nội dung góp ý</label>
+                        <textarea name="feedbackMessage" rows="3" required maxlength="600" placeholder="Mô tả chi tiết góp ý của bạn..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 outline-none text-xs sm:text-sm text-slate-800"></textarea>
+                    </div>
+                    <div class="flex justify-end">
+                        <button type="submit" class="px-5 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-extrabold shadow-sm transition flex items-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i> Gửi góp ý
+                        </button>
+                    </div>
+                </form>
+                ${fbHistory.length ? `
+                    <div class="pt-3 border-t border-slate-200">
+                        <div class="text-[11px] font-extrabold text-slate-400 uppercase tracking-wider mb-2">Góp ý đã gửi gần đây</div>
+                        <div class="space-y-2 max-h-32 overflow-y-auto pr-1">
+                            ${fbHistory.slice(0, 3).map(f => `
+                                <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
+                                    <div class="flex items-center justify-between text-[11px] text-slate-500 mb-0.5">
+                                        <span class="font-bold text-slate-700">${this.escapeHtml(f.category)}</span>
+                                        <span>${this.escapeHtml(f.date)}</span>
+                                    </div>
+                                    <p class="text-slate-600 line-clamp-2">${this.escapeHtml(f.message)}</p>
+                                </div>
+                            `).join("")}
+                        </div>
+                    </div>
+                ` : ""}
+            </div>
+        `;
+    },
+
+    openSettingsModal(tab) {
+        const modal = document.getElementById("settings-modal");
+        const body = document.getElementById("settings-modal-body");
+        if (!modal || !body) return;
+
+        if (tab) this.settingsTab = tab;
+        const activeTab = this.settingsTab || "profile";
+        const tabs = [
+            { id: "profile", label: "Thông tin cá nhân", icon: "fa-user" },
+            { id: "subscription", label: "Gói đăng ký", icon: "fa-crown" },
+            { id: "goal", label: "Mục tiêu", icon: "fa-bullseye" },
+            { id: "score", label: "Điểm hiện tại", icon: "fa-chart-simple" },
+            { id: "medals", label: "Huy chương", icon: "fa-medal" },
+            { id: "notifications", label: "Thông báo", icon: "fa-bell" },
+            { id: "feedback", label: "Góp ý", icon: "fa-comment-dots" }
+        ];
+
+        body.innerHTML = `
+            <nav class="md:w-52 shrink-0 border-b md:border-b-0 md:border-r border-slate-200 bg-slate-50/70 p-2.5 flex md:flex-col gap-1 overflow-x-auto">
+                ${tabs.map(t => `
+                    <button type="button" onclick="app.openSettingsModal('${t.id}')" class="px-3 py-2 rounded-xl text-xs font-bold flex items-center gap-2.5 whitespace-nowrap transition ${activeTab === t.id ? "bg-brand-600 text-white shadow-sm" : "text-slate-600 hover:bg-slate-200/70 hover:text-slate-900"}">
+                        <i class="fa-solid ${t.icon} w-4 text-center"></i>
+                        <span>${t.label}</span>
+                    </button>
+                `).join("")}
+            </nav>
+            <div class="flex-1 min-h-0 p-5 sm:p-6 overflow-y-auto">
+                ${this.renderSettingsTabContent(activeTab)}
+            </div>
+        `;
+
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+    },
+
+    closeSettingsModal() {
+        const modal = document.getElementById("settings-modal");
+        if (modal) {
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+    },
+
     removeSavedWord(idx) {
         this.state.savedWords.splice(idx, 1);
         this.saveState();
@@ -2473,6 +3083,7 @@ const app = {
                 streak: this.state.streak,
                 savedWords: this.state.savedWords,
                 learnedVocabIds: this.state.learnedVocabIds,
+                vocabSrs: this.state.vocabSrs || {},
                 examHistory: this.state.examHistory,
                 vocabQuizAnswers: this.state.vocabQuizAnswers || {},
                 ets2020Answers: this.state.ets2020Answers || {},
@@ -2513,6 +3124,7 @@ const app = {
                     if (typeof curr.streak === "number") this.state.streak = curr.streak;
                     if (Array.isArray(curr.savedWords)) this.state.savedWords = curr.savedWords;
                     if (Array.isArray(curr.learnedVocabIds)) this.state.learnedVocabIds = curr.learnedVocabIds;
+                    if (curr.vocabSrs) this.state.vocabSrs = curr.vocabSrs;
                     if (Array.isArray(curr.examHistory)) this.state.examHistory = curr.examHistory;
                     if (curr.vocabQuizAnswers && typeof curr.vocabQuizAnswers === "object") this.state.vocabQuizAnswers = curr.vocabQuizAnswers;
                     if (curr.ets2020Answers && typeof curr.ets2020Answers === "object") this.state.ets2020Answers = curr.ets2020Answers;

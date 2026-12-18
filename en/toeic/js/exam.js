@@ -1261,9 +1261,25 @@ Object.assign(app, {
         let readingCorrect = 0;
         let readingTotal = 0;
 
+        const partStats = {};
+        const wrongs = [];
         exam.questions.forEach(q => {
             const userAns = exam.userAnswers[q.id];
             const isCorrect = userAns === q.correct;
+            const ps = partStats[q.part] || (partStats[q.part] = [0, 0]);
+            ps[1]++;
+            if (isCorrect) ps[0]++;
+            else {
+                wrongs.push({
+                    id: q.id,
+                    part: q.part,
+                    q: String(q.questionText || "").replace(/<[^>]*>/g, "").slice(0, 160),
+                    opts: (q.options || []).map(o => ({ key: o.key, text: String(o.text || "").slice(0, 120) })),
+                    c: q.correct,
+                    u: userAns || "",
+                    e: String(q.explanation || "").replace(/<[^>]*>/g, "").slice(0, 400)
+                });
+            }
             if (q.type === "listening" || q.type === "ets2020-listening") {
                 listeningTotal++;
                 if (isCorrect) listeningCorrect++;
@@ -1292,11 +1308,15 @@ Object.assign(app, {
             listeningScore,
             readingScore,
             totalScore,
-            timeSpent: this.formatSeconds(spentSeconds)
+            timeSpent: this.formatSeconds(spentSeconds),
+            partStats,
+            wrongs
         };
 
         exam.result = resultRecord;
         this.state.examHistory.unshift(resultRecord);
+        // Chỉ giữ chi tiết câu sai của 10 bài gần nhất để không phình dữ liệu đồng bộ
+        this.state.examHistory.slice(10).forEach(h => { delete h.wrongs; });
         this.state.streak++;
         this.saveState();
 
